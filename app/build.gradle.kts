@@ -20,6 +20,12 @@ android {
         logger.warn("TMDB_PROXY_URL is not set in local.properties; TMDB requests will fail until it is.")
         "https://netmirror-tmdb.example.workers.dev"
     }
+    if (!Regex("^https?://[^\\s/=]+(/.*)?$").matches(tmdbProxyUrl)) {
+        throw GradleException(
+            "TMDB_PROXY_URL in local.properties must look like " +
+                "https://netmirror-tmdb.<subdomain>.workers.dev but is: $tmdbProxyUrl"
+        )
+    }
     val tmdbBaseUrl = tmdbProxyUrl.trimEnd('/') + "/3/"
 
     defaultConfig {

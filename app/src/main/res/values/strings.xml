@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">NetMirror</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_step_1">Step 1 of 3</string>
+    <string name="onboarding_step_2">Step 2 of 3</string>
+    <string name="onboarding_step_3">Step 3 of 3</string>
+    <string name="onboarding_lang_question">Which languages do you watch in?</string>
+    <string name="onboarding_lang_subtitle">Pick at least 2. We surface titles in their original language.</string>
+    <string name="onboarding_country_question">Which country are you watching from?</string>
+    <string name="onboarding_country_subtitle">Pick one. We tailor your home screen, regional picks and availability to it.</string>
+    <string name="onboarding_genre_question">What do you enjoy watching?</string>
+    <string name="onboarding_genre_subtitle">Pick at least 2 genres. These shape your personalized recommendations.</string>
+    <string name="onboarding_select_at_least_2">Select at least 2</string>
+    <string name="onboarding_select_country">Select your country</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_finish">Start Watching</string>
+
+    <!-- Home Personalized Sections -->
+    <string name="section_recommended_movies">Recommended Movies For You</string>
+    <string name="section_recommended_tv">Recommended TV Shows For You</string>
+    <string name="section_favourite_genres">Based on Your Favourite Genres</string>
+    <string name="section_popular_region">Popular in Your Region</string>
+    <string name="section_trending_languages">Trending in Your Preferred Languages</string>
+</resources>

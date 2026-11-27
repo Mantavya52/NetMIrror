@@ -1,0 +1,31 @@
+name: Deploy TMDB proxy to Cloudflare
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "tmdb-proxy/**"
+      - ".github/workflows/deploy-tmdb-proxy.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Required repository secrets (GitHub repo -> Settings -> Secrets and variables -> Actions):
+      #   CLOUDFLARE_API_TOKEN   Cloudflare API token with the "Edit Cloudflare Workers" template
+      #   CLOUDFLARE_ACCOUNT_ID  Cloudflare dashboard -> Workers & Pages -> Account ID
+      #   TMDB_API_KEY           Your TMDB v3 API key (uploaded to the Worker as a secret)
+      - name: Deploy Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: tmdb-proxy
+          command: deploy
+          secrets: |
+            TMDB_API_KEY
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}

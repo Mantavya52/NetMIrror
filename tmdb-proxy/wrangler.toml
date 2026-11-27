@@ -1,0 +1,7 @@
+name = "netmirror-tmdb"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+# The TMDB key is NOT stored here. It is uploaded as a Worker secret named
+# TMDB_API_KEY by the GitHub Actions deploy (.github/workflows/deploy-tmdb-proxy.yml).

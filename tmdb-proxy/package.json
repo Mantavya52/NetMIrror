@@ -1,0 +1,10 @@
+{
+  "name": "netmirror-tmdb-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker that proxies TMDB for the NetMirror Android app and keeps the API key server-side.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

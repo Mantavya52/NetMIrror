@@ -16,7 +16,9 @@ import androidx.fragment.app.Fragment;
 import com.example.netmirror.data.UserPreferencesManager;
 import com.example.netmirror.databinding.ActivityMainBinding;
 import com.example.netmirror.ui.home.HomeFragment;
+import com.example.netmirror.ui.movies.MoviesFragment;
 import com.example.netmirror.ui.onboarding.OnboardingActivity;
+import com.example.netmirror.ui.tv.TvShowsFragment;
 
 public class MainActivity extends AppCompatActivity {
     private ActivityMainBinding binding;
@@ -67,11 +69,19 @@ public class MainActivity extends AppCompatActivity {
                 loadFragment(new HomeFragment());
                 return true;
             }
+            if (id == R.id.nav_movies) {
+                loadFragment(new MoviesFragment());
+                return true;
+            }
+            if (id == R.id.nav_tv) {
+                loadFragment(new TvShowsFragment());
+                return true;
+            }
             if (id == R.id.nav_profile) {
                 openEditPreferences();
                 return false;
             }
-            // Other tabs (Movies, TV, Watchlist) will be wired in Phases 4 & 7
+            // Watchlist will be wired in Phase 7
             return true;
         });
     }

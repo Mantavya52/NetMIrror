@@ -149,4 +149,37 @@ public class MediaRepository {
     public void fetchIndianWebSeries(MutableLiveData<List<MediaItem>> target) {
         fetchList(api.discoverTvShows("hi", null, "popularity.desc", 1), target);
     }
+
+    public void fetchTopRatedMovies(MutableLiveData<List<MediaItem>> target) {
+        fetchList(api.getTopRatedMovies(1), target);
+    }
+    public void fetchTrendingTv(MutableLiveData<List<MediaItem>> target) {
+        fetchList(api.getTrendingTv("day"), target);
+    }
+    public void fetchPopularTv(MutableLiveData<List<MediaItem>> target) {
+        fetchList(api.getPopularTv(1), target);
+    }
+    public void searchMulti(String query, MutableLiveData<List<MediaItem>> target) {
+        api.searchMulti(query, 1).enqueue(new Callback<PagedResponse<MediaItem>>() {
+            @Override
+            public void onResponse(Call<PagedResponse<MediaItem>> c, Response<PagedResponse<MediaItem>> res) {
+                if (res.isSuccessful() && res.body() != null && res.body().getResults() != null) {
+                    List<MediaItem> filtered = new ArrayList<>();
+                    for (MediaItem item : res.body().getResults()) {
+                        // Keep only movies and TV shows (skip "person" results)
+                        if (!"person".equalsIgnoreCase(item.getMediaType())) {
+                            filtered.add(item);
+                        }
+                    }
+                    target.postValue(filtered);
+                } else {
+                    target.postValue(Collections.emptyList());
+                }
+            }
+            @Override
+            public void onFailure(Call<PagedResponse<MediaItem>> c, Throwable t) {
+                target.postValue(Collections.emptyList());
+            }
+        });
+    }
 }

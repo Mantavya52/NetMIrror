@@ -65,6 +65,13 @@ public class HomeFragment extends Fragment {
                 ((MainActivity) getActivity()).openEditPreferences();
             }
         });
+
+        binding.btnSearch.setOnClickListener(v ->
+                requireActivity().getSupportFragmentManager()
+                        .beginTransaction()
+                        .replace(R.id.fragment_container, new com.example.netmirror.ui.search.SearchFragment())
+                        .addToBackStack(null)
+                        .commit());
     }
 
     public void refreshHomeData() {

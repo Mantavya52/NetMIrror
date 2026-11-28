@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">NetMirror</string>
+
+    <string name="onboarding_back">뒤로</string>
+    <string name="onboarding_continue">계속</string>
+    <string name="onboarding_next">다음</string>
+    <string name="onb_step_format">%1$d / %2$d 단계</string>
+    <string name="onb_step_1_of_10">1 / 10 단계</string>
+    <string name="onb_step_2_of_10">2 / 10 단계</string>
+    <string name="onb_step_4_of_10">4 / 10 단계</string>
+    <string name="onb_step_5_of_10">5 / 10 단계</string>
+    <string name="onb_step_6_of_10">6 / 10 단계</string>
+    <string name="onb_step_7_of_10">7 / 10 단계</string>
+    <string name="onb_step_8_of_10">8 / 10 단계</string>
+
+    <string name="onb1_title">언어 선택</string>
+    <string name="onb1_subtitle">NetMirror에서 사용할 언어를 선택하세요. 모든 메뉴와 버튼이 이 언어로 표시됩니다.</string>
+    <string name="onb1_select_prompt">계속하려면 언어를 선택하세요</string>
+
+    <string name="onb2_title">성별 선택</string>
+    <string name="onb2_subtitle">프로필 설정을 완료하려면 하나의 옵션을 선택하세요.</string>
+    <string name="onb2_select_prompt">계속하려면 옵션을 선택하세요</string>
+    <string name="gender_female">여성</string>
+    <string name="gender_male">남성</string>
+    <string name="gender_non_binary">논바이너리</string>
+    <string name="gender_prefer_not">밝히고 싶지 않음</string>
+    <string name="onb2_info_title">이 단계 안내</string>
+    <string name="onb2_info_desc">온보딩 프로필용으로만 사용되며 모든 영화와 TV 프로그램은 제한 없이 이용할 수 있습니다.</string>
+
+    <string name="onb3_title">주로 무엇을 시청하시나요?</string>
+    <string name="onb3_subtitle">하나를 선택하세요 — 언제든 모든 콘텐츠를 탐색할 수 있습니다.</string>
+    <string name="onb3_movies_title">영화</string>
+    <string name="onb3_movies_desc">장편 영화와 스크린 스토리</string>
+    <string name="onb3_series_title">시리즈</string>
+    <string name="onb3_series_desc">에피소드별로 정주행하는 프로그램</string>
+    <string name="onb3_both_title">둘 다 비슷하게</string>
+    <string name="onb3_both_desc">영화와 시리즈 모두 감상</string>
+
+    <string name="onb4_title">영화 탐색</string>
+    <string name="onb4_desc">다양한 장르, 언어 및 카테고리의 수천 편 영화를 언제든 탐색해 보세요.</string>
+
+    <string name="onb5_title">TV 프로그램 탐색</string>
+    <string name="onb5_desc">인기 TV 프로그램, 트렌딩 시리즈 및 전 세계의 흥미진진한 에피소드를 만나보세요.</string>
+
+    <string name="onb6_title">취향 저격 찾기</string>
+    <string name="onb6_desc">다양한 장르를 둘러보고 내 취향에 맞는 영화와 TV 프로그램을 찾아보세요.</string>
+
+    <string name="onb7_title">차원이 다른 엔터테인먼트</string>
+    <string name="onb7_desc">부드럽고 쾌적한 탐색 경험으로 좋아하는 영화와 TV 프로그램을 즐기세요.</string>
+
+    <string name="onb8_title">나만의 관심 목록</string>
+    <string name="onb8_desc">좋아하는 영화와 TV 프로그램을 나만의 관심 목록에 저장하고 원할 때 바로 찾으세요.</string>
+
+    <string name="onb9_title">모두 준비되었습니다.</string>
+    <string name="onb9_subtitle">Net-Mirror가 홈 화면을 구성할 준비가 되었습니다.</string>
+    <string name="onb9_button">홈 화면 만들기</string>
+
+    <string name="onb10_brand">Net-Mirror</string>
+    <string name="onb10_title">엔터테인먼트 여정이 시작됩니다!</string>
+    <string name="onb10_desc">모든 준비가 끝났습니다. 지금 영화와 TV 프로그램을 탐색해 보세요.</string>
+    <string name="onb10_button">시작하기</string>
+
+    <string name="onboarding_step_1">1 / 3 단계</string>
+    <string name="onboarding_step_2">2 / 3 단계</string>
+    <string name="onboarding_step_3">3 / 3 단계</string>
+    <string name="onboarding_lang_question">어떤 언어로 시청하시나요?</string>
+    <string name="onboarding_lang_subtitle">최소 2개를 선택하세요.</string>
+    <string name="onboarding_country_question">어느 국가에서 시청 중인가요?</string>
+    <string name="onboarding_country_subtitle">하나를 선택하세요.</string>
+    <string name="onboarding_genre_question">어떤 장르를 즐겨 보시나요?</string>
+    <string name="onboarding_genre_subtitle">최소 2개 장르를 선택하세요.</string>
+    <string name="onboarding_select_at_least_2">최소 2개 선택</string>
+    <string name="onboarding_select_country">국가 선택</string>
+    <string name="onboarding_finish">시청 시작</string>
+
+    <string name="nav_home">홈</string>
+    <string name="nav_movies">영화</string>
+    <string name="nav_tv_shows">TV</string>
+    <string name="nav_watchlist">보관함</string>
+    <string name="nav_profile">프로필</string>
+
+    <string name="cd_search">검색</string>
+    <string name="cd_profile">프로필</string>
+    <string name="watch_now">지금 보기</string>
+    <string name="section_trending_now">지금 인기 🔥</string>
+    <string name="section_popular_movies">인기 영화</string>
+    <string name="section_recommended_movies">추천 영화</string>
+    <string name="section_recommended_tv">추천 TV 프로그램</string>
+    <string name="section_favourite_genres">선호 장르 기반</string>
+    <string name="section_popular_region">내 지역 인기작</string>
+    <string name="section_trending_languages">선호 언어 인기작</string>
+
+    <string name="tab_movies_title">영화</string>
+    <string name="tab_tv_title">TV 프로그램</string>
+    <string name="filter_all_genres">전체</string>
+    <string name="section_trending_movies">인기 영화</string>
+    <string name="section_top_rated_movies">최고 평점 영화</string>
+    <string name="section_discover_movies">맞춤 추천 영화</string>
+    <string name="section_trending_tv">인기 TV 프로그램</string>
+    <string name="section_popular_tv">화제의 TV 프로그램</string>
+    <string name="section_discover_tv">맞춤 추천 TV</string>
+    <string name="search_hint">영화 &amp; TV 프로그램 검색…</string>
+    <string name="search_empty_prompt">검색할 영화 또는 TV 제목을 입력하세요</string>
+    <string name="search_no_results">검색 결과가 없습니다</string>
+
+    <string name="genre_action">액션</string>
+    <string name="genre_comedy">코미디</string>
+    <string name="genre_drama">드라마</string>
+    <string name="genre_thriller">스릴러</string>
+    <string name="genre_horror">공포</string>
+    <string name="genre_scifi">SF</string>
+    <string name="genre_fantasy">판타지</string>
+    <string name="genre_romance">로맨스</string>
+    <string name="genre_crime">범죄</string>
+    <string name="genre_mystery">미스터리</string>
+    <string name="genre_adventure">모험</string>
+    <string name="genre_animation">애니메이션</string>
+    <string name="genre_documentary">다큐멘터리</string>
+    <string name="genre_family">가족</string>
+
+    <string name="detail_watch_trailer">예고편 보기</string>
+    <string name="detail_no_trailer">예고편 없음</string>
+    <string name="detail_share">공유</string>
+    <string name="detail_overview">줄거리</string>
+    <string name="detail_cast">출연진</string>
+    <string name="detail_similar">비슷한 콘텐츠</string>
+
+    <string name="detail_add_watchlist">보관함</string>
+    <string name="detail_in_watchlist">보관함에 있음</string>
+    <string name="detail_added_watchlist">보관함에 추가됨</string>
+    <string name="detail_removed_watchlist">보관함에서 삭제됨</string>
+    <string name="tab_watchlist_title">내 보관함</string>
+    <string name="watchlist_filter_all">전체</string>
+    <string name="watchlist_filter_movies">영화</string>
+    <string name="watchlist_filter_tv">TV</string>
+    <string name="watchlist_empty">보관함이 비어 있습니다.\n+ 보관함을 눌러 작품들을 저장하세요.</string>
+
+    <string name="error_offline">오프라인 상태입니다. 인터넷 연결을 확인하세요.</string>
+    <string name="error_generic">데이터를 불러오는 중 오류가 발생했습니다.</string>
+    <string name="error_unable_to_load">지금 콘텐츠를 불러올 수 없습니다.</string>
+    <string name="error_network">네트워크 오류입니다. 다시 시도하세요.</string>
+    <string name="error_unable_details">상세 정보를 불러올 수 없습니다.</string>
+    <string name="error_search_failed">검색에 실패했습니다. 다시 시도하세요.</string>
+    <string name="action_retry">다시 시도</string>
+    <string name="cd_toggle_theme">테마 전환</string>
+</resources>

@@ -19,6 +19,9 @@ public class UserPreferencesManager {
     private static final String KEY_COUNTRY = "selected_country";
     private static final String KEY_GENRES = "selected_genres";
     private static final String KEY_THEME_MODE = "theme_mode";
+    private static final String KEY_APP_LANGUAGE = "app_language";
+    private static final String KEY_GENDER = "user_gender";
+    private static final String KEY_WATCH_PREFERENCE = "watch_preference";
 
     private final SharedPreferences prefs;
 
@@ -74,5 +77,55 @@ public class UserPreferencesManager {
 
     public int getThemeMode() {
         return prefs.getInt(KEY_THEME_MODE, AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM);
+    }
+
+    public void setAppLanguage(String languageCode) {
+        prefs.edit().putString(KEY_APP_LANGUAGE, languageCode != null ? languageCode : "").apply();
+    }
+
+    public String getAppLanguage() {
+        return prefs.getString(KEY_APP_LANGUAGE, "");
+    }
+
+    public void setSelectedGender(String gender) {
+        prefs.edit().putString(KEY_GENDER, gender != null ? gender : "").apply();
+    }
+
+    public String getSelectedGender() {
+        return prefs.getString(KEY_GENDER, "");
+    }
+
+    public void setWatchPreference(String watchPreference) {
+        prefs.edit().putString(KEY_WATCH_PREFERENCE, watchPreference != null ? watchPreference : "").apply();
+    }
+
+    public String getWatchPreference() {
+        return prefs.getString(KEY_WATCH_PREFERENCE, "");
+    }
+
+    public void saveOnboardingSelections(String appLanguage, String gender, String watchPreference,
+                                         Set<String> watchLanguages, Set<Integer> movieGenreIds) {
+        SharedPreferences.Editor editor = prefs.edit();
+        if (appLanguage != null && !appLanguage.isEmpty()) {
+            editor.putString(KEY_APP_LANGUAGE, appLanguage);
+        }
+        if (gender != null && !gender.isEmpty()) {
+            editor.putString(KEY_GENDER, gender);
+        }
+        if (watchPreference != null && !watchPreference.isEmpty()) {
+            editor.putString(KEY_WATCH_PREFERENCE, watchPreference);
+        }
+        if (watchLanguages != null && !watchLanguages.isEmpty()) {
+            editor.putStringSet(KEY_LANGUAGES, new HashSet<>(watchLanguages));
+        }
+        if (movieGenreIds != null && !movieGenreIds.isEmpty()) {
+            Set<String> genreStrings = new HashSet<>();
+            for (Integer id : movieGenreIds) {
+                genreStrings.add(String.valueOf(id));
+            }
+            editor.putStringSet(KEY_GENRES, genreStrings);
+        }
+        editor.putBoolean(KEY_ONBOARDING_COMPLETED, true);
+        editor.apply();
     }
 }

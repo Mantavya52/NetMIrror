@@ -3,6 +3,7 @@ package com.example.netmirror.viewmodel;
 import android.app.Application;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.lifecycle.AndroidViewModel;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
@@ -23,36 +24,21 @@ public class MoviesViewModel extends AndroidViewModel {
     private final UserPreferencesManager prefsManager;
 
     private final MutableLiveData<List<MediaItem>> discoverMovies = new MutableLiveData<>();
-    private final MutableLiveData<List<MediaItem>> trendingMovies = new MutableLiveData<>();
-    private final MutableLiveData<List<MediaItem>> topRatedMovies = new MutableLiveData<>();
     private final MutableLiveData<Resource<Void>> uiState = new MutableLiveData<>();
+    @Nullable
     private Integer lastGenreId = null;
 
     public MoviesViewModel(@NonNull Application application) {
         super(application);
         prefsManager = new UserPreferencesManager(application);
-        loadInitialData();
-    }
-
-    public void retry() {
-        Integer genreToRestore = lastGenreId;
-        loadInitialData();
-        if (genreToRestore != null) {
-            filterByGenre(genreToRestore);
-        }
-    }
-
-    private void loadInitialData() {
-        if (!NetworkUtils.isConnected(getApplication())) {
-            uiState.setValue(Resource.error(getApplication().getString(R.string.error_offline)));
-            return;
-        }
-        repository.fetchTrendingMovies(trendingMovies);
-        repository.fetchTopRatedMovies(topRatedMovies);
         filterByGenre(null); // null = "All" (uses user's onboarding genres)
     }
 
-    public void filterByGenre(Integer movieGenreId) {
+    public void retry() {
+        filterByGenre(lastGenreId);
+    }
+
+    public void filterByGenre(@Nullable Integer movieGenreId) {
         lastGenreId = movieGenreId;
         if (!NetworkUtils.isConnected(getApplication())) {
             uiState.setValue(Resource.error(getApplication().getString(R.string.error_offline)));
@@ -68,9 +54,16 @@ public class MoviesViewModel extends AndroidViewModel {
         repository.fetchPersonalizedMovies(languages, genresQuery, country, "popularity.desc", discoverMovies, uiState);
     }
 
-    public LiveData<Resource<Void>> getUiState() { return uiState; }
+    @Nullable
+    public Integer getSelectedGenreId() {
+        return lastGenreId;
+    }
 
-    public LiveData<List<MediaItem>> getDiscoverMovies() { return discoverMovies; }
-    public LiveData<List<MediaItem>> getTrendingMovies() { return trendingMovies; }
-    public LiveData<List<MediaItem>> getTopRatedMovies() { return topRatedMovies; }
+    public LiveData<Resource<Void>> getUiState() {
+        return uiState;
+    }
+
+    public LiveData<List<MediaItem>> getDiscoverMovies() {
+        return discoverMovies;
+    }
 }

@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">NetMirror</string>
+
+    <string name="onboarding_back">Retour</string>
+    <string name="onboarding_continue">Continuer</string>
+    <string name="onboarding_next">Suivant</string>
+    <string name="onb_step_format">Étape %1$d sur %2$d</string>
+    <string name="onb_step_1_of_10">Étape 1 sur 10</string>
+    <string name="onb_step_2_of_10">Étape 2 sur 10</string>
+    <string name="onb_step_4_of_10">Étape 4 sur 10</string>
+    <string name="onb_step_5_of_10">Étape 5 sur 10</string>
+    <string name="onb_step_6_of_10">Étape 6 sur 10</string>
+    <string name="onb_step_7_of_10">Étape 7 sur 10</string>
+    <string name="onb_step_8_of_10">Étape 8 sur 10</string>
+
+    <string name="onb1_title">Choisissez votre langue</string>
+    <string name="onb1_subtitle">Sélectionnez votre langue préférée pour NetMirror. Tous les menus, boutons et libellés s\'afficheront dans cette langue.</string>
+    <string name="onb1_select_prompt">Sélectionnez une langue pour continuer</string>
+
+    <string name="onb2_title">Choisissez votre genre</string>
+    <string name="onb2_subtitle">Sélectionnez une option pour configurer votre profil.</string>
+    <string name="onb2_select_prompt">Sélectionnez une option pour continuer</string>
+    <string name="gender_female">Femme</string>
+    <string name="gender_male">Homme</string>
+    <string name="gender_non_binary">Non-binaire</string>
+    <string name="gender_prefer_not">Préfère ne pas dire</string>
+    <string name="onb2_info_title">À propos de cette étape</string>
+    <string name="onb2_info_desc">Utilisé uniquement pour votre profil. Tous les films et séries restent accessibles.</string>
+
+    <string name="onb3_title">Que regardez-vous le plus ?</string>
+    <string name="onb3_subtitle">Choisissez une option — vous pourrez tout explorer ensuite.</string>
+    <string name="onb3_movies_title">Films</string>
+    <string name="onb3_movies_desc">Longs métrages et histoires sur grand écran</string>
+    <string name="onb3_series_title">Séries</string>
+    <string name="onb3_series_desc">Séries à regarder épisode par épisode</string>
+    <string name="onb3_both_title">Les deux autant</string>
+    <string name="onb3_both_desc">Mélange de films et de séries</string>
+
+    <string name="onb4_title">Découvrez des Films</string>
+    <string name="onb4_desc">Explorez des milliers de films à travers différents genres, langues et catégories.</string>
+
+    <string name="onb5_title">Explorez des Séries TV</string>
+    <string name="onb5_desc">Découvrez les séries populaires, les tendances et des épisodes captivants du monde entier.</string>
+
+    <string name="onb6_title">Trouvez vos Favoris</string>
+    <string name="onb6_desc">Parcourez les genres, découvrez les tendances et trouvez des films et séries selon vos goûts.</string>
+
+    <string name="onb7_title">Un Divertissement Inégalé</string>
+    <string name="onb7_desc">Profitez de vos films et séries préférés avec une navigation fluide et agréable.</string>
+
+    <string name="onb8_title">Vos Favoris au Même Endroit</string>
+    <string name="onb8_desc">Enregistrez vos films et séries préférés dans votre liste personnelle pour les retrouver facilement.</string>
+
+    <string name="onb9_title">C\'est tout bon.</string>
+    <string name="onb9_subtitle">Net-Mirror est prêt à préparer votre écran d\'accueil.</string>
+    <string name="onb9_button">Créer Mon Accueil</string>
+
+    <string name="onb10_brand">Net-Mirror</string>
+    <string name="onb10_title">Votre Voyage Commence Ici !</string>
+    <string name="onb10_desc">Tout est prêt. Commencez à explorer films et séries dès maintenant.</string>
+    <string name="onb10_button">Commencer</string>
+
+    <string name="onboarding_step_1">Étape 1 sur 3</string>
+    <string name="onboarding_step_2">Étape 2 sur 3</string>
+    <string name="onboarding_step_3">Étape 3 sur 3</string>
+    <string name="onboarding_lang_question">Quelles langues regardez-vous ?</string>
+    <string name="onboarding_lang_subtitle">Choisissez au moins 2.</string>
+    <string name="onboarding_country_question">Dans quel pays êtes-vous ?</string>
+    <string name="onboarding_country_subtitle">Choisissez-en un.</string>
+    <string name="onboarding_genre_question">Qu\'aimez-vous regarder ?</string>
+    <string name="onboarding_genre_subtitle">Choisissez au moins 2 genres.</string>
+    <string name="onboarding_select_at_least_2">Sélectionnez au moins 2</string>
+    <string name="onboarding_select_country">Sélectionnez votre pays</string>
+    <string name="onboarding_finish">Regarder</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_movies">Films</string>
+    <string name="nav_tv_shows">Séries</string>
+    <string name="nav_watchlist">Ma Liste</string>
+    <string name="nav_profile">Profil</string>
+
+    <string name="cd_search">Rechercher</string>
+    <string name="cd_profile">Profil</string>
+    <string name="watch_now">Regarder</string>
+    <string name="section_trending_now">Tendances 🔥</string>
+    <string name="section_popular_movies">Films Populaires</string>
+    <string name="section_recommended_movies">Films Recommandés</string>
+    <string name="section_recommended_tv">Séries Recommandées</string>
+    <string name="section_favourite_genres">Selon Vos Genres Préférés</string>
+    <string name="section_popular_region">Populaire dans Votre Région</string>
+    <string name="section_trending_languages">Tendances dans Vos Langues</string>
+
+    <string name="tab_movies_title">Films</string>
+    <string name="tab_tv_title">Séries TV</string>
+    <string name="filter_all_genres">Tout</string>
+    <string name="section_trending_movies">Films Tendances</string>
+    <string name="section_top_rated_movies">Films les Mieux Notés</string>
+    <string name="section_discover_movies">Pour Vous en Films</string>
+    <string name="section_trending_tv">Séries Tendances</string>
+    <string name="section_popular_tv">Séries Populaires</string>
+    <string name="section_discover_tv">Pour Vous en Séries</string>
+    <string name="search_hint">Rechercher films et séries…</string>
+    <string name="search_empty_prompt">Tapez un titre pour rechercher</string>
+    <string name="search_no_results">Aucun résultat</string>
+
+    <string name="genre_action">Action</string>
+    <string name="genre_comedy">Comédie</string>
+    <string name="genre_drama">Drame</string>
+    <string name="genre_thriller">Thriller</string>
+    <string name="genre_horror">Horreur</string>
+    <string name="genre_scifi">Science-Fiction</string>
+    <string name="genre_fantasy">Fantastique</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_crime">Crime</string>
+    <string name="genre_mystery">Mystère</string>
+    <string name="genre_adventure">Aventure</string>
+    <string name="genre_animation">Animation</string>
+    <string name="genre_documentary">Documentaire</string>
+    <string name="genre_family">Famille</string>
+
+    <string name="detail_watch_trailer">Voir la Bande-Annonce</string>
+    <string name="detail_no_trailer">Bande-annonce indisponible</string>
+    <string name="detail_share">Partager</string>
+    <string name="detail_overview">Synopsis</string>
+    <string name="detail_cast">Casting</string>
+    <string name="detail_similar">Similaires</string>
+
+    <string name="detail_add_watchlist">Ma Liste</string>
+    <string name="detail_in_watchlist">Dans Ma Liste</string>
+    <string name="detail_added_watchlist">Ajouté à Ma Liste</string>
+    <string name="detail_removed_watchlist">Retiré de Ma Liste</string>
+    <string name="tab_watchlist_title">Ma Liste</string>
+    <string name="watchlist_filter_all">Tout</string>
+    <string name="watchlist_filter_movies">Films</string>
+    <string name="watchlist_filter_tv">Séries</string>
+    <string name="watchlist_empty">Votre liste est vide.\nAppuyez sur + Ma Liste sur un titre pour l\'ajouter.</string>
+
+    <string name="error_offline">Vous êtes hors ligne. Vérifiez votre connexion internet.</string>
+    <string name="error_generic">Une erreur est survenue lors du chargement. Réessayez.</string>
+    <string name="error_unable_to_load">Impossible de charger le contenu.</string>
+    <string name="error_network">Erreur réseau. Veuillez réessayer.</string>
+    <string name="error_unable_details">Impossible de charger les détails.</string>
+    <string name="error_search_failed">Échec de la recherche. Réessayez.</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="cd_toggle_theme">Changer de thème</string>
+</resources>

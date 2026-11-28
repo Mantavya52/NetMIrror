@@ -3,6 +3,9 @@
     <!-- Brand Accent -->
     <color name="nmirror_red">#E50914</color>
     <color name="nmirror_red_dark">#B20710</color>
+    <color name="nmirror_red_soft">#1AE50914</color>
+    <color name="nmirror_red_glow">#30E50914</color>
+    <color name="nmirror_red_border">#66E50914</color>
     <color name="star_gold">#FFC107</color>
     <!-- Light Theme Surfaces & Text -->
     <color name="bg_light">#F8F9FA</color>

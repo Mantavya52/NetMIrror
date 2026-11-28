@@ -1,5 +1,7 @@
 package com.example.netmirror.util;
 
+import android.content.Context;
+
 import com.example.netmirror.R;
 import com.example.netmirror.model.CountryOption;
 import com.example.netmirror.model.GenreOption;
@@ -18,6 +20,26 @@ import java.util.Set;
 public final class PreferenceOptionsProvider {
 
     private PreferenceOptionsProvider() {
+    }
+
+    public static List<LanguageOption> getAppLanguages() {
+        return Arrays.asList(
+                new LanguageOption("en", "English", "English"),
+                new LanguageOption("hi", "Hindi", "हिन्दी"),
+                new LanguageOption("ta", "Tamil", "தமிழ்"),
+                new LanguageOption("te", "Telugu", "తెలుగు"),
+                new LanguageOption("ml", "Malayalam", "മലയാളം"),
+                new LanguageOption("kn", "Kannada", "ಕನ್ನಡ"),
+                new LanguageOption("bn", "Bengali", "বাংলা"),
+                new LanguageOption("mr", "Marathi", "मराठी"),
+                new LanguageOption("es", "Spanish", "Español"),
+                new LanguageOption("fr", "French", "Français"),
+                new LanguageOption("ar", "Arabic", "العربية"),
+                new LanguageOption("pt", "Portuguese", "Português"),
+                new LanguageOption("de", "German", "Deutsch"),
+                new LanguageOption("ko", "Korean", "한국어"),
+                new LanguageOption("ja", "Japanese", "日本語")
+        );
     }
 
     public static List<LanguageOption> getLanguages() {
@@ -112,5 +134,26 @@ public final class PreferenceOptionsProvider {
             sb.append(id);
         }
         return sb.toString();
+    }
+
+    public static String getLocalizedGenreName(Context context, int movieGenreId, String fallbackName) {
+        if (context == null) return fallbackName;
+        switch (movieGenreId) {
+            case 28: return context.getString(R.string.genre_action);
+            case 35: return context.getString(R.string.genre_comedy);
+            case 18: return context.getString(R.string.genre_drama);
+            case 53: return context.getString(R.string.genre_thriller);
+            case 27: return context.getString(R.string.genre_horror);
+            case 878: return context.getString(R.string.genre_scifi);
+            case 14: return context.getString(R.string.genre_fantasy);
+            case 10749: return context.getString(R.string.genre_romance);
+            case 80: return context.getString(R.string.genre_crime);
+            case 9648: return context.getString(R.string.genre_mystery);
+            case 12: return context.getString(R.string.genre_adventure);
+            case 16: return context.getString(R.string.genre_animation);
+            case 99: return context.getString(R.string.genre_documentary);
+            case 10751: return context.getString(R.string.genre_family);
+            default: return fallbackName;
+        }
     }
 }

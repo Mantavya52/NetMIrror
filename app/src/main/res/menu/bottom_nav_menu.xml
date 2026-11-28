@@ -3,21 +3,21 @@
     <item
         android:id="@+id/nav_home"
         android:icon="@drawable/ic_home"
-        android:title="Home" />
+        android:title="@string/nav_home" />
     <item
         android:id="@+id/nav_movies"
         android:icon="@drawable/ic_movies"
-        android:title="Movies" />
+        android:title="@string/nav_movies" />
     <item
         android:id="@+id/nav_tv"
         android:icon="@drawable/ic_tv"
-        android:title="TV Shows" />
+        android:title="@string/nav_tv_shows" />
     <item
         android:id="@+id/nav_watchlist"
         android:icon="@drawable/ic_watchlist"
-        android:title="Watchlist" />
+        android:title="@string/nav_watchlist" />
     <item
         android:id="@+id/nav_profile"
         android:icon="@drawable/ic_profile"
-        android:title="Profile" />
+        android:title="@string/nav_profile" />
 </menu>

@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="200dp"
+    android:viewportWidth="240"
+    android:viewportHeight="200">
+    <!-- Radial theater glow -->
+    <path
+        android:fillColor="#20E50914"
+        android:pathData="M120,100 m-84,0 a84,84 0 1,0 168,0 a84,84 0 1,0 -168,0" />
+    <!-- Outer sleek theater screen -->
+    <path
+        android:fillColor="#12121A"
+        android:pathData="M30,42 H210 A14,14 0 0 1 224,56 V146 A14,14 0 0 1 210,160 H30 A14,14 0 0 1 16,146 V56 A14,14 0 0 1 30,42 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#E50914" />
+    <!-- Inner screen gradient -->
+    <path android:pathData="M34,50 H206 A8,8 0 0 1 214,58 V144 A8,8 0 0 1 206,152 H34 A8,8 0 0 1 26,144 V58 A8,8 0 0 1 34,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="214"
+                android:endY="152"
+                android:startX="26"
+                android:startY="50"
+                android:type="linear">
+                <item android:color="#4D0A14" android:offset="0.0" />
+                <item android:color="#191926" android:offset="0.5" />
+                <item android:color="#2E0B12" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Cinema spotlight rays -->
+    <path
+        android:fillColor="#1FE50914"
+        android:pathData="M120,50 L62,152 H178 Z" />
+    <!-- Center diamond/play emblem -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M120,98 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M113,87 L131,98 L113,109 Z" />
+    <!-- HD / Quality badge top-left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,60 H74 A6,6 0 0 1 80,66 V72 A6,6 0 0 1 74,78 H38 A6,6 0 0 1 32,72 V66 A6,6 0 0 1 38,60 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M42,66 H70 V72 H42 Z" />
+    <!-- Sparkle accents -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M192,62 L195,70 L203,73 L195,76 L192,84 L189,76 L181,73 L189,70 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M46,126 L48,132 L54,134 L48,136 L46,142 L44,136 L38,134 L44,132 Z" />
+    <!-- Film strip bar at bottom -->
+    <path
+        android:fillColor="#282838"
+        android:pathData="M62,172 H178 A4,4 0 0 1 182,176 V178 A4,4 0 0 1 178,182 H62 A4,4 0 0 1 58,178 V176 A4,4 0 0 1 62,172 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M88,172 H152 V182 H88 Z" />
+</vector>

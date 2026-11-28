@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="200dp"
+    android:viewportWidth="240"
+    android:viewportHeight="200">
+    <!-- Ambient red circle -->
+    <path
+        android:fillColor="#1AE50914"
+        android:pathData="M120,100 m-82,0 a82,82 0 1,0 164,0 a82,82 0 1,0 -164,0" />
+    <!-- Top-left genre pill -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M36,46 H102 A14,14 0 0 1 116,60 V62 A14,14 0 0 1 102,76 H36 A14,14 0 0 1 22,62 V60 A14,14 0 0 1 36,46 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,58 H96 V64 H40 Z" />
+    <!-- Top-right genre pill -->
+    <path
+        android:fillColor="#242434"
+        android:pathData="M138,38 H204 A14,14 0 0 1 218,52 V54 A14,14 0 0 1 204,68 H138 A14,14 0 0 1 124,54 V52 A14,14 0 0 1 138,38 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#3A3A4E" />
+    <path
+        android:fillColor="#A0A0B8"
+        android:pathData="M144,50 H198 V56 H144 Z" />
+    <!-- Center showcase card -->
+    <path android:pathData="M62,72 H178 A14,14 0 0 1 192,86 V154 A14,14 0 0 1 178,168 H62 A14,14 0 0 1 48,154 V86 A14,14 0 0 1 62,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="188"
+                android:endY="168"
+                android:startX="52"
+                android:startY="72"
+                android:type="linear">
+                <item android:color="#1E1E2C" android:offset="0.0" />
+                <item android:color="#14141C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M62,72 H178 A14,14 0 0 1 192,86 V154 A14,14 0 0 1 178,168 H62 A14,14 0 0 1 48,154 V86 A14,14 0 0 1 62,72 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#E50914" />
+    <!-- Search lens & heart/star combo -->
+    <path
+        android:fillColor="#2CE50914"
+        android:pathData="M96,118 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M96,108 C92,103 84,105 84,113 C84,120 96,129 96,129 C96,129 108,120 108,113 C108,105 100,103 96,108 Z" />
+    <!-- Recommendation lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M132,102 H176 V109 H132 Z" />
+    <path
+        android:fillColor="#A0A0B0"
+        android:pathData="M132,117 H168 V122 H132 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M132,130 H162 A4,4 0 0 1 166,134 V136 A4,4 0 0 1 162,140 H132 A4,4 0 0 1 128,136 V134 A4,4 0 0 1 132,130 Z" />
+    <!-- Bottom-left gold star -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M42,144 L45,151 L52,152 L47,157 L48,164 L42,160 L36,164 L37,157 L32,152 L39,151 Z" />
+</vector>

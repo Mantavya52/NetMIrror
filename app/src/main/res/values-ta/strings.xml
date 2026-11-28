@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">NetMirror</string>
+
+    <string name="onboarding_back">பின்</string>
+    <string name="onboarding_continue">தொடரவும்</string>
+    <string name="onboarding_next">அடுத்து</string>
+    <string name="onb_step_format">படி %1$d / %2$d</string>
+    <string name="onb_step_1_of_10">படி 1 / 10</string>
+    <string name="onb_step_2_of_10">படி 2 / 10</string>
+    <string name="onb_step_4_of_10">படி 4 / 10</string>
+    <string name="onb_step_5_of_10">படி 5 / 10</string>
+    <string name="onb_step_6_of_10">படி 6 / 10</string>
+    <string name="onb_step_7_of_10">படி 7 / 10</string>
+    <string name="onb_step_8_of_10">படி 8 / 10</string>
+
+    <string name="onb1_title">உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="onb1_subtitle">NetMirror செயலிக்கான விருப்ப மொழியைத் தேர்ந்தெடுக்கவும். அனைத்து மெனுக்களும் பொத்தான்களும் இந்த மொழியில் தோன்றும்.</string>
+    <string name="onb1_select_prompt">தொடர ஒரு மொழியைத் தேர்ந்தெடுக்கவும்</string>
+
+    <string name="onb2_title">உங்கள் பாலினத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="onb2_subtitle">உங்கள் சுயவிவரத்தை முடிக்க ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="onb2_select_prompt">தொடர ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="gender_female">பெண்</string>
+    <string name="gender_male">ஆண்</string>
+    <string name="gender_non_binary">நான்-பைனரி</string>
+    <string name="gender_prefer_not">கூற விரும்பவில்லை</string>
+    <string name="onb2_info_title">இந்தப் படியைப் பற்றி</string>
+    <string name="onb2_info_desc">உங்கள் சுயவிவரத்திற்கு மட்டுமே பயன்படுத்தப்படுகிறது. அனைத்து திரைப்படங்களும் தொடர்களும் முழுமையாகக் கிடைக்கும்.</string>
+
+    <string name="onb3_title">நீங்கள் எதை அதிகம் பார்க்கிறீர்கள்?</string>
+    <string name="onb3_subtitle">ஒன்றைத் தேர்ந்தெடுக்கவும் — எப்போது வேண்டுமானாலும் அனைத்தையும் பார்க்கலாம்.</string>
+    <string name="onb3_movies_title">திரைப்படங்கள்</string>
+    <string name="onb3_movies_desc">முழு நீளத் திரைப்படங்கள் மற்றும் பெரிய திரை கதைகள்</string>
+    <string name="onb3_series_title">தொடர்கள்</string>
+    <string name="onb3_series_desc">அத்தியாயம் அத்தியாயமாகப் பார்க்கும் நிகழ்ச்சிகள்</string>
+    <string name="onb3_both_title">இரண்டும் சமமாக</string>
+    <string name="onb3_both_desc">திரைப்படங்கள் மற்றும் தொடர்களின் கலவை</string>
+
+    <string name="onb4_title">திரைப்படங்களைக் கண்டறியுங்கள்</string>
+    <string name="onb4_desc">பல்வேறு வகைகள் மற்றும் மொழிகளில் ஆயிரக்கணக்கான திரைப்படங்களை ஆராயுங்கள்.</string>
+
+    <string name="onb5_title">தொலைக்காட்சித் தொடர்கள்</string>
+    <string name="onb5_desc">பிரபலமான தொடர்கள், டிரெண்டிங் நிகழ்ச்சிகள் மற்றும் அத்தியாயங்களைக் கண்டறியுங்கள்.</string>
+
+    <string name="onb6_title">உங்கள் விருப்பங்களைக் கண்டறியுங்கள்</string>
+    <string name="onb6_desc">பல்வேறு வகைகளை உலாவி உங்கள் ரசனைக்கேற்ற திரைப்படங்கள் மற்றும் தொடர்களைக் கண்டறியுங்கள்.</string>
+
+    <string name="onb7_title">முன்பில்லாத பொழுதுபோக்கு</string>
+    <string name="onb7_desc">மென்மையான மற்றும் இனிமையான உலாவல் அனுபவத்துடன் உங்கள் விருப்பங்களைக் காணுங்கள்.</string>
+
+    <string name="onb8_title">உங்கள் விருப்பங்கள் ஒரே இடத்தில்</string>
+    <string name="onb8_desc">உங்கள் விருப்பமான திரைப்படங்கள் மற்றும் தொடர்களை உங்கள் பட்டியலில் சேமித்து எப்போது வேண்டுமானாலும் பாருங்கள்.</string>
+
+    <string name="onb9_title">எல்லாம் தயார்.</string>
+    <string name="onb9_subtitle">உங்கள் முகப்புத் திரையை உருவாக்க Net-Mirror தயாராக உள்ளது.</string>
+    <string name="onb9_button">முகப்பை உருவாக்கு</string>
+
+    <string name="onb10_brand">Net-Mirror</string>
+    <string name="onb10_title">உங்கள் பொழுதுபோக்குப் பயணம் இங்கே தொடங்குகிறது!</string>
+    <string name="onb10_desc">எல்லாம் தயார். இப்போது திரைப்படங்கள் மற்றும் தொடர்களை ஆராயத் தொடங்குங்கள்.</string>
+    <string name="onb10_button">தொடங்கவும்</string>
+
+    <string name="onboarding_step_1">படி 1 / 3</string>
+    <string name="onboarding_step_2">படி 2 / 3</string>
+    <string name="onboarding_step_3">படி 3 / 3</string>
+    <string name="onboarding_lang_question">நீங்கள் எந்த மொழிகளில் பார்க்கிறீர்கள்?</string>
+    <string name="onboarding_lang_subtitle">குறைந்தது 2 தேர்ந்தெடுக்கவும்.</string>
+    <string name="onboarding_country_question">நீங்கள் எந்த நாட்டிலிருந்து பார்க்கிறீர்கள்?</string>
+    <string name="onboarding_country_subtitle">ஒன்றைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="onboarding_genre_question">உங்களுக்கு எது பார்க்கப் பிடிக்கும்?</string>
+    <string name="onboarding_genre_subtitle">குறைந்தது 2 வகைகளைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="onboarding_select_at_least_2">குறைந்தது 2 தேர்ந்தெடுக்கவும்</string>
+    <string name="onboarding_select_country">உங்கள் நாட்டைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="onboarding_finish">பார்க்கத் தொடங்கு</string>
+
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_movies">படங்கள்</string>
+    <string name="nav_tv_shows">தொடர்கள்</string>
+    <string name="nav_watchlist">பட்டியல்</string>
+    <string name="nav_profile">சுயவிவரம்</string>
+
+    <string name="cd_search">தேடு</string>
+    <string name="cd_profile">சுயவிவரம்</string>
+    <string name="watch_now">இப்போது பார்</string>
+    <string name="section_trending_now">இப்போது டிரெண்டிங் 🔥</string>
+    <string name="section_popular_movies">பிரபல படங்கள்</string>
+    <string name="section_recommended_movies">பரிந்துரைக்கப்பட்ட படங்கள்</string>
+    <string name="section_recommended_tv">பரிந்துரைக்கப்பட்ட தொடர்கள்</string>
+    <string name="section_favourite_genres">உங்கள் விருப்ப வகைகளில்</string>
+    <string name="section_popular_region">உங்கள் பகுதியில் பிரபலம்</string>
+    <string name="section_trending_languages">உங்கள் மொழிகளில் டிரெண்டிங்</string>
+
+    <string name="tab_movies_title">திரைப்படங்கள்</string>
+    <string name="tab_tv_title">தொலைக்காட்சித் தொடர்கள்</string>
+    <string name="filter_all_genres">அனைத்தும்</string>
+    <string name="section_trending_movies">டிரெண்டிங் படங்கள்</string>
+    <string name="section_top_rated_movies">சிறந்த மதிப்பீடு பெற்ற படங்கள்</string>
+    <string name="section_discover_movies">உங்களுக்கான படங்கள்</string>
+    <string name="section_trending_tv">டிரெண்டிங் தொடர்கள்</string>
+    <string name="section_popular_tv">பிரபல தொடர்கள்</string>
+    <string name="section_discover_tv">உங்களுக்கான தொடர்கள்</string>
+    <string name="search_hint">படங்கள் &amp; தொடர்களைத் தேடுங்கள்…</string>
+    <string name="search_empty_prompt">தேட படம் அல்லது தொடர் பெயரை உள்ளிடவும்</string>
+    <string name="search_no_results">முடிவுகள் இல்லை</string>
+
+    <string name="genre_action">ஆக்‌ஷன்</string>
+    <string name="genre_comedy">நகைச்சுவை</string>
+    <string name="genre_drama">நாடகம்</string>
+    <string name="genre_thriller">த்ரில்லர்</string>
+    <string name="genre_horror">திகில்</string>
+    <string name="genre_scifi">அறிவியல் புனைவு</string>
+    <string name="genre_fantasy">ஃபேண்டஸி</string>
+    <string name="genre_romance">காதல்</string>
+    <string name="genre_crime">குற்றம்</string>
+    <string name="genre_mystery">மர்மம்</string>
+    <string name="genre_adventure">சாகசம்</string>
+    <string name="genre_animation">அனிமேஷன்</string>
+    <string name="genre_documentary">ஆவணப்படம்</string>
+    <string name="genre_family">குடும்பம்</string>
+
+    <string name="detail_watch_trailer">டிரெய்லர் பார்</string>
+    <string name="detail_no_trailer">டிரெய்லர் இல்லை</string>
+    <string name="detail_share">பகிர்</string>
+    <string name="detail_overview">சுருக்கம்</string>
+    <string name="detail_cast">நடிகர்கள்</string>
+    <string name="detail_similar">இது போன்றவை</string>
+
+    <string name="detail_add_watchlist">பட்டியல்</string>
+    <string name="detail_in_watchlist">பட்டியலில் உள்ளது</string>
+    <string name="detail_added_watchlist">பட்டியலில் சேர்க்கப்பட்டது</string>
+    <string name="detail_removed_watchlist">பட்டியலிலிருந்து நீக்கப்பட்டது</string>
+    <string name="tab_watchlist_title">என் பட்டியல்</string>
+    <string name="watchlist_filter_all">அனைத்தும்</string>
+    <string name="watchlist_filter_movies">படங்கள்</string>
+    <string name="watchlist_filter_tv">தொடர்கள்</string>
+    <string name="watchlist_empty">உங்கள் பட்டியல் காலியாக உள்ளது.\nசேமிக்க + பட்டியல் என்பதைத் தட்டவும்.</string>
+
+    <string name="error_offline">நீங்கள் ஆஃப்லைனில் உள்ளீர்கள். இணைய இணைப்பைச் சரிபார்க்கவும்.</string>
+    <string name="error_generic">தரவை ஏற்றுவதில் பிழை ஏற்பட்டது. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_unable_to_load">தற்போது உள்ளடக்கத்தை ஏற்ற முடியவில்லை.</string>
+    <string name="error_network">நெட்வொர்க் பிழை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="error_unable_details">விவரங்களை ஏற்ற முடியவில்லை.</string>
+    <string name="error_search_failed">தேடல் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="action_retry">மீண்டும் முயற்சி</string>
+    <string name="cd_toggle_theme">தீம் மாற்று</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="onboarding_horizontal_margin">20dp</dimen>
+    <dimen name="onboarding_button_height">54dp</dimen>
+    <dimen name="onboarding_button_radius">14dp</dimen>
+    <dimen name="onboarding_card_radius">16dp</dimen>
+    <dimen name="onboarding_illustration_max_height">240dp</dimen>
+    <dimen name="onboarding_title_size">25sp</dimen>
+    <dimen name="onboarding_subtitle_size">14sp</dimen>
+</resources>

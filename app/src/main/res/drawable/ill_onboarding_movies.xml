@@ -1,0 +1,92 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="200dp"
+    android:viewportWidth="240"
+    android:viewportHeight="200">
+    <!-- Soft red ambient circle -->
+    <path
+        android:fillColor="#1AE50914"
+        android:pathData="M120,100 m-82,0 a82,82 0 1,0 164,0 a82,82 0 1,0 -164,0" />
+    <!-- Left tilted poster card -->
+    <group
+        android:pivotX="82"
+        android:pivotY="112"
+        android:rotation="-10">
+        <path
+            android:fillColor="#242432"
+            android:pathData="M48,48 H108 A10,10 0 0 1 118,58 V152 A10,10 0 0 1 108,162 H48 A10,10 0 0 1 38,152 V58 A10,10 0 0 1 48,48 Z" />
+        <path
+            android:fillColor="#343448"
+            android:pathData="M48,58 H108 V124 H48 Z" />
+        <path
+            android:fillColor="#E50914"
+            android:fillAlpha="0.35"
+            android:pathData="M48,134 H92 V140 H48 Z" />
+        <path
+            android:fillColor="#A0A0B0"
+            android:fillAlpha="0.45"
+            android:pathData="M48,146 H78 V151 H48 Z" />
+    </group>
+    <!-- Right tilted poster card -->
+    <group
+        android:pivotX="158"
+        android:pivotY="112"
+        android:rotation="10">
+        <path
+            android:fillColor="#1E1E2A"
+            android:pathData="M132,48 H192 A10,10 0 0 1 202,58 V152 A10,10 0 0 1 192,162 H132 A10,10 0 0 1 122,152 V58 A10,10 0 0 1 132,48 Z" />
+        <path
+            android:fillColor="#2D2D3E"
+            android:pathData="M132,58 H192 V124 H132 Z" />
+        <path
+            android:fillColor="#FFC107"
+            android:pathData="M140,136 L142.5,141 L148,141.7 L144,145.5 L145,151 L140,148.3 L135,151 L136,145.5 L132,141.7 L137.5,141 Z" />
+        <path
+            android:fillColor="#A0A0B0"
+            android:fillAlpha="0.5"
+            android:pathData="M154,141 H186 V146 H154 Z" />
+    </group>
+    <!-- Center main featured movie poster -->
+    <path
+        android:fillColor="#14141C"
+        android:pathData="M86,32 H154 A12,12 0 0 1 166,44 V156 A12,12 0 0 1 154,168 H86 A12,12 0 0 1 74,156 V44 A12,12 0 0 1 86,32 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#E50914" />
+    <!-- Featured poster gradient artwork -->
+    <path android:pathData="M84,42 H156 A6,6 0 0 1 162,48 V126 H78 V48 A6,6 0 0 1 84,42 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="156"
+                android:endY="126"
+                android:startX="84"
+                android:startY="42"
+                android:type="linear">
+                <item android:color="#B20710" android:offset="0.0" />
+                <item android:color="#3A1018" android:offset="0.55" />
+                <item android:color="#1A1A24" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Center red play circle -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M120,84 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M114,75 L129,84 L114,93 Z" />
+    <!-- Title skeleton lines on center card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M86,138 H144 V145 H86 Z" />
+    <path
+        android:fillColor="#A0A0B0"
+        android:pathData="M86,151 H124 V156 H86 Z" />
+    <!-- Film perforations top-right accent -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M182,36 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M54,40 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>

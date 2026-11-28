@@ -1,8 +1,77 @@
 <resources>
     <string name="app_name">NetMirror</string>
 
-    <!-- Onboarding -->
+    <!-- 10-Screen Onboarding -->
     <string name="onboarding_back">Back</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onb_step_format">Step %1$d of %2$d</string>
+    <string name="onb_step_1_of_10">Step 1 of 10</string>
+    <string name="onb_step_2_of_10">Step 2 of 10</string>
+    <string name="onb_step_4_of_10">Step 4 of 10</string>
+    <string name="onb_step_5_of_10">Step 5 of 10</string>
+    <string name="onb_step_6_of_10">Step 6 of 10</string>
+    <string name="onb_step_7_of_10">Step 7 of 10</string>
+    <string name="onb_step_8_of_10">Step 8 of 10</string>
+
+    <!-- Screen 1: Language Selection -->
+    <string name="onb1_title">Choose Your Language</string>
+    <string name="onb1_subtitle">Select your preferred language for NetMirror. All menus, buttons, and labels will appear in this language.</string>
+    <string name="onb1_select_prompt">Select a language to continue</string>
+
+    <!-- Screen 2: Gender Selection -->
+    <string name="onb2_title">Choose Your Gender</string>
+    <string name="onb2_subtitle">Select one option to complete your profile setup.</string>
+    <string name="onb2_select_prompt">Select an option to continue</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_non_binary">Non-binary</string>
+    <string name="gender_prefer_not">Prefer not to say</string>
+    <string name="onb2_info_title">About this step</string>
+    <string name="onb2_info_desc">Used only for your onboarding profile. All movies and TV shows remain fully available.</string>
+
+    <!-- Screen 3: Reference Image 3 -->
+    <string name="onb3_title">What do you watch most?</string>
+    <string name="onb3_subtitle">Pick one — you can explore everything either way.</string>
+    <string name="onb3_movies_title">Movies</string>
+    <string name="onb3_movies_desc">Feature films and big-screen stories</string>
+    <string name="onb3_series_title">Series</string>
+    <string name="onb3_series_desc">Shows you can binge episode by episode</string>
+    <string name="onb3_both_title">Both equally</string>
+    <string name="onb3_both_desc">Mix of movies and series</string>
+
+    <!-- Screen 4: Discover Movies -->
+    <string name="onb4_title">Discover Movies</string>
+    <string name="onb4_desc">Explore thousands of movies across different genres, languages, and categories. Find something exciting to watch anytime.</string>
+
+    <!-- Screen 5: Explore TV Shows -->
+    <string name="onb5_title">Explore TV Shows</string>
+    <string name="onb5_desc">Discover popular TV shows, trending series, and exciting episodes. Explore entertainment from around the world.</string>
+
+    <!-- Screen 6: Find Your Favorites -->
+    <string name="onb6_title">Find Your Favorites</string>
+    <string name="onb6_desc">Browse different genres, discover trending entertainment, and find movies and TV shows that match your interests.</string>
+
+    <!-- Screen 7: High-Quality Entertainment -->
+    <string name="onb7_title">Entertainment Like Never Before</string>
+    <string name="onb7_desc">Explore your favorite movies and TV shows with a smooth and enjoyable browsing experience.</string>
+
+    <!-- Screen 8: Personal Watchlist -->
+    <string name="onb8_title">Your Favorites, All in One Place</string>
+    <string name="onb8_desc">Save your favorite movies and TV shows to your personal watchlist and find them whenever you want.</string>
+
+    <!-- Screen 9: Reference Image 5 -->
+    <string name="onb9_title">That\'s everything.</string>
+    <string name="onb9_subtitle">Net-Mirror is ready to put your home screen together.</string>
+    <string name="onb9_button">Build My Home</string>
+
+    <!-- Screen 10: Welcome to NetMirror -->
+    <string name="onb10_brand">Net-Mirror</string>
+    <string name="onb10_title">Your Entertainment Journey Starts Here!</string>
+    <string name="onb10_desc">Everything is ready. Start exploring movies and TV shows now.</string>
+    <string name="onb10_button">Get Started</string>
+
+    <!-- Profile Preference Edit Mode -->
     <string name="onboarding_step_1">Step 1 of 3</string>
     <string name="onboarding_step_2">Step 2 of 3</string>
     <string name="onboarding_step_3">Step 3 of 3</string>
@@ -14,17 +83,28 @@
     <string name="onboarding_genre_subtitle">Pick at least 2 genres. These shape your personalized recommendations.</string>
     <string name="onboarding_select_at_least_2">Select at least 2</string>
     <string name="onboarding_select_country">Select your country</string>
-    <string name="onboarding_continue">Continue</string>
     <string name="onboarding_finish">Start Watching</string>
 
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_tv_shows">TV Shows</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_profile">Profile</string>
+
     <!-- Home Personalized Sections -->
+    <string name="cd_search">Search</string>
+    <string name="cd_profile">Profile</string>
+    <string name="watch_now">Watch Now</string>
+    <string name="section_trending_now">Trending Now 🔥</string>
+    <string name="section_popular_movies">Popular Movies</string>
     <string name="section_recommended_movies">Recommended Movies For You</string>
     <string name="section_recommended_tv">Recommended TV Shows For You</string>
     <string name="section_favourite_genres">Based on Your Favourite Genres</string>
     <string name="section_popular_region">Popular in Your Region</string>
     <string name="section_trending_languages">Trending in Your Preferred Languages</string>
 
-    <!-- Phase 4: Movies, TV Shows & Search -->
+    <!-- Movies, TV Shows & Search -->
     <string name="tab_movies_title">Movies</string>
     <string name="tab_tv_title">TV Shows</string>
     <string name="filter_all_genres">All</string>
@@ -38,6 +118,22 @@
     <string name="search_empty_prompt">Type a movie or TV show name to search</string>
     <string name="search_no_results">No results found</string>
 
+    <!-- Genres -->
+    <string name="genre_action">Action</string>
+    <string name="genre_comedy">Comedy</string>
+    <string name="genre_drama">Drama</string>
+    <string name="genre_thriller">Thriller</string>
+    <string name="genre_horror">Horror</string>
+    <string name="genre_scifi">Sci-Fi</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_crime">Crime</string>
+    <string name="genre_mystery">Mystery</string>
+    <string name="genre_adventure">Adventure</string>
+    <string name="genre_animation">Animation</string>
+    <string name="genre_documentary">Documentary</string>
+    <string name="genre_family">Family</string>
+
     <!-- Detail Screen -->
     <string name="detail_watch_trailer">Watch Trailer</string>
     <string name="detail_no_trailer">Trailer unavailable</string>
@@ -46,7 +142,7 @@
     <string name="detail_cast">Cast</string>
     <string name="detail_similar">More Like This</string>
 
-    <!-- Phase 7: Watchlist -->
+    <!-- Watchlist -->
     <string name="detail_add_watchlist">Watchlist</string>
     <string name="detail_in_watchlist">In Watchlist</string>
     <string name="detail_added_watchlist">Added to Watchlist</string>
@@ -57,9 +153,13 @@
     <string name="watchlist_filter_tv">TV Shows</string>
     <string name="watchlist_empty">Your watchlist is empty.\nTap + Watchlist on any movie or show to save it here.</string>
 
-    <!-- Phase 8: Loading, Error & Theme -->
+    <!-- Loading, Error & Theme -->
     <string name="error_offline">You are offline. Check your internet connection and try again.</string>
     <string name="error_generic">Something went wrong while loading data. Please try again.</string>
+    <string name="error_unable_to_load">Unable to load content right now.</string>
+    <string name="error_network">Network error. Please try again.</string>
+    <string name="error_unable_details">Unable to load details.</string>
+    <string name="error_search_failed">Search failed. Please try again.</string>
     <string name="action_retry">Retry</string>
     <string name="cd_toggle_theme">Toggle theme</string>
 </resources>

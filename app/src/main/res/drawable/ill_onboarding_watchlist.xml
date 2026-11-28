@@ -1,0 +1,68 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="200dp"
+    android:viewportWidth="240"
+    android:viewportHeight="200">
+    <!-- Ambient red glow circle -->
+    <path
+        android:fillColor="#1AE50914"
+        android:pathData="M120,100 m-82,0 a82,82 0 1,0 164,0 a82,82 0 1,0 -164,0" />
+    <!-- Background stacked card -->
+    <path
+        android:fillColor="#262636"
+        android:pathData="M64,34 H176 A12,12 0 0 1 188,46 V148 A12,12 0 0 1 176,160 H64 A12,12 0 0 1 52,148 V46 A12,12 0 0 1 64,34 Z" />
+    <!-- Foreground watchlist card -->
+    <path android:pathData="M48,50 H164 A14,14 0 0 1 178,64 V162 A14,14 0 0 1 164,176 H48 A14,14 0 0 1 34,162 V64 A14,14 0 0 1 48,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="178"
+                android:endY="176"
+                android:startX="34"
+                android:startY="50"
+                android:type="linear">
+                <item android:color="#1E1E2A" android:offset="0.0" />
+                <item android:color="#14141C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48,50 H164 A14,14 0 0 1 178,64 V162 A14,14 0 0 1 164,176 H48 A14,14 0 0 1 34,162 V64 A14,14 0 0 1 48,50 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#38384C" />
+    <!-- Saved item row 1 -->
+    <path
+        android:fillColor="#B20710"
+        android:pathData="M48,68 H74 A6,6 0 0 1 80,74 V96 A6,6 0 0 1 74,102 H48 A6,6 0 0 1 42,96 V74 A6,6 0 0 1 48,68 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M92,76 H152 V83 H92 Z" />
+    <path
+        android:fillColor="#A0A0B0"
+        android:pathData="M92,90 H134 V95 H92 Z" />
+    <!-- Saved item row 2 -->
+    <path
+        android:fillColor="#2D2D40"
+        android:pathData="M48,116 H74 A6,6 0 0 1 80,122 V144 A6,6 0 0 1 74,150 H48 A6,6 0 0 1 42,144 V122 A6,6 0 0 1 48,116 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M92,124 H146 V131 H92 Z" />
+    <path
+        android:fillColor="#A0A0B0"
+        android:pathData="M92,138 H128 V143 H92 Z" />
+    <!-- Floating Red Bookmark Ribbon Badge -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M180,36 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M172,24 H188 A2,2 0 0 1 190,26 V49 L180,43 L170,49 V26 A2,2 0 0 1 172,24 Z" />
+    <!-- Small check accent -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M188,136 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M182,136 L186,140 L195,131 L197,133 L186,144 L180,138 Z" />
+</vector>

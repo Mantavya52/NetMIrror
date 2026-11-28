@@ -1,19 +1,25 @@
 package com.example.netmirror.ui.onboarding;
 
 import android.content.Context;
+import android.content.res.ColorStateList;
 import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 
 import com.example.netmirror.R;
 import com.example.netmirror.databinding.ItemOnboardingChipBinding;
+import com.google.android.material.button.MaterialButton;
+import com.google.android.material.card.MaterialCardView;
 
 /**
- * Shared UI helper for inflating and styling rounded onboarding chips.
+ * Shared UI helper for onboarding chips, selectable cards, step dots, and segmented progress bars.
  */
 final class OnboardingUiHelper {
 
@@ -57,9 +63,109 @@ final class OnboardingUiHelper {
         }
     }
 
+    static void styleSelectableCard(MaterialCardView card, TextView primary,
+                                    @Nullable TextView secondary, @Nullable ImageView checkIcon,
+                                    boolean isSelected, boolean solidRedFill) {
+        Context ctx = card.getContext();
+        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
+        int redSoft = ContextCompat.getColor(ctx, R.color.nmirror_red_soft);
+        int white = ContextCompat.getColor(ctx, R.color.text_primary_dark);
+        int surface = resolveAttr(ctx, com.google.android.material.R.attr.colorSurface);
+        int surfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
+        int onSurface = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurface);
+        int onSurfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurfaceVariant);
+
+        if (isSelected) {
+            card.setStrokeColor(red);
+            card.setStrokeWidth(dpToPx(ctx, 2));
+            if (solidRedFill) {
+                card.setCardBackgroundColor(red);
+                primary.setTextColor(white);
+                if (secondary != null) secondary.setTextColor(white);
+            } else {
+                card.setCardBackgroundColor(redSoft);
+                primary.setTextColor(onSurface);
+                if (secondary != null) secondary.setTextColor(onSurfaceVariant);
+            }
+            if (checkIcon != null) {
+                checkIcon.setVisibility(View.VISIBLE);
+            }
+        } else {
+            card.setStrokeColor(surfaceVariant);
+            card.setStrokeWidth(dpToPx(ctx, 1.5f));
+            card.setCardBackgroundColor(surface);
+            primary.setTextColor(onSurface);
+            if (secondary != null) secondary.setTextColor(onSurfaceVariant);
+            if (checkIcon != null) {
+                checkIcon.setVisibility(View.INVISIBLE);
+            }
+        }
+    }
+
+    static void styleActionButton(MaterialButton button, boolean enabled, String label) {
+        Context ctx = button.getContext();
+        button.setEnabled(enabled);
+        button.setText(label);
+
+        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
+        int white = ContextCompat.getColor(ctx, R.color.text_primary_dark);
+        int disabledBg = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
+        int disabledText = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurfaceVariant);
+
+        if (enabled) {
+            button.setBackgroundTintList(ColorStateList.valueOf(red));
+            button.setTextColor(white);
+        } else {
+            button.setBackgroundTintList(ColorStateList.valueOf(disabledBg));
+            button.setTextColor(disabledText);
+        }
+    }
+
+    static void renderDots(LinearLayout container, int activeIndex, int totalCount) {
+        if (container == null) return;
+        Context ctx = container.getContext();
+        container.removeAllViews();
+        int margin = dpToPx(ctx, 4);
+        for (int i = 0; i < totalCount; i++) {
+            ImageView dot = new ImageView(ctx);
+            dot.setImageResource(i == activeIndex
+                    ? R.drawable.bg_dot_active
+                    : R.drawable.bg_onboarding_dot_inactive);
+            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            params.setMargins(margin, 0, margin, 0);
+            container.addView(dot, params);
+        }
+    }
+
+    static void renderSegments(LinearLayout container, int filledCount, int totalCount) {
+        if (container == null) return;
+        Context ctx = container.getContext();
+        container.removeAllViews();
+        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
+        int inactive = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
+        int height = dpToPx(ctx, 3);
+        int gap = dpToPx(ctx, 4);
+
+        for (int i = 0; i < totalCount; i++) {
+            View segment = new View(ctx);
+            segment.setBackgroundColor(i < filledCount ? red : inactive);
+            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, height, 1f);
+            if (i < totalCount - 1) {
+                params.setMarginEnd(gap);
+            }
+            container.addView(segment, params);
+        }
+    }
+
     static int resolveAttr(Context context, int attr) {
         TypedValue tv = new TypedValue();
         context.getTheme().resolveAttribute(attr, tv, true);
         return tv.data;
+    }
+
+    private static int dpToPx(Context context, float dp) {
+        return Math.round(TypedValue.applyDimension(
+                TypedValue.COMPLEX_UNIT_DIP, dp, context.getResources().getDisplayMetrics()));
     }
 }

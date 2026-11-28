@@ -28,7 +28,11 @@ public final class StateOverlayHelper {
                 overlay.overlayRoot.setVisibility(View.VISIBLE);
                 overlay.progressBar.setVisibility(View.GONE);
                 overlay.layoutError.setVisibility(View.VISIBLE);
-                overlay.tvErrorMessage.setText(state.message);
+                if (state.messageResId != 0) {
+                    overlay.tvErrorMessage.setText(state.messageResId);
+                } else {
+                    overlay.tvErrorMessage.setText(state.message);
+                }
                 break;
             case SUCCESS:
                 overlay.overlayRoot.setVisibility(View.GONE);

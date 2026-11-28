@@ -1,0 +1,75 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="200dp"
+    android:viewportWidth="240"
+    android:viewportHeight="200">
+    <!-- Ambient circle -->
+    <path
+        android:fillColor="#1AE50914"
+        android:pathData="M120,100 m-82,0 a82,82 0 1,0 164,0 a82,82 0 1,0 -164,0" />
+    <!-- Widescreen TV bezel -->
+    <path
+        android:fillColor="#14141C"
+        android:pathData="M34,36 H206 A12,12 0 0 1 218,48 V138 A12,12 0 0 1 206,150 H34 A12,12 0 0 1 22,138 V48 A12,12 0 0 1 34,36 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#3A3A4E" />
+    <!-- TV screen gradient -->
+    <path android:pathData="M38,44 H202 A6,6 0 0 1 208,50 V136 A6,6 0 0 1 202,142 H38 A6,6 0 0 1 32,136 V50 A6,6 0 0 1 38,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="202"
+                android:endY="142"
+                android:startX="38"
+                android:startY="44"
+                android:type="linear">
+                <item android:color="#261018" android:offset="0.0" />
+                <item android:color="#191926" android:offset="0.6" />
+                <item android:color="#3D0A12" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Episode badge -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M44,54 H90 A6,6 0 0 1 96,60 V68 A6,6 0 0 1 90,74 H44 A6,6 0 0 1 38,68 V60 A6,6 0 0 1 44,54 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,62 H86 V66 H48 Z" />
+    <!-- Play circle in TV center -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M120,92 m-19,0 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M114,83 L129,92 L114,101 Z" />
+    <!-- Progress bar at bottom of TV screen -->
+    <path
+        android:fillColor="#44FFFFFF"
+        android:pathData="M42,126 H198 V130 H42 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M42,126 H146 V130 H42 Z" />
+    <!-- TV stand -->
+    <path
+        android:fillColor="#2E2E3E"
+        android:pathData="M108,150 H132 V162 H108 Z" />
+    <path
+        android:fillColor="#3A3A4E"
+        android:pathData="M78,162 H162 A4,4 0 0 1 166,166 V168 A4,4 0 0 1 162,172 H78 A4,4 0 0 1 74,168 V166 A4,4 0 0 1 78,162 Z" />
+    <!-- Episode cards floating on right -->
+    <path
+        android:fillColor="#242432"
+        android:pathData="M148,118 H212 A8,8 0 0 1 220,126 V164 A8,8 0 0 1 212,172 H148 A8,8 0 0 1 140,164 V126 A8,8 0 0 1 148,118 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#E50914" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,132 H198 V138 H150 Z" />
+    <path
+        android:fillColor="#A0A0B0"
+        android:pathData="M150,145 H188 V150 H150 Z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M150,157 H176 V162 H150 Z" />
+</vector>

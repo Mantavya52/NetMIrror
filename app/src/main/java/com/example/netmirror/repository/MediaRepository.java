@@ -3,6 +3,7 @@ package com.example.netmirror.repository;
 import androidx.annotation.Nullable;
 import androidx.lifecycle.MutableLiveData;
 
+import com.example.netmirror.R;
 import com.example.netmirror.model.CastMember;
 import com.example.netmirror.model.CreditsResponse;
 import com.example.netmirror.model.MediaDetail;
@@ -46,14 +47,14 @@ public class MediaRepository {
                     if (stateTarget != null) stateTarget.postValue(Resource.success(null));
                 } else {
                     target.postValue(Collections.emptyList());
-                    if (stateTarget != null) stateTarget.postValue(Resource.error("Unable to load content right now."));
+                    if (stateTarget != null) stateTarget.postValue(Resource.error(R.string.error_unable_to_load));
                 }
             }
 
             @Override
             public void onFailure(Call<PagedResponse<MediaItem>> c, Throwable t) {
                 target.postValue(Collections.emptyList());
-                if (stateTarget != null) stateTarget.postValue(Resource.error("Network error. Please try again."));
+                if (stateTarget != null) stateTarget.postValue(Resource.error(R.string.error_network));
             }
         });
     }
@@ -74,13 +75,13 @@ public class MediaRepository {
                     if (stateTarget != null) stateTarget.postValue(Resource.success(null));
                 } else {
                     target.postValue(null);
-                    if (stateTarget != null) stateTarget.postValue(Resource.error("Unable to load details."));
+                    if (stateTarget != null) stateTarget.postValue(Resource.error(R.string.error_unable_details));
                 }
             }
             @Override
             public void onFailure(Call<MediaDetail> c, Throwable t) {
                 target.postValue(null);
-                if (stateTarget != null) stateTarget.postValue(Resource.error("Network error. Please try again."));
+                if (stateTarget != null) stateTarget.postValue(Resource.error(R.string.error_network));
             }
         });
     }
@@ -178,7 +179,7 @@ public class MediaRepository {
                         if (stateTarget != null) {
                             stateTarget.postValue(anySuccess.get()
                                     ? Resource.success(null)
-                                    : Resource.error("Unable to load content right now."));
+                                    : Resource.error(R.string.error_unable_to_load));
                         }
                     }
                 }
@@ -190,7 +191,7 @@ public class MediaRepository {
                         if (stateTarget != null) {
                             stateTarget.postValue(anySuccess.get()
                                     ? Resource.success(null)
-                                    : Resource.error("Network error. Please try again."));
+                                    : Resource.error(R.string.error_network));
                         }
                     }
                 }
@@ -317,13 +318,13 @@ public class MediaRepository {
                     if (stateTarget != null) stateTarget.postValue(Resource.success(null));
                 } else {
                     target.postValue(Collections.emptyList());
-                    if (stateTarget != null) stateTarget.postValue(Resource.error("Search failed. Please try again."));
+                    if (stateTarget != null) stateTarget.postValue(Resource.error(R.string.error_search_failed));
                 }
             }
             @Override
             public void onFailure(Call<PagedResponse<MediaItem>> c, Throwable t) {
                 target.postValue(Collections.emptyList());
-                if (stateTarget != null) stateTarget.postValue(Resource.error("Network error. Please try again."));
+                if (stateTarget != null) stateTarget.postValue(Resource.error(R.string.error_network));
             }
         });
     }

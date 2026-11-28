@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">NetMirror</string>
+
+    <string name="onboarding_back">वापस</string>
+    <string name="onboarding_continue">जारी रखें</string>
+    <string name="onboarding_next">अगला</string>
+    <string name="onb_step_format">चरण %1$d / %2$d</string>
+    <string name="onb_step_1_of_10">चरण 1 / 10</string>
+    <string name="onb_step_2_of_10">चरण 2 / 10</string>
+    <string name="onb_step_4_of_10">चरण 4 / 10</string>
+    <string name="onb_step_5_of_10">चरण 5 / 10</string>
+    <string name="onb_step_6_of_10">चरण 6 / 10</string>
+    <string name="onb_step_7_of_10">चरण 7 / 10</string>
+    <string name="onb_step_8_of_10">चरण 8 / 10</string>
+
+    <string name="onb1_title">अपनी भाषा चुनें</string>
+    <string name="onb1_subtitle">NetMirror के लिए अपनी पसंदीदा भाषा चुनें। सभी मेनू, बटन और लेबल इसी भाषा में दिखेंगे।</string>
+    <string name="onb1_select_prompt">जारी रखने के लिए भाषा चुनें</string>
+
+    <string name="onb2_title">अपना लिंग चुनें</string>
+    <string name="onb2_subtitle">अपनी प्रोफ़ाइल सेटअप पूरा करने के लिए एक विकल्प चुनें।</string>
+    <string name="onb2_select_prompt">जारी रखने के लिए एक विकल्प चुनें</string>
+    <string name="gender_female">महिला</string>
+    <string name="gender_male">पुरुष</string>
+    <string name="gender_non_binary">नॉन-बाइनरी</string>
+    <string name="gender_prefer_not">बताना नहीं चाहते</string>
+    <string name="onb2_info_title">इस चरण के बारे में</string>
+    <string name="onb2_info_desc">यह केवल आपकी ऑनबोर्डिंग प्रोफ़ाइल के लिए है। सभी फ़िल्में और टीवी शो पूरी तरह उपलब्ध रहेंगे।</string>
+
+    <string name="onb3_title">आप सबसे ज़्यादा क्या देखते हैं?</string>
+    <string name="onb3_subtitle">एक चुनें — आप दोनों तरह से सब कुछ एक्सप्लोर कर सकते हैं।</string>
+    <string name="onb3_movies_title">फ़िल्में</string>
+    <string name="onb3_movies_desc">फ़ीचर फ़िल्में और बड़े पर्दे की कहानियाँ</string>
+    <string name="onb3_series_title">सीरीज़</string>
+    <string name="onb3_series_desc">ऐसे शो जिन्हें आप एपिसोड दर एपिसोड देख सकते हैं</string>
+    <string name="onb3_both_title">दोनों बराबर</string>
+    <string name="onb3_both_desc">फ़िल्मों और सीरीज़ का मिश्रण</string>
+
+    <string name="onb4_title">फ़िल्में खोजें</string>
+    <string name="onb4_desc">विभिन्न शैलियों, भाषाओं और श्रेणियों में हज़ारों फ़िल्में देखें। कभी भी कुछ रोमांचक खोजें।</string>
+
+    <string name="onb5_title">टीवी शो एक्सप्लोर करें</string>
+    <string name="onb5_desc">लोकप्रिय टीवी शो, ट्रेंडिंग सीरीज़ और रोमांचक एपिसोड खोजें। दुनिया भर के मनोरंजन का आनंद लें।</string>
+
+    <string name="onb6_title">अपनी पसंद खोजें</string>
+    <string name="onb6_desc">अलग-अलग शैलियाँ ब्राउज़ करें, ट्रेंडिंग मनोरंजन खोजें और अपनी पसंद की फ़िल्में व शो पाएं।</string>
+
+    <string name="onb7_title">मनोरंजन जैसा पहले कभी नहीं</string>
+    <string name="onb7_desc">सहज और आनंददायक ब्राउज़िंग अनुभव के साथ अपनी पसंदीदा फ़िल्मों और टीवी शो का आनंद लें।</string>
+
+    <string name="onb8_title">आपकी पसंद, एक ही जगह पर</string>
+    <string name="onb8_desc">अपनी पसंदीदा फ़िल्मों और टीवी शो को अपनी व्यक्तिगत वॉचलिस्ट में सहेजें और जब चाहें तब पाएं।</string>
+
+    <string name="onb9_title">सब तैयार है।</string>
+    <string name="onb9_subtitle">Net-Mirror आपकी होम स्क्रीन तैयार करने के लिए तैयार है।</string>
+    <string name="onb9_button">मेरा होम बनाएं</string>
+
+    <string name="onb10_brand">Net-Mirror</string>
+    <string name="onb10_title">आपकी मनोरंजन यात्रा यहाँ से शुरू होती है!</string>
+    <string name="onb10_desc">सब कुछ तैयार है। अभी फ़िल्में और टीवी शो एक्सप्लोर करना शुरू करें।</string>
+    <string name="onb10_button">शुरू करें</string>
+
+    <string name="onboarding_step_1">चरण 1 / 3</string>
+    <string name="onboarding_step_2">चरण 2 / 3</string>
+    <string name="onboarding_step_3">चरण 3 / 3</string>
+    <string name="onboarding_lang_question">आप किन भाषाओं में देखना पसंद करते हैं?</string>
+    <string name="onboarding_lang_subtitle">कम से कम 2 चुनें।</string>
+    <string name="onboarding_country_question">आप किस देश से देख रहे हैं?</string>
+    <string name="onboarding_country_subtitle">एक देश चुनें।</string>
+    <string name="onboarding_genre_question">आपको क्या देखना पसंद है?</string>
+    <string name="onboarding_genre_subtitle">कम से कम 2 शैलियाँ चुनें।</string>
+    <string name="onboarding_select_at_least_2">कम से कम 2 चुनें</string>
+    <string name="onboarding_select_country">अपना देश चुनें</string>
+    <string name="onboarding_finish">देखना शुरू करें</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_movies">फ़िल्में</string>
+    <string name="nav_tv_shows">टीवी शो</string>
+    <string name="nav_watchlist">वॉचलिस्ट</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+
+    <string name="cd_search">खोजें</string>
+    <string name="cd_profile">प्रोफ़ाइल</string>
+    <string name="watch_now">अभी देखें</string>
+    <string name="section_trending_now">अभी ट्रेंडिंग 🔥</string>
+    <string name="section_popular_movies">लोकप्रिय फ़िल्में</string>
+    <string name="section_recommended_movies">आपके लिए अनुशंसित फ़िल्में</string>
+    <string name="section_recommended_tv">आपके लिए अनुशंसित टीवी शो</string>
+    <string name="section_favourite_genres">आपकी पसंदीदा शैलियों के आधार पर</string>
+    <string name="section_popular_region">आपके क्षेत्र में लोकप्रिय</string>
+    <string name="section_trending_languages">आपकी पसंदीदा भाषाओं में ट्रेंडिंग</string>
+
+    <string name="tab_movies_title">फ़िल्में</string>
+    <string name="tab_tv_title">टीवी शो</string>
+    <string name="filter_all_genres">सभी</string>
+    <string name="section_trending_movies">ट्रेंडिंग फ़िल्में</string>
+    <string name="section_top_rated_movies">टॉप रेटेड फ़िल्में</string>
+    <string name="section_discover_movies">फ़िल्मों में आपके लिए</string>
+    <string name="section_trending_tv">ट्रेंडिंग टीवी शो</string>
+    <string name="section_popular_tv">लोकप्रिय टीवी शो</string>
+    <string name="section_discover_tv">टीवी शो में आपके लिए</string>
+    <string name="search_hint">फ़िल्में और टीवी शो खोजें…</string>
+    <string name="search_empty_prompt">खोजने के लिए फ़िल्म या टीवी शो का नाम लिखें</string>
+    <string name="search_no_results">कोई परिणाम नहीं मिला</string>
+
+    <string name="genre_action">एक्शन</string>
+    <string name="genre_comedy">कॉमेडी</string>
+    <string name="genre_drama">ड्रामा</string>
+    <string name="genre_thriller">थ्रिलर</string>
+    <string name="genre_horror">हॉरर</string>
+    <string name="genre_scifi">साइ-फ़ाई</string>
+    <string name="genre_fantasy">फ़ैंटेसी</string>
+    <string name="genre_romance">रोमांस</string>
+    <string name="genre_crime">क्राइम</string>
+    <string name="genre_mystery">मिस्ट्री</string>
+    <string name="genre_adventure">एडवेंचर</string>
+    <string name="genre_animation">एनिमेशन</string>
+    <string name="genre_documentary">डॉक्यूमेंट्री</string>
+    <string name="genre_family">फ़ैमिली</string>
+
+    <string name="detail_watch_trailer">ट्रेलर देखें</string>
+    <string name="detail_no_trailer">ट्रेलर उपलब्ध नहीं है</string>
+    <string name="detail_share">साझा करें</string>
+    <string name="detail_overview">सारांश</string>
+    <string name="detail_cast">कलाकार</string>
+    <string name="detail_similar">इसी तरह के और</string>
+
+    <string name="detail_add_watchlist">वॉचलिस्ट</string>
+    <string name="detail_in_watchlist">वॉचलिस्ट में</string>
+    <string name="detail_added_watchlist">वॉचलिस्ट में जोड़ा गया</string>
+    <string name="detail_removed_watchlist">वॉचलिस्ट से हटाया गया</string>
+    <string name="tab_watchlist_title">मेरी वॉचलिस्ट</string>
+    <string name="watchlist_filter_all">सभी</string>
+    <string name="watchlist_filter_movies">फ़िल्में</string>
+    <string name="watchlist_filter_tv">टीवी शो</string>
+    <string name="watchlist_empty">आपकी वॉचलिस्ट खाली है।\nकिसी भी फ़िल्म या शो को यहाँ सहेजने के लिए + वॉचलिस्ट पर टैप करें।</string>
+
+    <string name="error_offline">आप ऑफ़लाइन हैं। अपना इंटरनेट कनेक्शन जांचें और पुनः प्रयास करें।</string>
+    <string name="error_generic">डेटा लोड करते समय कुछ गलत हो गया। कृपया पुनः प्रयास करें।</string>
+    <string name="error_unable_to_load">अभी सामग्री लोड नहीं हो सकी।</string>
+    <string name="error_network">नेटवर्क त्रुटि। कृपया पुनः प्रयास करें।</string>
+    <string name="error_unable_details">विवरण लोड नहीं हो सका।</string>
+    <string name="error_search_failed">खोज विफल रही। कृपया पुनः प्रयास करें।</string>
+    <string name="action_retry">पुनः प्रयास करें</string>
+    <string name="cd_toggle_theme">थीम बदलें</string>
+</resources>

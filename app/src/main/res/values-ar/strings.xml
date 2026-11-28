@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">NetMirror</string>
+
+    <string name="onboarding_back">رجوع</string>
+    <string name="onboarding_continue">متابعة</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onb_step_format">الخطوة %1$d من %2$d</string>
+    <string name="onb_step_1_of_10">الخطوة 1 من 10</string>
+    <string name="onb_step_2_of_10">الخطوة 2 من 10</string>
+    <string name="onb_step_4_of_10">الخطوة 4 من 10</string>
+    <string name="onb_step_5_of_10">الخطوة 5 من 10</string>
+    <string name="onb_step_6_of_10">الخطوة 6 من 10</string>
+    <string name="onb_step_7_of_10">الخطوة 7 من 10</string>
+    <string name="onb_step_8_of_10">الخطوة 8 من 10</string>
+
+    <string name="onb1_title">اختر لغتك</string>
+    <string name="onb1_subtitle">اختر لغتك المفضلة لتطبيق NetMirror. ستظهر جميع القوائم والأزرار والنصوص بهذه اللغة.</string>
+    <string name="onb1_select_prompt">اختر لغة للمتابعة</string>
+
+    <string name="onb2_title">اختر الجنس</string>
+    <string name="onb2_subtitle">اختر خيارًا واحدًا لإكمال إعداد ملفك الشخصي.</string>
+    <string name="onb2_select_prompt">اختر خيارًا للمتابعة</string>
+    <string name="gender_female">أنثى</string>
+    <string name="gender_male">ذكر</string>
+    <string name="gender_non_binary">غير ثنائي</string>
+    <string name="gender_prefer_not">أفضل عدم القول</string>
+    <string name="onb2_info_title">حول هذه الخطوة</string>
+    <string name="onb2_info_desc">يُستخدم فقط لملفك الشخصي. تظل جميع الأفلام والمسلسلات متاحة بالكامل.</string>
+
+    <string name="onb3_title">ماذا تشاهد أكثر؟</string>
+    <string name="onb3_subtitle">اختر واحدًا — يمكنك استكشاف كل شيء في أي وقت.</string>
+    <string name="onb3_movies_title">أفلام</string>
+    <string name="onb3_movies_desc">أفلام روائية وقصص الشاشة الكبيرة</string>
+    <string name="onb3_series_title">مسلسلات</string>
+    <string name="onb3_series_desc">عروض يمكنك متابعتها حلقة بحلقة</string>
+    <string name="onb3_both_title">كلاهما بالتساوي</string>
+    <string name="onb3_both_desc">مزيج من الأفلام والمسلسلات</string>
+
+    <string name="onb4_title">اكتشف الأفلام</string>
+    <string name="onb4_desc">استكشف آلاف الأفلام عبر مختلف الأنواع واللغات والفئات في أي وقت.</string>
+
+    <string name="onb5_title">استكشف المسلسلات</string>
+    <string name="onb5_desc">اكتشف المسلسلات الشهيرة والأكثر رواجًا والحلقات المثيرة من حول العالم.</string>
+
+    <string name="onb6_title">اعثر على مفضلاتك</string>
+    <string name="onb6_desc">تصفح الأنواع المختلفة واكتشف العروض الرائجة واعثر على ما يناسب ذوقك.</string>
+
+    <string name="onb7_title">ترفيه لا مثيل له</string>
+    <string name="onb7_desc">استكشف أفلامك ومسلسلاتك المفضلة بتجربة تصفح سلسة وممتعة.</string>
+
+    <string name="onb8_title">مفضلاتك في مكان واحد</string>
+    <string name="onb8_desc">احفظ أفلامك ومسلسلاتك المفضلة في قائمة المشاهدة الخاصة بك للوصول إليها متى شئت.</string>
+
+    <string name="onb9_title">هذا كل شيء.</string>
+    <string name="onb9_subtitle">Net-Mirror جاهز لإعداد شاشتك الرئيسية.</string>
+    <string name="onb9_button">إنشاء شاشتي الرئيسية</string>
+
+    <string name="onb10_brand">Net-Mirror</string>
+    <string name="onb10_title">رحلتك الترفيهية تبدأ هنا!</string>
+    <string name="onb10_desc">كل شيء جاهز. ابدأ استكشاف الأفلام والمسلسلات الآن.</string>
+    <string name="onb10_button">ابدأ الآن</string>
+
+    <string name="onboarding_step_1">الخطوة 1 من 3</string>
+    <string name="onboarding_step_2">الخطوة 2 من 3</string>
+    <string name="onboarding_step_3">الخطوة 3 من 3</string>
+    <string name="onboarding_lang_question">ما اللغات التي تشاهدها؟</string>
+    <string name="onboarding_lang_subtitle">اختر لغتين على الأقل.</string>
+    <string name="onboarding_country_question">من أي بلد تشاهد؟</string>
+    <string name="onboarding_country_subtitle">اختر بلدًا واحدًا.</string>
+    <string name="onboarding_genre_question">ماذا تستمتع بمشاهدته؟</string>
+    <string name="onboarding_genre_subtitle">اختر نوعين على الأقل.</string>
+    <string name="onboarding_select_at_least_2">اختر 2 على الأقل</string>
+    <string name="onboarding_select_country">اختر بلدك</string>
+    <string name="onboarding_finish">ابدأ المشاهدة</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_movies">أفلام</string>
+    <string name="nav_tv_shows">مسلسلات</string>
+    <string name="nav_watchlist">قائمتي</string>
+    <string name="nav_profile">الملف</string>
+
+    <string name="cd_search">بحث</string>
+    <string name="cd_profile">الملف الشخصي</string>
+    <string name="watch_now">شاهد الآن</string>
+    <string name="section_trending_now">الأكثر رواجًا 🔥</string>
+    <string name="section_popular_movies">أفلام شائعة</string>
+    <string name="section_recommended_movies">أفلام مقترحة لك</string>
+    <string name="section_recommended_tv">مسلسلات مقترحة لك</string>
+    <string name="section_favourite_genres">حسب أنواعك المفضلة</string>
+    <string name="section_popular_region">شائع في منطقتك</string>
+    <string name="section_trending_languages">رائج بلغتك المفضلة</string>
+
+    <string name="tab_movies_title">الأفلام</string>
+    <string name="tab_tv_title">المسلسلات</string>
+    <string name="filter_all_genres">الكل</string>
+    <string name="section_trending_movies">أفلام رائجة</string>
+    <string name="section_top_rated_movies">الأعلى تقييمًا</string>
+    <string name="section_discover_movies">لك في الأفلام</string>
+    <string name="section_trending_tv">مسلسلات رائجة</string>
+    <string name="section_popular_tv">مسلسلات شائعة</string>
+    <string name="section_discover_tv">لك في المسلسلات</string>
+    <string name="search_hint">ابحث عن أفلام ومسلسلات…</string>
+    <string name="search_empty_prompt">اكتب اسم فيلم أو مسلسل للبحث</string>
+    <string name="search_no_results">لا توجد نتائج</string>
+
+    <string name="genre_action">أكشن</string>
+    <string name="genre_comedy">كوميديا</string>
+    <string name="genre_drama">دراما</string>
+    <string name="genre_thriller">إثارة</string>
+    <string name="genre_horror">رعب</string>
+    <string name="genre_scifi">خيال علمي</string>
+    <string name="genre_fantasy">فانتازيا</string>
+    <string name="genre_romance">رومانسي</string>
+    <string name="genre_crime">جريمة</string>
+    <string name="genre_mystery">غموض</string>
+    <string name="genre_adventure">مغامرة</string>
+    <string name="genre_animation">رسوم متحركة</string>
+    <string name="genre_documentary">وثائقي</string>
+    <string name="genre_family">عائلي</string>
+
+    <string name="detail_watch_trailer">مشاهدة الإعلان</string>
+    <string name="detail_no_trailer">الإعلان غير متاح</string>
+    <string name="detail_share">مشاركة</string>
+    <string name="detail_overview">نظرة عامة</string>
+    <string name="detail_cast">طاقم العمل</string>
+    <string name="detail_similar">مشابه</string>
+
+    <string name="detail_add_watchlist">قائمتي</string>
+    <string name="detail_in_watchlist">في قائمتي</string>
+    <string name="detail_added_watchlist">تمت الإضافة إلى قائمتي</string>
+    <string name="detail_removed_watchlist">تمت الإزالة من قائمتي</string>
+    <string name="tab_watchlist_title">قائمة المشاهدة</string>
+    <string name="watchlist_filter_all">الكل</string>
+    <string name="watchlist_filter_movies">أفلام</string>
+    <string name="watchlist_filter_tv">مسلسلات</string>
+    <string name="watchlist_empty">قائمتك فارغة.\nاضغط على + قائمتي لحفظ أي فيلم أو مسلسل هنا.</string>
+
+    <string name="error_offline">أنت غير متصل. تحقق من اتصال الإنترنت وحاول مجددًا.</string>
+    <string name="error_generic">حدث خطأ أثناء تحميل البيانات. حاول مرة أخرى.</string>
+    <string name="error_unable_to_load">تعذر تحميل المحتوى حاليًا.</string>
+    <string name="error_network">خطأ في الشبكة. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_unable_details">تعذر تحميل التفاصيل.</string>
+    <string name="error_search_failed">فشل البحث. يرجى المحاولة مرة أخرى.</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="cd_toggle_theme">تبديل المظهر</string>
+</resources>

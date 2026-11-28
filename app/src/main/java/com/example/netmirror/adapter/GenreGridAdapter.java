@@ -13,6 +13,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.example.netmirror.R;
 import com.example.netmirror.databinding.ItemGenreCardBinding;
 import com.example.netmirror.model.GenreOption;
+import com.example.netmirror.util.PreferenceOptionsProvider;
 
 import java.util.HashSet;
 import java.util.List;
@@ -71,7 +72,8 @@ public class GenreGridAdapter extends RecyclerView.Adapter<GenreGridAdapter.Genr
 
         void bind(GenreOption option, boolean isSelected, OnGenreClickListener listener) {
             Context ctx = binding.getRoot().getContext();
-            binding.tvGenreName.setText(option.getName());
+            binding.tvGenreName.setText(PreferenceOptionsProvider.getLocalizedGenreName(
+                    ctx, option.getMovieGenreId(), option.getName()));
             binding.ivGenreIcon.setImageResource(option.getIconResId());
 
             int redColor = ContextCompat.getColor(ctx, R.color.nmirror_red);

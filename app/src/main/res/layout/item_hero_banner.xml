@@ -69,7 +69,7 @@
                     android:backgroundTint="@color/text_primary_dark"
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
-                    android:text="Watch Now"
+                    android:text="@string/watch_now"
                     android:textAllCaps="false"
                     android:textColor="@color/bg_dark"
                     android:textSize="13sp"

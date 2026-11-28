@@ -57,7 +57,7 @@
                     android:layout_width="40dp"
                     android:layout_height="40dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
-                    android:contentDescription="Search"
+                    android:contentDescription="@string/cd_search"
                     android:src="@drawable/ic_search"
                     app:tint="?attr/colorOnSurface" />
 
@@ -66,7 +66,7 @@
                     android:layout_width="40dp"
                     android:layout_height="40dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
-                    android:contentDescription="Profile"
+                    android:contentDescription="@string/cd_profile"
                     android:src="@drawable/ic_profile"
                     app:tint="?attr/colorOnSurface" />
             </LinearLayout>
@@ -94,7 +94,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="18dp"
-                android:text="Trending Now 🔥"
+                android:text="@string/section_trending_now"
                 android:textColor="?attr/colorOnSurface"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -224,7 +224,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="16dp"
                 android:layout_marginTop="18dp"
-                android:text="Popular Movies"
+                android:text="@string/section_popular_movies"
                 android:textColor="?attr/colorOnSurface"
                 android:textSize="17sp"
                 android:textStyle="bold" />

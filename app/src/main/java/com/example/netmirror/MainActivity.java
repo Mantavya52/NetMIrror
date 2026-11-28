@@ -6,7 +6,6 @@ import android.os.Bundle;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -19,8 +18,10 @@ import com.example.netmirror.databinding.ActivityMainBinding;
 import com.example.netmirror.ui.home.HomeFragment;
 import com.example.netmirror.ui.movies.MoviesFragment;
 import com.example.netmirror.ui.onboarding.OnboardingActivity;
+import com.example.netmirror.ui.profile.ProfileFragment;
 import com.example.netmirror.ui.tv.TvShowsFragment;
 import com.example.netmirror.ui.watchlist.WatchlistFragment;
+import com.example.netmirror.util.ThemeHelper;
 
 public class MainActivity extends AppCompatActivity {
     private ActivityMainBinding binding;
@@ -28,10 +29,10 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        ThemeHelper.applyActivityTheme(this);
         super.onCreate(savedInstanceState);
 
         UserPreferencesManager prefsManager = new UserPreferencesManager(this);
-        AppCompatDelegate.setDefaultNightMode(prefsManager.getThemeMode());
         if (!prefsManager.isOnboardingCompleted()) {
             startActivity(new Intent(this, OnboardingActivity.class));
             finish();
@@ -53,6 +54,8 @@ public class MainActivity extends AppCompatActivity {
                         Fragment current = getSupportFragmentManager().findFragmentById(R.id.fragment_container);
                         if (current instanceof HomeFragment) {
                             ((HomeFragment) current).refreshHomeData();
+                        } else if (current instanceof ProfileFragment) {
+                            ((ProfileFragment) current).refreshProfileSummary();
                         }
                     }
                 }
@@ -85,10 +88,9 @@ public class MainActivity extends AppCompatActivity {
                 return true;
             }
             if (id == R.id.nav_profile) {
-                openEditPreferences();
-                return false;
+                loadFragment(new ProfileFragment());
+                return true;
             }
-            // Watchlist will be wired in Phase 7
             return true;
         });
     }

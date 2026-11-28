@@ -62,7 +62,7 @@ public final class GenreChipHelper {
         chip.setCheckable(true);
         chip.setCheckedIconVisible(false);
 
-        int red = ContextCompat.getColor(context, R.color.nmirror_red);
+        int accent = ThemeHelper.resolveColor(context, androidx.appcompat.R.attr.colorPrimary);
         int[][] states = new int[][]{
                 new int[]{android.R.attr.state_checked},
                 new int[]{}
@@ -71,10 +71,10 @@ public final class GenreChipHelper {
                 chip, com.google.android.material.R.attr.colorSurfaceVariant);
         int unselectedText = MaterialColors.getColor(
                 chip, com.google.android.material.R.attr.colorOnSurface);
-        int white = ContextCompat.getColor(context, R.color.text_primary_dark);
+        int onPrimary = ThemeHelper.resolveColor(context, com.google.android.material.R.attr.colorOnPrimary);
 
-        chip.setChipBackgroundColor(new ColorStateList(states, new int[]{red, unselectedBg}));
-        chip.setTextColor(new ColorStateList(states, new int[]{white, unselectedText}));
+        chip.setChipBackgroundColor(new ColorStateList(states, new int[]{accent, unselectedBg}));
+        chip.setTextColor(new ColorStateList(states, new int[]{onPrimary, unselectedText}));
         chip.setChipStrokeWidth(0f);
 
         chip.setOnClickListener(v -> listener.onGenreSelected(genreId));

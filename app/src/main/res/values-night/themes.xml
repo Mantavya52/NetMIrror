@@ -1,8 +1,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base application theme (Dark). -->
     <style name="Base.Theme.NetMirror" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/nmirror_red</item>
         <item name="colorOnPrimary">@color/text_primary_dark</item>
+        <item name="accentSoft">@color/nmirror_red_soft</item>
+        <item name="accentGlow">@color/nmirror_red_glow</item>
+        <item name="accentBorder">@color/nmirror_red_border</item>
         <item name="android:colorBackground">@color/bg_dark</item>
         <item name="colorSurface">@color/surface_dark</item>
         <item name="colorSurfaceVariant">@color/surface_variant_dark</item>

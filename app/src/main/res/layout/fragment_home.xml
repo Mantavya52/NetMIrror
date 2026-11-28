@@ -18,7 +18,7 @@
             android:orientation="vertical"
             android:paddingBottom="16dp">
 
-            <!-- Top Bar: N-Mirror Logo + Search & Profile Icons -->
+            <!-- Top Bar: Net-Mirror Logo + Theme & Search Icons -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
@@ -30,7 +30,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Net"
-                    android:textColor="@color/nmirror_red"
+                    android:textColor="?attr/colorPrimary"
                     android:textSize="26sp"
                     android:textStyle="bold" />
 
@@ -59,15 +59,6 @@
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/cd_search"
                     android:src="@drawable/ic_search"
-                    app:tint="?attr/colorOnSurface" />
-
-                <ImageButton
-                    android:id="@+id/btn_profile"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:background="?attr/selectableItemBackgroundBorderless"
-                    android:contentDescription="@string/cd_profile"
-                    android:src="@drawable/ic_profile"
                     app:tint="?attr/colorOnSurface" />
             </LinearLayout>
 

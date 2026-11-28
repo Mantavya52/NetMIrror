@@ -24,6 +24,7 @@ import com.example.netmirror.databinding.ActivityDetailBinding;
 import com.example.netmirror.model.MediaDetail;
 import com.example.netmirror.model.MediaItem;
 import com.example.netmirror.util.StateOverlayHelper;
+import com.example.netmirror.util.ThemeHelper;
 import com.example.netmirror.viewmodel.DetailViewModel;
 
 public class DetailActivity extends AppCompatActivity {
@@ -50,6 +51,7 @@ public class DetailActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        ThemeHelper.applyActivityTheme(this);
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         binding = DataBindingUtil.setContentView(this, R.layout.activity_detail);

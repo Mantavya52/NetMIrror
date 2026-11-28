@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="accentSoft" format="color" />
+    <attr name="accentGlow" format="color" />
+    <attr name="accentBorder" format="color" />
+</resources>

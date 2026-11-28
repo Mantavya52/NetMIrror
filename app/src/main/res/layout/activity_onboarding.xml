@@ -51,7 +51,7 @@
             android:letterSpacing="0.08"
             android:text="@string/onb_step_1_of_10"
             android:textAllCaps="true"
-            android:textColor="@color/nmirror_red"
+            android:textColor="?attr/colorPrimary"
             android:textSize="12sp"
             android:textStyle="bold"
             app:layout_constraintStart_toStartOf="parent"

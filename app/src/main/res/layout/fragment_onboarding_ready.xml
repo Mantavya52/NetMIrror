@@ -38,7 +38,7 @@
                         android:layout_gravity="center"
                         android:contentDescription="@null"
                         android:src="@drawable/ic_sparkle"
-                        app:tint="@color/nmirror_red" />
+                        app:tint="?attr/colorPrimary" />
                 </FrameLayout>
 
                 <TextView

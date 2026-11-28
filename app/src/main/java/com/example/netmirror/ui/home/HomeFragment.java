@@ -1,6 +1,5 @@
 package com.example.netmirror.ui.home;
 
-import android.content.res.Configuration;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -9,11 +8,9 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.appcompat.app.AppCompatDelegate;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.ViewModelProvider;
@@ -21,15 +18,14 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewpager2.widget.ViewPager2;
 
-import com.example.netmirror.MainActivity;
 import com.example.netmirror.R;
 import com.example.netmirror.adapter.HeroBannerAdapter;
 import com.example.netmirror.adapter.MediaAdapter;
-import com.example.netmirror.data.UserPreferencesManager;
 import com.example.netmirror.databinding.FragmentHomeBinding;
 import com.example.netmirror.model.MediaItem;
 import com.example.netmirror.ui.detail.DetailActivity;
 import com.example.netmirror.util.StateOverlayHelper;
+import com.example.netmirror.util.ThemeHelper;
 import com.example.netmirror.viewmodel.HomeViewModel;
 
 import java.util.List;
@@ -66,12 +62,6 @@ public class HomeFragment extends Fragment {
         setupCarousels();
         observeData();
 
-        binding.btnProfile.setOnClickListener(v -> {
-            if (getActivity() instanceof MainActivity) {
-                ((MainActivity) getActivity()).openEditPreferences();
-            }
-        });
-
         binding.btnSearch.setOnClickListener(v ->
                 requireActivity().getSupportFragmentManager()
                         .beginTransaction()
@@ -79,17 +69,11 @@ public class HomeFragment extends Fragment {
                         .addToBackStack(null)
                         .commit());
 
-        UserPreferencesManager prefsManager = new UserPreferencesManager(requireContext());
-        boolean isNight = (getResources().getConfiguration().uiMode
-                & Configuration.UI_MODE_NIGHT_MASK)
-                == Configuration.UI_MODE_NIGHT_YES;
-        binding.btnTheme.setImageResource(isNight ? R.drawable.ic_light_mode : R.drawable.ic_dark_mode);
+        boolean isDarkActive = ThemeHelper.isDarkActive(requireContext());
+        binding.btnTheme.setImageResource(isDarkActive ? R.drawable.ic_light_mode : R.drawable.ic_dark_mode);
         binding.btnTheme.setOnClickListener(v -> {
-            int nextMode = isNight
-                    ? AppCompatDelegate.MODE_NIGHT_NO
-                    : AppCompatDelegate.MODE_NIGHT_YES;
-            prefsManager.setThemeMode(nextMode);
-            AppCompatDelegate.setDefaultNightMode(nextMode);
+            String nextTheme = isDarkActive ? ThemeHelper.THEME_LIGHT : ThemeHelper.THEME_DARK;
+            ThemeHelper.selectTheme(requireActivity(), nextTheme);
         });
     }
 

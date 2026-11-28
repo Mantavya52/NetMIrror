@@ -233,7 +233,7 @@
                         android:layout_height="22dp"
                         android:contentDescription="@null"
                         android:src="@drawable/ic_info"
-                        app:tint="@color/nmirror_red" />
+                        app:tint="?attr/colorPrimary" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -248,7 +248,7 @@
                             android:letterSpacing="0.06"
                             android:text="@string/onb2_info_title"
                             android:textAllCaps="true"
-                            android:textColor="@color/nmirror_red"
+                            android:textColor="?attr/colorPrimary"
                             android:textSize="11sp"
                             android:textStyle="bold" />
 

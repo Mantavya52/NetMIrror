@@ -23,6 +23,7 @@ import com.example.netmirror.R;
 import com.example.netmirror.data.UserPreferencesManager;
 import com.example.netmirror.databinding.ActivityOnboardingBinding;
 import com.example.netmirror.util.LocaleHelper;
+import com.example.netmirror.util.ThemeHelper;
 
 import java.util.Set;
 
@@ -45,6 +46,7 @@ public class OnboardingActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        ThemeHelper.applyActivityTheme(this);
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         binding = DataBindingUtil.setContentView(this, R.layout.activity_onboarding);
@@ -170,7 +172,7 @@ public class OnboardingActivity extends AppCompatActivity {
         if (step == 8) {
             binding.btnContinue.setIconResource(R.drawable.ic_sparkle);
             binding.btnContinue.setIconTint(ColorStateList.valueOf(
-                    ContextCompat.getColor(this, R.color.text_primary_dark)));
+                    ThemeHelper.resolveColor(this, com.google.android.material.R.attr.colorOnPrimary)));
         } else {
             binding.btnContinue.setIcon(null);
         }

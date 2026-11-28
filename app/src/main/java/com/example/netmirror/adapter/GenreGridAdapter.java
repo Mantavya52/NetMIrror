@@ -76,18 +76,18 @@ public class GenreGridAdapter extends RecyclerView.Adapter<GenreGridAdapter.Genr
                     ctx, option.getMovieGenreId(), option.getName()));
             binding.ivGenreIcon.setImageResource(option.getIconResId());
 
-            int redColor = ContextCompat.getColor(ctx, R.color.nmirror_red);
+            int accentColor = resolveThemeColor(ctx, androidx.appcompat.R.attr.colorPrimary);
+            int onPrimaryColor = resolveThemeColor(ctx, com.google.android.material.R.attr.colorOnPrimary);
             int surfaceColor = resolveThemeColor(ctx, com.google.android.material.R.attr.colorSurface);
             int surfaceVariantColor = resolveThemeColor(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
             int onSurfaceColor = resolveThemeColor(ctx, com.google.android.material.R.attr.colorOnSurface);
             int onSurfaceVariantColor = resolveThemeColor(ctx, com.google.android.material.R.attr.colorOnSurfaceVariant);
 
             if (isSelected) {
-                binding.cardGenre.setStrokeColor(redColor);
-                binding.cardGenre.setCardBackgroundColor(redColor);
-                int white = ContextCompat.getColor(ctx, R.color.text_primary_dark);
-                binding.tvGenreName.setTextColor(white);
-                binding.ivGenreIcon.setImageTintList(ColorStateList.valueOf(white));
+                binding.cardGenre.setStrokeColor(accentColor);
+                binding.cardGenre.setCardBackgroundColor(accentColor);
+                binding.tvGenreName.setTextColor(onPrimaryColor);
+                binding.ivGenreIcon.setImageTintList(ColorStateList.valueOf(onPrimaryColor));
             } else {
                 binding.cardGenre.setStrokeColor(surfaceVariantColor);
                 binding.cardGenre.setCardBackgroundColor(surfaceColor);

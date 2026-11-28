@@ -21,13 +21,13 @@ import com.google.android.material.card.MaterialCardView;
 /**
  * Shared UI helper for onboarding chips, selectable cards, step dots, and segmented progress bars.
  */
-final class OnboardingUiHelper {
+public final class OnboardingUiHelper {
 
     private OnboardingUiHelper() {
     }
 
-    static ItemOnboardingChipBinding inflateChip(LayoutInflater inflater, ViewGroup parent,
-                                               String primaryText, @Nullable String secondaryText) {
+    public static ItemOnboardingChipBinding inflateChip(LayoutInflater inflater, ViewGroup parent,
+                                                      String primaryText, @Nullable String secondaryText) {
         ItemOnboardingChipBinding chip = ItemOnboardingChipBinding.inflate(inflater, parent, false);
         chip.tvPrimary.setText(primaryText);
         if (secondaryText != null && !secondaryText.isEmpty()) {
@@ -39,20 +39,20 @@ final class OnboardingUiHelper {
         return chip;
     }
 
-    static void applyChipSelectionStyle(ItemOnboardingChipBinding chip, boolean isSelected) {
+    public static void applyChipSelectionStyle(ItemOnboardingChipBinding chip, boolean isSelected) {
         Context ctx = chip.getRoot().getContext();
-        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
-        int white = ContextCompat.getColor(ctx, R.color.text_primary_dark);
+        int accent = resolveAttr(ctx, androidx.appcompat.R.attr.colorPrimary);
+        int onPrimary = resolveAttr(ctx, com.google.android.material.R.attr.colorOnPrimary);
         int surface = resolveAttr(ctx, com.google.android.material.R.attr.colorSurface);
         int surfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
         int onSurface = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurface);
         int onSurfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurfaceVariant);
 
         if (isSelected) {
-            chip.cardChip.setCardBackgroundColor(red);
-            chip.cardChip.setStrokeColor(red);
-            chip.tvPrimary.setTextColor(white);
-            chip.tvSecondary.setTextColor(white);
+            chip.cardChip.setCardBackgroundColor(accent);
+            chip.cardChip.setStrokeColor(accent);
+            chip.tvPrimary.setTextColor(onPrimary);
+            chip.tvSecondary.setTextColor(onPrimary);
             chip.tvSecondary.setAlpha(0.85f);
         } else {
             chip.cardChip.setCardBackgroundColor(surface);
@@ -67,23 +67,23 @@ final class OnboardingUiHelper {
                                     @Nullable TextView secondary, @Nullable ImageView checkIcon,
                                     boolean isSelected, boolean solidRedFill) {
         Context ctx = card.getContext();
-        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
-        int redSoft = ContextCompat.getColor(ctx, R.color.nmirror_red_soft);
-        int white = ContextCompat.getColor(ctx, R.color.text_primary_dark);
+        int accent = resolveAttr(ctx, androidx.appcompat.R.attr.colorPrimary);
+        int accentSoft = resolveAttr(ctx, R.attr.accentSoft);
+        int onPrimary = resolveAttr(ctx, com.google.android.material.R.attr.colorOnPrimary);
         int surface = resolveAttr(ctx, com.google.android.material.R.attr.colorSurface);
         int surfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
         int onSurface = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurface);
         int onSurfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurfaceVariant);
 
         if (isSelected) {
-            card.setStrokeColor(red);
+            card.setStrokeColor(accent);
             card.setStrokeWidth(dpToPx(ctx, 2));
             if (solidRedFill) {
-                card.setCardBackgroundColor(red);
-                primary.setTextColor(white);
-                if (secondary != null) secondary.setTextColor(white);
+                card.setCardBackgroundColor(accent);
+                primary.setTextColor(onPrimary);
+                if (secondary != null) secondary.setTextColor(onPrimary);
             } else {
-                card.setCardBackgroundColor(redSoft);
+                card.setCardBackgroundColor(accentSoft);
                 primary.setTextColor(onSurface);
                 if (secondary != null) secondary.setTextColor(onSurfaceVariant);
             }
@@ -107,14 +107,14 @@ final class OnboardingUiHelper {
         button.setEnabled(enabled);
         button.setText(label);
 
-        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
-        int white = ContextCompat.getColor(ctx, R.color.text_primary_dark);
+        int accent = resolveAttr(ctx, androidx.appcompat.R.attr.colorPrimary);
+        int onPrimary = resolveAttr(ctx, com.google.android.material.R.attr.colorOnPrimary);
         int disabledBg = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
         int disabledText = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurfaceVariant);
 
         if (enabled) {
-            button.setBackgroundTintList(ColorStateList.valueOf(red));
-            button.setTextColor(white);
+            button.setBackgroundTintList(ColorStateList.valueOf(accent));
+            button.setTextColor(onPrimary);
         } else {
             button.setBackgroundTintList(ColorStateList.valueOf(disabledBg));
             button.setTextColor(disabledText);
@@ -142,14 +142,14 @@ final class OnboardingUiHelper {
         if (container == null) return;
         Context ctx = container.getContext();
         container.removeAllViews();
-        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
+        int accent = resolveAttr(ctx, androidx.appcompat.R.attr.colorPrimary);
         int inactive = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
         int height = dpToPx(ctx, 3);
         int gap = dpToPx(ctx, 4);
 
         for (int i = 0; i < totalCount; i++) {
             View segment = new View(ctx);
-            segment.setBackgroundColor(i < filledCount ? red : inactive);
+            segment.setBackgroundColor(i < filledCount ? accent : inactive);
             LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, height, 1f);
             if (i < totalCount - 1) {
                 params.setMarginEnd(gap);

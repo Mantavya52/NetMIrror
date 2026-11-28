@@ -22,6 +22,9 @@ public class UserPreferencesManager {
     private static final String KEY_APP_LANGUAGE = "app_language";
     private static final String KEY_GENDER = "user_gender";
     private static final String KEY_WATCH_PREFERENCE = "watch_preference";
+    private static final String KEY_APP_THEME = "app_theme";
+    private static final String KEY_NOTIF_NEW_RELEASES = "notif_new_releases";
+    private static final String KEY_NOTIF_TRENDING = "notif_trending_titles";
 
     private final SharedPreferences prefs;
 
@@ -127,5 +130,77 @@ public class UserPreferencesManager {
         }
         editor.putBoolean(KEY_ONBOARDING_COMPLETED, true);
         editor.apply();
+    }
+
+    public void setAppTheme(String themeKey) {
+        String resolved = themeKey != null ? themeKey : "system";
+        int nightMode;
+        switch (resolved) {
+            case "light":
+                nightMode = AppCompatDelegate.MODE_NIGHT_NO;
+                break;
+            case "dark":
+            case "neon_green":
+            case "neon_blue":
+                nightMode = AppCompatDelegate.MODE_NIGHT_YES;
+                break;
+            default:
+                nightMode = AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM;
+                break;
+        }
+        prefs.edit()
+                .putString(KEY_APP_THEME, resolved)
+                .putInt(KEY_THEME_MODE, nightMode)
+                .apply();
+    }
+
+    public String getAppTheme() {
+        String stored = prefs.getString(KEY_APP_THEME, null);
+        if (stored != null && !stored.isEmpty()) {
+            return stored;
+        }
+        int legacyMode = getThemeMode();
+        if (legacyMode == AppCompatDelegate.MODE_NIGHT_NO) {
+            return "light";
+        }
+        if (legacyMode == AppCompatDelegate.MODE_NIGHT_YES) {
+            return "dark";
+        }
+        return "system";
+    }
+
+    public void setNewReleasesNotifEnabled(boolean enabled) {
+        prefs.edit().putBoolean(KEY_NOTIF_NEW_RELEASES, enabled).apply();
+    }
+
+    public boolean isNewReleasesNotifEnabled() {
+        return prefs.getBoolean(KEY_NOTIF_NEW_RELEASES, false);
+    }
+
+    public void setTrendingNotifEnabled(boolean enabled) {
+        prefs.edit().putBoolean(KEY_NOTIF_TRENDING, enabled).apply();
+    }
+
+    public boolean isTrendingNotifEnabled() {
+        return prefs.getBoolean(KEY_NOTIF_TRENDING, false);
+    }
+
+    public void clearTasteProfile() {
+        prefs.edit()
+                .remove(KEY_GENRES)
+                .remove(KEY_LANGUAGES)
+                .remove(KEY_COUNTRY)
+                .apply();
+    }
+
+    public void resetSetup() {
+        prefs.edit()
+                .putBoolean(KEY_ONBOARDING_COMPLETED, false)
+                .remove(KEY_GENRES)
+                .remove(KEY_LANGUAGES)
+                .remove(KEY_COUNTRY)
+                .remove(KEY_GENDER)
+                .remove(KEY_WATCH_PREFERENCE)
+                .apply();
     }
 }

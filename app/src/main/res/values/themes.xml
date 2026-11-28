@@ -1,8 +1,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base application theme (Light). -->
     <style name="Base.Theme.NetMirror" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/nmirror_red</item>
         <item name="colorOnPrimary">@color/text_primary_dark</item>
+        <item name="accentSoft">@color/nmirror_red_soft</item>
+        <item name="accentGlow">@color/nmirror_red_glow</item>
+        <item name="accentBorder">@color/nmirror_red_border</item>
         <item name="android:colorBackground">@color/bg_light</item>
         <item name="colorSurface">@color/surface_light</item>
         <item name="colorSurfaceVariant">@color/surface_variant_light</item>
@@ -13,4 +16,34 @@
     </style>
 
     <style name="Theme.NetMirror" parent="Base.Theme.NetMirror" />
+
+    <style name="Theme.NetMirror.NeonGreen" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_green</item>
+        <item name="colorOnPrimary">@color/on_neon_green</item>
+        <item name="accentSoft">@color/neon_green_soft</item>
+        <item name="accentGlow">@color/neon_green_glow</item>
+        <item name="accentBorder">@color/neon_green_border</item>
+        <item name="android:colorBackground">@color/bg_neon_green</item>
+        <item name="colorSurface">@color/surface_neon_green</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_neon_green</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_neon_green</item>
+        <item name="android:statusBarColor">@color/bg_neon_green</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.NetMirror.NeonBlue" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/neon_blue</item>
+        <item name="colorOnPrimary">@color/on_neon_blue</item>
+        <item name="accentSoft">@color/neon_blue_soft</item>
+        <item name="accentGlow">@color/neon_blue_glow</item>
+        <item name="accentBorder">@color/neon_blue_border</item>
+        <item name="android:colorBackground">@color/bg_neon_blue</item>
+        <item name="colorSurface">@color/surface_neon_blue</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_neon_blue</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_neon_blue</item>
+        <item name="android:statusBarColor">@color/bg_neon_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
 </resources>

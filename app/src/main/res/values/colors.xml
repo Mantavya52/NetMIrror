@@ -1,22 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Brand Accent -->
+    <!-- Brand Accent (Classic Red) -->
     <color name="nmirror_red">#E50914</color>
     <color name="nmirror_red_dark">#B20710</color>
     <color name="nmirror_red_soft">#1AE50914</color>
     <color name="nmirror_red_glow">#30E50914</color>
     <color name="nmirror_red_border">#66E50914</color>
     <color name="star_gold">#FFC107</color>
+
     <!-- Light Theme Surfaces & Text -->
     <color name="bg_light">#F8F9FA</color>
     <color name="surface_light">#FFFFFF</color>
     <color name="surface_variant_light">#EAECEF</color>
     <color name="text_primary_light">#121218</color>
     <color name="text_secondary_light">#5F6368</color>
-    <!-- Dark Theme Surfaces & Text (Matches Reference UI) -->
+
+    <!-- Dark Theme Surfaces & Text -->
     <color name="bg_dark">#0D0D12</color>
     <color name="surface_dark">#181820</color>
     <color name="surface_variant_dark">#242430</color>
     <color name="text_primary_dark">#FFFFFF</color>
     <color name="text_secondary_dark">#A0A0B0</color>
+
+    <!-- Neon Green Theme -->
+    <color name="neon_green">#00E676</color>
+    <color name="neon_green_soft">#1A00E676</color>
+    <color name="neon_green_glow">#3300E676</color>
+    <color name="neon_green_border">#6600E676</color>
+    <color name="bg_neon_green">#070D0A</color>
+    <color name="surface_neon_green">#0F1A14</color>
+    <color name="surface_variant_neon_green">#1A2E23</color>
+    <color name="on_neon_green">#041A0E</color>
+    <color name="text_secondary_neon_green">#8EB8A0</color>
+
+    <!-- Neon Blue Theme -->
+    <color name="neon_blue">#00D4FF</color>
+    <color name="neon_blue_soft">#1A00D4FF</color>
+    <color name="neon_blue_glow">#3300D4FF</color>
+    <color name="neon_blue_border">#6600D4FF</color>
+    <color name="bg_neon_blue">#060A14</color>
+    <color name="surface_neon_blue">#0D1526</color>
+    <color name="surface_variant_neon_blue">#182642</color>
+    <color name="on_neon_blue">#03141E</color>
+    <color name="text_secondary_neon_blue">#8CA8C8</color>
 </resources>

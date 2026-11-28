@@ -25,4 +25,7 @@ public interface WatchlistDao {
 
     @Query("SELECT * FROM watchlist ORDER BY added_at DESC")
     LiveData<List<WatchlistEntity>> getAll();
+
+    @Query("SELECT COUNT(*) FROM watchlist")
+    LiveData<Integer> getCount();
 }

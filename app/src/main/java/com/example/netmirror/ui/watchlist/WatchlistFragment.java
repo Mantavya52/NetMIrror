@@ -18,6 +18,7 @@ import com.example.netmirror.adapter.MediaAdapter;
 import com.example.netmirror.databinding.FragmentWatchlistBinding;
 import com.example.netmirror.model.MediaItem;
 import com.example.netmirror.ui.detail.DetailActivity;
+import com.example.netmirror.util.ThemeHelper;
 import com.example.netmirror.viewmodel.WatchlistViewModel;
 import com.google.android.material.chip.Chip;
 import com.google.android.material.color.MaterialColors;
@@ -69,7 +70,7 @@ public class WatchlistFragment extends Fragment {
         chip.setCheckable(true);
         chip.setCheckedIconVisible(false);
 
-        int red = ContextCompat.getColor(requireContext(), R.color.nmirror_red);
+        int accent = ThemeHelper.resolveColor(requireContext(), androidx.appcompat.R.attr.colorPrimary);
         int[][] states = new int[][]{
                 new int[]{android.R.attr.state_checked},
                 new int[]{}
@@ -78,10 +79,10 @@ public class WatchlistFragment extends Fragment {
                 chip, com.google.android.material.R.attr.colorSurfaceVariant);
         int unselectedText = MaterialColors.getColor(
                 chip, com.google.android.material.R.attr.colorOnSurface);
-        int white = ContextCompat.getColor(requireContext(), R.color.text_primary_dark);
+        int onPrimary = ThemeHelper.resolveColor(requireContext(), com.google.android.material.R.attr.colorOnPrimary);
 
-        chip.setChipBackgroundColor(new ColorStateList(states, new int[]{red, unselectedBg}));
-        chip.setTextColor(new ColorStateList(states, new int[]{white, unselectedText}));
+        chip.setChipBackgroundColor(new ColorStateList(states, new int[]{accent, unselectedBg}));
+        chip.setTextColor(new ColorStateList(states, new int[]{onPrimary, unselectedText}));
         chip.setChipStrokeWidth(0f);
 
         chip.setOnClickListener(v -> viewModel.setFilter(mediaType));

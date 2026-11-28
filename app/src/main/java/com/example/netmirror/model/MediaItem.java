@@ -92,4 +92,23 @@ public class MediaItem {
     public List<Integer> getGenreIds() {
         return genreIds;
     }
+
+    public static MediaItem fromWatchlist(int id, String mediaType, String title,
+                                          String posterPath, String backdropPath,
+                                          String releaseDate, double voteAverage) {
+        MediaItem item = new MediaItem();
+        item.id = id;
+        item.mediaType = mediaType;
+        if ("tv".equals(mediaType)) {
+            item.name = title;
+            item.firstAirDate = releaseDate;
+        } else {
+            item.title = title;
+            item.releaseDate = releaseDate;
+        }
+        item.posterPath = posterPath;
+        item.backdropPath = backdropPath;
+        item.voteAverage = voteAverage;
+        return item;
+    }
 }

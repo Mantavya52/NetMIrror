@@ -1,6 +1,8 @@
 package com.example.netmirror.ui.home;
 
+import android.content.res.Configuration;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -11,6 +13,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.ViewModelProvider;
@@ -22,9 +25,11 @@ import com.example.netmirror.MainActivity;
 import com.example.netmirror.R;
 import com.example.netmirror.adapter.HeroBannerAdapter;
 import com.example.netmirror.adapter.MediaAdapter;
+import com.example.netmirror.data.UserPreferencesManager;
 import com.example.netmirror.databinding.FragmentHomeBinding;
 import com.example.netmirror.model.MediaItem;
 import com.example.netmirror.ui.detail.DetailActivity;
+import com.example.netmirror.util.StateOverlayHelper;
 import com.example.netmirror.viewmodel.HomeViewModel;
 
 import java.util.List;
@@ -73,6 +78,19 @@ public class HomeFragment extends Fragment {
                         .replace(R.id.fragment_container, new com.example.netmirror.ui.search.SearchFragment())
                         .addToBackStack(null)
                         .commit());
+
+        UserPreferencesManager prefsManager = new UserPreferencesManager(requireContext());
+        boolean isNight = (getResources().getConfiguration().uiMode
+                & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+        binding.btnTheme.setImageResource(isNight ? R.drawable.ic_light_mode : R.drawable.ic_dark_mode);
+        binding.btnTheme.setOnClickListener(v -> {
+            int nextMode = isNight
+                    ? AppCompatDelegate.MODE_NIGHT_NO
+                    : AppCompatDelegate.MODE_NIGHT_YES;
+            prefsManager.setThemeMode(nextMode);
+            AppCompatDelegate.setDefaultNightMode(nextMode);
+        });
     }
 
     public void refreshHomeData() {
@@ -128,6 +146,9 @@ public class HomeFragment extends Fragment {
                 binding.tvPopularRegionHeader, binding.rvPopularRegion);
         observeSection(viewModel.getTrendingInLanguages(), trendingLanguagesAdapter,
                 binding.tvTrendingLanguagesHeader, binding.rvTrendingLanguages);
+
+        viewModel.getUiState().observe(getViewLifecycleOwner(), state ->
+                StateOverlayHelper.bind(binding.stateOverlay, state, viewModel::loadHomeData));
     }
 
     private void observeSection(LiveData<List<MediaItem>> liveData, MediaAdapter adapter,
@@ -156,6 +177,7 @@ public class HomeFragment extends Fragment {
 
     private void onMediaSelected(MediaItem item) {
         startActivity(DetailActivity.newIntent(requireContext(), item));
+        Log.d("HomeFragment", "to Detail Activity: ");
     }
 
     @Override

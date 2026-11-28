@@ -6,6 +6,7 @@ import android.os.Bundle;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -19,6 +20,7 @@ import com.example.netmirror.ui.home.HomeFragment;
 import com.example.netmirror.ui.movies.MoviesFragment;
 import com.example.netmirror.ui.onboarding.OnboardingActivity;
 import com.example.netmirror.ui.tv.TvShowsFragment;
+import com.example.netmirror.ui.watchlist.WatchlistFragment;
 
 public class MainActivity extends AppCompatActivity {
     private ActivityMainBinding binding;
@@ -29,6 +31,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         UserPreferencesManager prefsManager = new UserPreferencesManager(this);
+        AppCompatDelegate.setDefaultNightMode(prefsManager.getThemeMode());
         if (!prefsManager.isOnboardingCompleted()) {
             startActivity(new Intent(this, OnboardingActivity.class));
             finish();
@@ -75,6 +78,10 @@ public class MainActivity extends AppCompatActivity {
             }
             if (id == R.id.nav_tv) {
                 loadFragment(new TvShowsFragment());
+                return true;
+            }
+            if (id == R.id.nav_watchlist) {
+                loadFragment(new WatchlistFragment());
                 return true;
             }
             if (id == R.id.nav_profile) {

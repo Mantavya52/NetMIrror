@@ -110,4 +110,10 @@ public class MediaDetail {
         }
         return sb.toString();
     }
+    public String getPosterPath() { return posterPath; }
+    public String getBackdropPath() { return backdropPath; }
+    public String getDisplayDate() {
+        return releaseDate != null && !releaseDate.isEmpty() ? releaseDate : firstAirDate;
+    }
+    public double getVoteAverage() { return voteAverage; }
 }

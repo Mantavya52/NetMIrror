@@ -2,6 +2,7 @@ package com.example.netmirror.ui.tv;
 
 import android.content.res.ColorStateList;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -20,7 +21,9 @@ import com.example.netmirror.adapter.MediaAdapter;
 import com.example.netmirror.databinding.FragmentTvShowsBinding;
 import com.example.netmirror.model.GenreOption;
 import com.example.netmirror.model.MediaItem;
+import com.example.netmirror.ui.detail.DetailActivity;
 import com.example.netmirror.util.PreferenceOptionsProvider;
+import com.example.netmirror.util.StateOverlayHelper;
 import com.example.netmirror.viewmodel.TvShowsViewModel;
 import com.google.android.material.chip.Chip;
 
@@ -53,6 +56,8 @@ public class TvShowsFragment extends Fragment {
         viewModel.getDiscoverTv().observe(getViewLifecycleOwner(), discoverAdapter::submitList);
         viewModel.getTrendingTv().observe(getViewLifecycleOwner(), trendingAdapter::submitList);
         viewModel.getPopularTv().observe(getViewLifecycleOwner(), popularAdapter::submitList);
+        viewModel.getUiState().observe(getViewLifecycleOwner(), state ->
+                StateOverlayHelper.bind(binding.stateOverlay, state, viewModel::retry));
     }
 
     private void setupGenreChips() {
@@ -100,7 +105,8 @@ public class TvShowsFragment extends Fragment {
     }
 
     private void onMediaSelected(MediaItem item) {
-        Toast.makeText(requireContext(), item.getDisplayTitle(), Toast.LENGTH_SHORT).show();
+        startActivity(DetailActivity.newIntent(requireContext(), item));
+        Log.d("TvShowsFragment", "to Detail Activity: ");
     }
 
     @Override

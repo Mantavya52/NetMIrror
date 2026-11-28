@@ -2,12 +2,16 @@
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <androidx.core.widget.NestedScrollView
+    <FrameLayout
         android:id="@+id/main"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="?android:colorBackground"
-        android:fillViewport="true">
+        android:background="?android:colorBackground">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -87,31 +91,45 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
 
-                <!-- Trailer & Share Buttons -->
+                <!-- Trailer, Watchlist & Share Buttons -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_trailer"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="@color/nmirror_red"
+                    android:text="@string/detail_watch_trailer"
+                    android:textColor="@color/text_primary_dark"
+                    app:cornerRadius="10dp"
+                    app:icon="@drawable/ic_play"
+                    app:iconTint="@color/text_primary_dark" />
+
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="16dp"
+                    android:layout_marginTop="10dp"
                     android:orientation="horizontal">
 
                     <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btn_trailer"
+                        android:id="@+id/btn_watchlist"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
                         android:layout_width="0dp"
-                        android:layout_height="48dp"
+                        android:layout_height="46dp"
                         android:layout_weight="1"
-                        android:backgroundTint="@color/nmirror_red"
-                        android:text="@string/detail_watch_trailer"
-                        android:textColor="@color/text_primary_dark"
+                        android:text="@string/detail_add_watchlist"
+                        android:textColor="?attr/colorOnSurface"
                         app:cornerRadius="10dp"
-                        app:icon="@drawable/ic_play"
-                        app:iconTint="@color/text_primary_dark" />
+                        app:icon="@drawable/ic_add"
+                        app:iconTint="?attr/colorOnSurface"
+                        app:strokeColor="?attr/colorSurfaceVariant" />
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_share"
                         style="@style/Widget.Material3.Button.OutlinedButton"
-                        android:layout_width="wrap_content"
-                        android:layout_height="48dp"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
                         android:layout_marginStart="10dp"
+                        android:layout_weight="1"
                         android:text="@string/detail_share"
                         android:textColor="?attr/colorOnSurface"
                         app:cornerRadius="10dp"
@@ -180,5 +198,10 @@
                 android:paddingHorizontal="16dp" />
 
         </LinearLayout>
-    </androidx.core.widget.NestedScrollView>
+        </androidx.core.widget.NestedScrollView>
+
+        <include
+            android:id="@+id/state_overlay"
+            layout="@layout/layout_state_overlay" />
+    </FrameLayout>
 </layout>

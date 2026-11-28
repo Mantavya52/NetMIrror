@@ -45,4 +45,21 @@
     <string name="detail_overview">Overview</string>
     <string name="detail_cast">Cast</string>
     <string name="detail_similar">More Like This</string>
+
+    <!-- Phase 7: Watchlist -->
+    <string name="detail_add_watchlist">Watchlist</string>
+    <string name="detail_in_watchlist">In Watchlist</string>
+    <string name="detail_added_watchlist">Added to Watchlist</string>
+    <string name="detail_removed_watchlist">Removed from Watchlist</string>
+    <string name="tab_watchlist_title">My Watchlist</string>
+    <string name="watchlist_filter_all">All</string>
+    <string name="watchlist_filter_movies">Movies</string>
+    <string name="watchlist_filter_tv">TV Shows</string>
+    <string name="watchlist_empty">Your watchlist is empty.\nTap + Watchlist on any movie or show to save it here.</string>
+
+    <!-- Phase 8: Loading, Error & Theme -->
+    <string name="error_offline">You are offline. Check your internet connection and try again.</string>
+    <string name="error_generic">Something went wrong while loading data. Please try again.</string>
+    <string name="action_retry">Retry</string>
+    <string name="cd_toggle_theme">Toggle theme</string>
 </resources>

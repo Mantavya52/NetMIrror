@@ -23,6 +23,7 @@ import com.example.netmirror.adapter.MediaAdapter;
 import com.example.netmirror.databinding.ActivityDetailBinding;
 import com.example.netmirror.model.MediaDetail;
 import com.example.netmirror.model.MediaItem;
+import com.example.netmirror.util.StateOverlayHelper;
 import com.example.netmirror.viewmodel.DetailViewModel;
 
 public class DetailActivity extends AppCompatActivity {
@@ -37,6 +38,8 @@ public class DetailActivity extends AppCompatActivity {
     private String currentTitle = "NetMirror";
     private int mediaId;
     private String mediaType;
+    private MediaDetail currentDetail;
+    private boolean inWatchlist = false;
 
     public static Intent newIntent(Context context, MediaItem item) {
         Intent intent = new Intent(context, DetailActivity.class);
@@ -88,6 +91,16 @@ public class DetailActivity extends AppCompatActivity {
             startActivity(Intent.createChooser(share, getString(R.string.detail_share)));
         });
 
+        binding.btnWatchlist.setOnClickListener(v -> {
+            if (currentDetail == null) return;
+            viewModel.toggleWatchlist(currentDetail, mediaType);
+            Toast.makeText(
+                    this,
+                    inWatchlist ? R.string.detail_removed_watchlist : R.string.detail_added_watchlist,
+                    Toast.LENGTH_SHORT
+            ).show();
+        });
+
         viewModel = new ViewModelProvider(this).get(DetailViewModel.class);
         observeData();
         if (mediaId != -1) {
@@ -98,6 +111,7 @@ public class DetailActivity extends AppCompatActivity {
     private void observeData() {
         viewModel.getDetail().observe(this, detail -> {
             if (detail == null) return;
+            currentDetail = detail;
             currentTitle = detail.getDisplayTitle();
             binding.tvTitle.setText(currentTitle);
             binding.tvOverview.setText(detail.getOverview());
@@ -132,5 +146,14 @@ public class DetailActivity extends AppCompatActivity {
             binding.rvSimilar.setVisibility(hasSimilar ? View.VISIBLE : View.GONE);
             similarAdapter.submitList(list);
         });
+
+        viewModel.isInWatchlist(mediaId, mediaType).observe(this, saved -> {
+            inWatchlist = Boolean.TRUE.equals(saved);
+            binding.btnWatchlist.setText(inWatchlist ? R.string.detail_in_watchlist : R.string.detail_add_watchlist);
+            binding.btnWatchlist.setIconResource(inWatchlist ? R.drawable.ic_check : R.drawable.ic_add);
+        });
+
+        viewModel.getUiState().observe(this, state ->
+                StateOverlayHelper.bind(binding.stateOverlay, state, () -> viewModel.load(mediaId, mediaType)));
     }
 }

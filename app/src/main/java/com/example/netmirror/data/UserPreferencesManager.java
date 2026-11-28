@@ -3,6 +3,8 @@ package com.example.netmirror.data;
 import android.content.Context;
 import android.content.SharedPreferences;
 
+import androidx.appcompat.app.AppCompatDelegate;
+
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.Set;
@@ -16,6 +18,7 @@ public class UserPreferencesManager {
     private static final String KEY_LANGUAGES = "selected_languages";
     private static final String KEY_COUNTRY = "selected_country";
     private static final String KEY_GENRES = "selected_genres";
+    private static final String KEY_THEME_MODE = "theme_mode";
 
     private final SharedPreferences prefs;
 
@@ -64,5 +67,12 @@ public class UserPreferencesManager {
             }
         }
         return result;
+    }
+    public void setThemeMode(int nightMode) {
+        prefs.edit().putInt(KEY_THEME_MODE, nightMode).apply();
+    }
+
+    public int getThemeMode() {
+        return prefs.getInt(KEY_THEME_MODE, AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM);
     }
 }

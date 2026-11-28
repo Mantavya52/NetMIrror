@@ -2,6 +2,7 @@ package com.example.netmirror.ui.movies;
 
 import android.content.res.ColorStateList;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -20,7 +21,9 @@ import com.example.netmirror.adapter.MediaAdapter;
 import com.example.netmirror.databinding.FragmentMoviesBinding;
 import com.example.netmirror.model.GenreOption;
 import com.example.netmirror.model.MediaItem;
+import com.example.netmirror.ui.detail.DetailActivity;
 import com.example.netmirror.util.PreferenceOptionsProvider;
+import com.example.netmirror.util.StateOverlayHelper;
 import com.example.netmirror.viewmodel.MoviesViewModel;
 import com.google.android.material.chip.Chip;
 import com.google.android.material.color.MaterialColors;
@@ -54,6 +57,8 @@ public class MoviesFragment extends Fragment {
         viewModel.getDiscoverMovies().observe(getViewLifecycleOwner(), discoverAdapter::submitList);
         viewModel.getTrendingMovies().observe(getViewLifecycleOwner(), trendingAdapter::submitList);
         viewModel.getTopRatedMovies().observe(getViewLifecycleOwner(), topRatedAdapter::submitList);
+        viewModel.getUiState().observe(getViewLifecycleOwner(), state ->
+                StateOverlayHelper.bind(binding.stateOverlay, state, viewModel::retry));
     }
 
     private void setupGenreChips() {
@@ -103,7 +108,8 @@ public class MoviesFragment extends Fragment {
     }
 
     private void onMediaSelected(MediaItem item) {
-        Toast.makeText(requireContext(), item.getDisplayTitle(), Toast.LENGTH_SHORT).show();
+        startActivity(DetailActivity.newIntent(requireContext(), item));
+        Log.d("MoviesFragment", "to Detail Activity: ");
     }
 
     @Override

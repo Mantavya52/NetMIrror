@@ -5,6 +5,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.text.Editable;
 import android.text.TextWatcher;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -20,6 +21,8 @@ import com.example.netmirror.R;
 import com.example.netmirror.adapter.MediaAdapter;
 import com.example.netmirror.databinding.FragmentSearchBinding;
 import com.example.netmirror.model.MediaItem;
+import com.example.netmirror.ui.detail.DetailActivity;
+import com.example.netmirror.util.StateOverlayHelper;
 import com.example.netmirror.viewmodel.SearchViewModel;
 
 public class SearchFragment extends Fragment {
@@ -80,10 +83,14 @@ public class SearchFragment extends Fragment {
                 binding.tvEmptyState.setVisibility(View.GONE);
             }
         });
+
+        viewModel.getUiState().observe(getViewLifecycleOwner(), state ->
+                StateOverlayHelper.bind(binding.stateOverlay, state, viewModel::retry));
     }
 
     private void onMediaSelected(MediaItem item) {
-        Toast.makeText(requireContext(), item.getDisplayTitle(), Toast.LENGTH_SHORT).show();
+        startActivity(DetailActivity.newIntent(requireContext(), item));
+        Log.d("SearchFragment", "to Detail Activity: ");
     }
 
     @Override

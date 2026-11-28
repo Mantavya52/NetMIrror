@@ -79,6 +79,8 @@ dependencies {
     // <-- NEW: Local Database (Room)
     implementation(libs.room.runtime)
     annotationProcessor(libs.room.compiler)
+    // In-app YouTube trailer player
+    implementation(libs.youtube.player)
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)

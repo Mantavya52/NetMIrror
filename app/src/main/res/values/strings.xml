@@ -172,6 +172,8 @@
     <!-- Detail Screen -->
     <string name="detail_watch_trailer">Watch Trailer</string>
     <string name="detail_no_trailer">Trailer unavailable</string>
+    <string name="detail_trailer_error">Unable to play this trailer inside the app.</string>
+    <string name="detail_open_youtube">Open in YouTube</string>
     <string name="detail_share">Share</string>
     <string name="detail_overview">Overview</string>
     <string name="detail_cast">Cast</string>

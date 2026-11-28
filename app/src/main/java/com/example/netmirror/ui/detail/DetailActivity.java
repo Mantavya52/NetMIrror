@@ -2,7 +2,6 @@ package com.example.netmirror.ui.detail;
 
 import android.content.Context;
 import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
@@ -77,9 +76,7 @@ public class DetailActivity extends AppCompatActivity {
 
         binding.btnTrailer.setOnClickListener(v -> {
             if (currentTrailerKey != null && !currentTrailerKey.isEmpty()) {
-                Intent yt = new Intent(Intent.ACTION_VIEW,
-                        Uri.parse("https://www.youtube.com/watch?v=" + currentTrailerKey));
-                startActivity(yt);
+                startActivity(TrailerPlayerActivity.newIntent(this, currentTrailerKey, currentTitle));
             } else {
                 Toast.makeText(this, R.string.detail_no_trailer, Toast.LENGTH_SHORT).show();
             }

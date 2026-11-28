@@ -2,8 +2,13 @@ package com.example.netmirror.repository;
 
 import androidx.lifecycle.MutableLiveData;
 
+import com.example.netmirror.model.CastMember;
+import com.example.netmirror.model.CreditsResponse;
+import com.example.netmirror.model.MediaDetail;
 import com.example.netmirror.model.MediaItem;
 import com.example.netmirror.model.PagedResponse;
+import com.example.netmirror.model.VideoItem;
+import com.example.netmirror.model.VideoResponse;
 import com.example.netmirror.network.RetrofitClient;
 import com.example.netmirror.network.TmdbApiService;
 
@@ -40,6 +45,75 @@ public class MediaRepository {
             }
         });
     }
+
+    public void fetchMediaDetails(int id, String mediaType, MutableLiveData<MediaDetail> target) {
+        Call<MediaDetail> call = "tv".equals(mediaType) ? api.getTvDetails(id) : api.getMovieDetails(id);
+        call.enqueue(new Callback<MediaDetail>() {
+            @Override
+            public void onResponse(Call<MediaDetail> c, Response<MediaDetail> res) {
+                target.postValue(res.isSuccessful() ? res.body() : null);
+            }
+            @Override
+            public void onFailure(Call<MediaDetail> c, Throwable t) {
+                target.postValue(null);
+            }
+        });
+    }
+    public void fetchCast(int id, String mediaType, MutableLiveData<List<CastMember>> target) {
+        Call<CreditsResponse> call = "tv".equals(mediaType) ? api.getTvCredits(id) : api.getMovieCredits(id);
+        call.enqueue(new Callback<CreditsResponse>() {
+            @Override
+            public void onResponse(Call<CreditsResponse> c, Response<CreditsResponse> res) {
+                if (res.isSuccessful() && res.body() != null && res.body().getCast() != null) {
+                    List<CastMember> fullCast = res.body().getCast();
+                    target.postValue(fullCast.size() > 20 ? fullCast.subList(0, 20) : fullCast);
+                } else {
+                    target.postValue(Collections.emptyList());
+                }
+            }
+            @Override
+            public void onFailure(Call<CreditsResponse> c, Throwable t) {
+                target.postValue(Collections.emptyList());
+            }
+        });
+    }
+    public void fetchTrailerKey(int id, String mediaType, MutableLiveData<String> target) {
+        Call<VideoResponse> call = "tv".equals(mediaType) ? api.getTvVideos(id) : api.getMovieVideos(id);
+        call.enqueue(new Callback<VideoResponse>() {
+            @Override
+            public void onResponse(Call<VideoResponse> c, Response<VideoResponse> res) {
+                if (res.isSuccessful() && res.body() != null && res.body().getResults() != null) {
+                    String fallbackKey = null;
+                    for (VideoItem video : res.body().getResults()) {
+                        if ("YouTube".equalsIgnoreCase(video.getSite())) {
+                            if ("Trailer".equalsIgnoreCase(video.getType())) {
+                                target.postValue(video.getKey());
+                                return;
+                            }
+                            if (fallbackKey == null) {
+                                fallbackKey = video.getKey();
+                            }
+                        }
+                    }
+                    target.postValue(fallbackKey);
+                } else {
+                    target.postValue(null);
+                }
+            }
+            @Override
+            public void onFailure(Call<VideoResponse> c, Throwable t) {
+                target.postValue(null);
+            }
+        });
+    }
+    public void fetchSimilar(int id, String mediaType, MutableLiveData<List<MediaItem>> target) {
+        Call<PagedResponse<MediaItem>> call = "tv".equals(mediaType)
+                ? api.getSimilarTv(id, 1)
+                : api.getSimilarMovies(id, 1);
+        fetchList(call, target);
+    }
+
+
 
     /**
      * Runs multiple per-language TMDB calls in parallel and interleaves results round-robin

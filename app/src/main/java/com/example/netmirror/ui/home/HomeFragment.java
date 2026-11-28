@@ -24,6 +24,7 @@ import com.example.netmirror.adapter.HeroBannerAdapter;
 import com.example.netmirror.adapter.MediaAdapter;
 import com.example.netmirror.databinding.FragmentHomeBinding;
 import com.example.netmirror.model.MediaItem;
+import com.example.netmirror.ui.detail.DetailActivity;
 import com.example.netmirror.viewmodel.HomeViewModel;
 
 import java.util.List;
@@ -154,8 +155,7 @@ public class HomeFragment extends Fragment {
     }
 
     private void onMediaSelected(MediaItem item) {
-        // DetailActivity will be connected in Phase 6
-        Toast.makeText(requireContext(), item.getDisplayTitle(), Toast.LENGTH_SHORT).show();
+        startActivity(DetailActivity.newIntent(requireContext(), item));
     }
 
     @Override

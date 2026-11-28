@@ -37,4 +37,12 @@
     <string name="search_hint">Search movies &amp; TV shows…</string>
     <string name="search_empty_prompt">Type a movie or TV show name to search</string>
     <string name="search_no_results">No results found</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_watch_trailer">Watch Trailer</string>
+    <string name="detail_no_trailer">Trailer unavailable</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_overview">Overview</string>
+    <string name="detail_cast">Cast</string>
+    <string name="detail_similar">More Like This</string>
 </resources>

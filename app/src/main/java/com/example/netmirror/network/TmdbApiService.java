@@ -1,7 +1,10 @@
 package com.example.netmirror.network;
 
+import com.example.netmirror.model.CreditsResponse;
+import com.example.netmirror.model.MediaDetail;
 import com.example.netmirror.model.MediaItem;
 import com.example.netmirror.model.PagedResponse;
+import com.example.netmirror.model.VideoResponse;
 
 import retrofit2.Call;
 import retrofit2.http.GET;
@@ -26,6 +29,33 @@ public interface TmdbApiService {
 
     @GET("tv/popular")
     Call<PagedResponse<MediaItem>> getPopularTv(@Query("page") int page);
+
+    // Detail endpoints
+    @GET("movie/{movie_id}")
+    Call<MediaDetail> getMovieDetails(@Path("movie_id") int movieId);
+
+    @GET("tv/{tv_id}")
+    Call<MediaDetail> getTvDetails(@Path("tv_id") int tvId);
+
+    @GET("movie/{movie_id}/credits")
+    Call<CreditsResponse> getMovieCredits(@Path("movie_id") int movieId);
+
+    @GET("tv/{tv_id}/credits")
+    Call<CreditsResponse> getTvCredits(@Path("tv_id") int tvId);
+
+    @GET("movie/{movie_id}/videos")
+    Call<VideoResponse> getMovieVideos(@Path("movie_id") int movieId);
+
+    @GET("tv/{tv_id}/videos")
+    Call<VideoResponse> getTvVideos(@Path("tv_id") int tvId);
+
+    @GET("movie/{movie_id}/similar")
+    Call<PagedResponse<MediaItem>> getSimilarMovies(@Path("movie_id") int movieId, @Query("page") int page);
+
+    @GET("tv/{tv_id}/similar")
+    Call<PagedResponse<MediaItem>> getSimilarTv(@Path("tv_id") int tvId, @Query("page") int page);
+
+
     @GET("movie/top_rated")
     Call<PagedResponse<MediaItem>> getTopRatedMovies(@Query("page") int page);
     // Discover by language (e.g., "hi" for Bollywood/Indian, "en" for Hollywood) & genre

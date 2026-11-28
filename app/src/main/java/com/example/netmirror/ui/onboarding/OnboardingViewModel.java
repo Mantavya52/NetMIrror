@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModel;
 
 import com.example.netmirror.data.UserPreferencesManager;
 
+import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
@@ -14,16 +15,26 @@ import java.util.Set;
  * as well as the 3-step preference edit mode.
  */
 public class OnboardingViewModel extends ViewModel {
+    private static final int DEFAULT_GENRE_ACTION_ID = 28;
+    private static final int DEFAULT_GENRE_THRILLER_ID = 53;
+
     // 10-screen onboarding state
     private final MutableLiveData<String> selectedAppLanguage = new MutableLiveData<>("");
-    private final MutableLiveData<String> selectedGender = new MutableLiveData<>("");
-    private final MutableLiveData<String> selectedWatchPreference = new MutableLiveData<>("");
+    private final MutableLiveData<String> selectedGender = new MutableLiveData<>(OnboardingGenderFragment.GENDER_FEMALE);
+    private final MutableLiveData<String> selectedBirthDate = new MutableLiveData<>("2006-10-03");
+    private final MutableLiveData<Boolean> birthDateValid = new MutableLiveData<>(true);
+    private final MutableLiveData<String> selectedAgeRange = new MutableLiveData<>("18-24");
+    private final MutableLiveData<String> selectedWatchPreference =
+            new MutableLiveData<>(OnboardingWatchMostFragment.WATCH_MOVIES);
+    private final MutableLiveData<String> selectedCategory = new MutableLiveData<>("all_videos");
+    private final MutableLiveData<String> selectedSearchEngine = new MutableLiveData<>("brave");
     private int currentOnboardingStep = 0;
 
-    // 3-step edit mode state (Profile -> Edit Preferences)
+    // Shared genres & edit mode state
     private final MutableLiveData<Set<String>> selectedLanguages = new MutableLiveData<>(new HashSet<>());
     private final MutableLiveData<String> selectedCountry = new MutableLiveData<>("");
-    private final MutableLiveData<Set<Integer>> selectedGenres = new MutableLiveData<>(new HashSet<>());
+    private final MutableLiveData<Set<Integer>> selectedGenres = new MutableLiveData<>(
+            new HashSet<>(Arrays.asList(DEFAULT_GENRE_ACTION_ID, DEFAULT_GENRE_THRILLER_ID)));
 
     public void loadExistingPreferences(UserPreferencesManager prefsManager) {
         selectedLanguages.setValue(prefsManager.getSelectedLanguages());
@@ -39,18 +50,37 @@ public class OnboardingViewModel extends ViewModel {
         String gender = prefsManager.getSelectedGender();
         if (gender != null && !gender.isEmpty()) {
             selectedGender.setValue(gender);
+        } else {
+            selectedGender.setValue(OnboardingGenderFragment.GENDER_FEMALE);
+        }
+        String birthDate = prefsManager.getBirthDate();
+        if (birthDate != null && !birthDate.isEmpty()) {
+            selectedBirthDate.setValue(birthDate);
+        }
+        String ageRange = prefsManager.getAgeRange();
+        if (ageRange != null && !ageRange.isEmpty()) {
+            selectedAgeRange.setValue(ageRange);
         }
         String watchPref = prefsManager.getWatchPreference();
         if (watchPref != null && !watchPref.isEmpty()) {
             selectedWatchPreference.setValue(watchPref);
+        } else {
+            selectedWatchPreference.setValue(OnboardingWatchMostFragment.WATCH_MOVIES);
         }
-        Set<String> watchLangs = prefsManager.getSelectedLanguages();
-        if (watchLangs != null && !watchLangs.isEmpty()) {
-            selectedLanguages.setValue(watchLangs);
+        String category = prefsManager.getSelectedCategory();
+        if (category != null && !category.isEmpty()) {
+            selectedCategory.setValue(category);
+        }
+        String searchEngine = prefsManager.getPreferredSearchEngine();
+        if (searchEngine != null && !searchEngine.isEmpty()) {
+            selectedSearchEngine.setValue(searchEngine);
         }
         Set<Integer> genres = prefsManager.getSelectedGenres();
         if (genres != null && !genres.isEmpty()) {
             selectedGenres.setValue(genres);
+        } else {
+            selectedGenres.setValue(new HashSet<>(
+                    Arrays.asList(DEFAULT_GENRE_ACTION_ID, DEFAULT_GENRE_THRILLER_ID)));
         }
     }
 
@@ -62,8 +92,28 @@ public class OnboardingViewModel extends ViewModel {
         return selectedGender;
     }
 
+    public LiveData<String> getSelectedBirthDate() {
+        return selectedBirthDate;
+    }
+
+    public LiveData<Boolean> isBirthDateValid() {
+        return birthDateValid;
+    }
+
+    public LiveData<String> getSelectedAgeRange() {
+        return selectedAgeRange;
+    }
+
     public LiveData<String> getSelectedWatchPreference() {
         return selectedWatchPreference;
+    }
+
+    public LiveData<String> getSelectedCategory() {
+        return selectedCategory;
+    }
+
+    public LiveData<String> getSelectedSearchEngine() {
+        return selectedSearchEngine;
     }
 
     public void selectAppLanguage(String languageCode) {
@@ -74,8 +124,25 @@ public class OnboardingViewModel extends ViewModel {
         selectedGender.setValue(genderKey);
     }
 
+    public void setBirthDate(String isoDate, boolean validAge) {
+        selectedBirthDate.setValue(isoDate);
+        birthDateValid.setValue(validAge);
+    }
+
+    public void selectAgeRange(String ageRange) {
+        selectedAgeRange.setValue(ageRange);
+    }
+
     public void selectWatchPreference(String preferenceKey) {
         selectedWatchPreference.setValue(preferenceKey);
+    }
+
+    public void selectCategory(String categoryKey) {
+        selectedCategory.setValue(categoryKey);
+    }
+
+    public void selectSearchEngine(String engineKey) {
+        selectedSearchEngine.setValue(engineKey);
     }
 
     public int getCurrentOnboardingStep() {
@@ -90,8 +157,11 @@ public class OnboardingViewModel extends ViewModel {
         prefsManager.saveOnboardingSelections(
                 selectedAppLanguage.getValue(),
                 selectedGender.getValue(),
+                selectedBirthDate.getValue(),
+                selectedAgeRange.getValue(),
                 selectedWatchPreference.getValue(),
-                selectedLanguages.getValue(),
+                selectedCategory.getValue(),
+                selectedSearchEngine.getValue(),
                 selectedGenres.getValue()
         );
     }

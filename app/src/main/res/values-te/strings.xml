@@ -27,6 +27,37 @@
     <string name="onb2_info_title">ఈ దశ గురించి</string>
     <string name="onb2_info_desc">ఇది మీ ప్రొఫైల్ కోసం మాత్రమే. అన్ని సినిమాలు మరియు టీవీ షోలు అందుబాటులో ఉంటాయి.</string>
 
+    <string name="onb_birthdate_title">మీ పుట్టిన తేదీ</string>
+    <string name="onb_birthdate_subtitle">ఈ యాప్‌ను ఉపయోగించడానికి మీకు కనీసం 13 సంవత్సరాలు ఉండాలి.</string>
+    <string name="onb_birthdate_error">కొనసాగడానికి మీకు కనీసం 13 సంవత్సరాలు ఉండాలి.</string>
+
+    <string name="onb_age_title">వయస్సు పరిధిని ఎంచుకోండి</string>
+    <string name="onb_age_subtitle">మీకు తగిన సూచనలు మరియు కంటెంట్ అందించడానికి ఒక పరిధిని ఎంచుకోండి.</string>
+    <string name="onb_age_18_24">18-24</string>
+    <string name="onb_age_25_31">25-31</string>
+    <string name="onb_age_32_39">32-39</string>
+    <string name="onb_age_40_plus">40+</string>
+    <string name="onb_age_info_headline">వయస్సు పరిధి, మెరుగైన సూచనలు</string>
+
+    <string name="onb_cat_title">వర్గాన్ని ఎంచుకోండి</string>
+    <string name="onb_cat_subtitle">మీరు తరచుగా వీడియోలను ఎక్కడి నుండి డౌన్‌లోడ్ చేస్తారో ఎంచుకోండి.</string>
+    <string name="onb_cat_all_videos">అన్ని వీడియోలు</string>
+    <string name="onb_cat_instagram">Instagram</string>
+    <string name="onb_cat_facebook">Facebook</string>
+    <string name="onb_cat_tiktok">TikTok</string>
+    <string name="onb_cat_twitter">X / Twitter</string>
+    <string name="onb_cat_youtube">YouTube</string>
+
+    <string name="onb_search_title">ప్రాధాన్య శోధన</string>
+    <string name="onb_search_subtitle">వీడియోల కోసం వెతుకుతున్నప్పుడు బ్రౌజింగ్‌ను అనుకూలీకరించండి.</string>
+    <string name="onb_search_brave">Brave</string>
+    <string name="onb_search_duckduckgo">DuckDuckGo</string>
+    <string name="onb_search_yahoo">Yahoo</string>
+    <string name="onb_search_google">Google</string>
+    <string name="onb_search_tip_label">యాప్ చిట్కా</string>
+    <string name="onb_search_tip_title">మీ శోధన సహాయకుడు</string>
+    <string name="onb_search_tip_desc">వీడియోల కోసం వెతుకుతున్నప్పుడు మీ ప్రాధాన్య శోధన ఇంజిన్ వేగంగా తెరుచుకుంటుంది.</string>
+
     <string name="onb3_title">మీరు ఎక్కువగా ఏమి చూస్తారు?</string>
     <string name="onb3_subtitle">ఒకటి ఎంచుకోండి — మీరు ఎప్పుడైనా అన్నీ చూడవచ్చు.</string>
     <string name="onb3_movies_title">సినిమాలు</string>

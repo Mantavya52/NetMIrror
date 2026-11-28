@@ -27,6 +27,37 @@
     <string name="onb2_info_title">ಈ ಹಂತದ ಬಗ್ಗೆ</string>
     <string name="onb2_info_desc">ನಿಮ್ಮ ಪ್ರೊಫೈಲ್‌ಗೆ ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. ಎಲ್ಲಾ ಚಲನಚಿತ್ರಗಳು ಮತ್ತು ಶೋಗಳು ಲಭ್ಯವಿರುತ್ತವೆ.</string>
 
+    <string name="onb_birthdate_title">ನಿಮ್ಮ ಜನ್ಮ ದಿನಾಂಕ</string>
+    <string name="onb_birthdate_subtitle">ಈ ಆ್ಯಪ್ ಬಳಸಲು ನಿಮಗೆ ಕನಿಷ್ಠ 13 ವರ್ಷ ವಯಸ್ಸಾಗಿರಬೇಕು.</string>
+    <string name="onb_birthdate_error">ಮುಂದುವರಿಯಲು ನಿಮಗೆ ಕನಿಷ್ಠ 13 ವರ್ಷ ವಯಸ್ಸಾಗಿರಬೇಕು.</string>
+
+    <string name="onb_age_title">ವಯಸ್ಸಿನ ಶ್ರೇಣಿ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onb_age_subtitle">ನಿಮಗಾಗಿ ಸಲಹೆಗಳು ಮತ್ತು ವಿಷಯವನ್ನು ಒದಗಿಸಲು ಒಂದು ಶ್ರೇಣಿಯನ್ನು ಆರಿಸಿ.</string>
+    <string name="onb_age_18_24">18-24</string>
+    <string name="onb_age_25_31">25-31</string>
+    <string name="onb_age_32_39">32-39</string>
+    <string name="onb_age_40_plus">40+</string>
+    <string name="onb_age_info_headline">ವಯಸ್ಸಿನ ಶ್ರೇಣಿ, ಉತ್ತಮ ಸಲಹೆಗಳು</string>
+
+    <string name="onb_cat_title">ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onb_cat_subtitle">ನೀವು ಸಾಮಾನ್ಯವಾಗಿ ಎಲ್ಲಿಂದ ವೀಡಿಯೊಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತೀರಿ ಎಂಬುದನ್ನು ಆರಿಸಿ.</string>
+    <string name="onb_cat_all_videos">ಎಲ್ಲಾ ವೀಡಿಯೊಗಳು</string>
+    <string name="onb_cat_instagram">Instagram</string>
+    <string name="onb_cat_facebook">Facebook</string>
+    <string name="onb_cat_tiktok">TikTok</string>
+    <string name="onb_cat_twitter">X / Twitter</string>
+    <string name="onb_cat_youtube">YouTube</string>
+
+    <string name="onb_search_title">ಆದ್ಯತೆಯ ಹುಡುಕಾಟ</string>
+    <string name="onb_search_subtitle">ವೀಡಿಯೊಗಳನ್ನು ಹುಡುಕುವಾಗ ಬ್ರೌಸಿಂಗ್ ಅನ್ನು ವೈಯಕ್ತೀಕರಿಸಿ.</string>
+    <string name="onb_search_brave">Brave</string>
+    <string name="onb_search_duckduckgo">DuckDuckGo</string>
+    <string name="onb_search_yahoo">Yahoo</string>
+    <string name="onb_search_google">Google</string>
+    <string name="onb_search_tip_label">ಆ್ಯಪ್ ಸಲಹೆ</string>
+    <string name="onb_search_tip_title">ನಿಮ್ಮ ಹುಡುಕಾಟ ಸಂಗಾತಿ</string>
+    <string name="onb_search_tip_desc">ವೀಡಿಯೊಗಳನ್ನು ಹುಡುಕುವಾಗ ನಿಮ್ಮ ಆದ್ಯತೆಯ ಹುಡುಕಾಟ ಎಂಜಿನ್ ವೇಗವಾಗಿ ತೆರೆಯುತ್ತದೆ.</string>
+
     <string name="onb3_title">ನೀವು ಹೆಚ್ಚು ಏನು ನೋಡುತ್ತೀರಿ?</string>
     <string name="onb3_subtitle">ಒಂದನ್ನು ಆರಿಸಿ — ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಎಲ್ಲವನ್ನೂ ನೋಡಬಹುದು.</string>
     <string name="onb3_movies_title">ಚಲನಚಿತ್ರಗಳು</string>

@@ -27,6 +27,37 @@
     <string name="onb2_info_title">このステップについて</string>
     <string name="onb2_info_desc">オンボーディングプロフィールにのみ使用されます。すべての映画や番組を引き続き視聴できます。</string>
 
+    <string name="onb_birthdate_title">生年月日</string>
+    <string name="onb_birthdate_subtitle">このアプリを利用するには13歳以上である必要があります。</string>
+    <string name="onb_birthdate_error">続行するには13歳以上である必要があります。</string>
+
+    <string name="onb_age_title">年齢層を選択</string>
+    <string name="onb_age_subtitle">最適なヒントやコンテンツをお届けするために年齢層をお選びください。</string>
+    <string name="onb_age_18_24">18-24</string>
+    <string name="onb_age_25_31">25-31</string>
+    <string name="onb_age_32_39">32-39</string>
+    <string name="onb_age_40_plus">40+</string>
+    <string name="onb_age_info_headline">年齢層に合わせたヒント</string>
+
+    <string name="onb_cat_title">カテゴリーを選択</string>
+    <string name="onb_cat_subtitle">動画を最もよくダウンロードする場所を選択してください。</string>
+    <string name="onb_cat_all_videos">すべての動画</string>
+    <string name="onb_cat_instagram">Instagram</string>
+    <string name="onb_cat_facebook">Facebook</string>
+    <string name="onb_cat_tiktok">TikTok</string>
+    <string name="onb_cat_twitter">X / Twitter</string>
+    <string name="onb_cat_youtube">YouTube</string>
+
+    <string name="onb_search_title">優先検索エンジン</string>
+    <string name="onb_search_subtitle">保存したい動画を探すときのブラウジングをカスタマイズします。</string>
+    <string name="onb_search_brave">Brave</string>
+    <string name="onb_search_duckduckgo">DuckDuckGo</string>
+    <string name="onb_search_yahoo">Yahoo</string>
+    <string name="onb_search_google">Google</string>
+    <string name="onb_search_tip_label">アプリのヒント</string>
+    <string name="onb_search_tip_title">検索パートナー</string>
+    <string name="onb_search_tip_desc">動画を探す際、アプリのショートカットから優先検索エンジンをより速く開けます。</string>
+
     <string name="onb3_title">一番よく見るのは？</string>
     <string name="onb3_subtitle">1つ選択してください — いつでもすべてを楽しめます。</string>
     <string name="onb3_movies_title">映画</string>

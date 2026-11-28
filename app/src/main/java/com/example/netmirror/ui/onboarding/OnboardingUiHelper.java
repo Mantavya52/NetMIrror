@@ -102,6 +102,30 @@ public final class OnboardingUiHelper {
         }
     }
 
+    static void styleGridOptionCard(MaterialCardView card, TextView label,
+                                    ImageView radioDot, boolean isSelected) {
+        Context ctx = card.getContext();
+        int red = ContextCompat.getColor(ctx, R.color.nmirror_red);
+        int redSoft = ContextCompat.getColor(ctx, R.color.nmirror_red_soft);
+        int surface = resolveAttr(ctx, com.google.android.material.R.attr.colorSurface);
+        int surfaceVariant = resolveAttr(ctx, com.google.android.material.R.attr.colorSurfaceVariant);
+        int onSurface = resolveAttr(ctx, com.google.android.material.R.attr.colorOnSurface);
+
+        if (isSelected) {
+            card.setStrokeColor(red);
+            card.setStrokeWidth(dpToPx(ctx, 2));
+            card.setCardBackgroundColor(redSoft);
+            label.setTextColor(onSurface);
+            radioDot.setImageResource(R.drawable.bg_radio_selected);
+        } else {
+            card.setStrokeColor(surfaceVariant);
+            card.setStrokeWidth(dpToPx(ctx, 1.5f));
+            card.setCardBackgroundColor(surface);
+            label.setTextColor(onSurface);
+            radioDot.setImageResource(R.drawable.bg_radio_unselected);
+        }
+    }
+
     static void styleActionButton(MaterialButton button, boolean enabled, String label) {
         Context ctx = button.getContext();
         button.setEnabled(enabled);

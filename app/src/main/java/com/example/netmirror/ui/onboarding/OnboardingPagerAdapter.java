@@ -8,14 +8,14 @@ import androidx.viewpager2.adapter.FragmentStateAdapter;
 /**
  * Supplies all 10 onboarding screen Fragments in the exact requested sequence:
  * 1. App Language Selection
- * 2. Gender Selection
- * 3. Watch Languages (LanguageStepFragment)
- * 4. What Do You Watch Most (Reference Image 3)
- * 5. Genres Selection (GenreStepFragment)
- * 6. Discover Movies
- * 7. Explore TV Shows
- * 8. Entertainment Like Never Before
- * 9. That's Everything (Reference Image 5)
+ * 2. Gender Selection (default: Female)
+ * 3. Your Birth Date (13+ validation)
+ * 4. Select Age Range
+ * 5. What Do You Watch Most
+ * 6. Select Category
+ * 7. Genres Selection
+ * 8. Preferred Search
+ * 9. Discover Movies
  * 10. Welcome to NetMirror
  */
 public class OnboardingPagerAdapter extends FragmentStateAdapter {
@@ -33,17 +33,19 @@ public class OnboardingPagerAdapter extends FragmentStateAdapter {
             case 1:
                 return new OnboardingGenderFragment();
             case 2:
-                return new LanguageStepFragment();
+                return new OnboardingBirthDateFragment();
             case 3:
-                return new OnboardingWatchMostFragment();
+                return new OnboardingAgeRangeFragment();
             case 4:
-                return new GenreStepFragment();
+                return new OnboardingWatchMostFragment();
             case 5:
+                return new OnboardingCategoryFragment();
             case 6:
+                return new GenreStepFragment();
             case 7:
-                return OnboardingShowcaseFragment.newInstance(position);
+                return new OnboardingSearchEngineFragment();
             case 8:
-                return new OnboardingReadyFragment();
+                return OnboardingShowcaseFragment.newInstance();
             case 9:
                 return new OnboardingWelcomeFragment();
             default:

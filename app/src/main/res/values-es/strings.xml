@@ -27,6 +27,37 @@
     <string name="onb2_info_title">Sobre este paso</string>
     <string name="onb2_info_desc">Solo se usa para tu perfil inicial. Todas las películas y series siguen disponibles.</string>
 
+    <string name="onb_birthdate_title">Tu Fecha de Nacimiento</string>
+    <string name="onb_birthdate_subtitle">Debes tener al menos 13 años para usar esta app.</string>
+    <string name="onb_birthdate_error">Debes tener al menos 13 años para continuar.</string>
+
+    <string name="onb_age_title">Elige tu Rango de Edad</string>
+    <string name="onb_age_subtitle">Elige un rango para personalizar consejos y contenido para ti.</string>
+    <string name="onb_age_18_24">18-24</string>
+    <string name="onb_age_25_31">25-31</string>
+    <string name="onb_age_32_39">32-39</string>
+    <string name="onb_age_40_plus">40+</string>
+    <string name="onb_age_info_headline">Rango de edad, mejores consejos</string>
+
+    <string name="onb_cat_title">Seleccionar Categoría</string>
+    <string name="onb_cat_subtitle">Elige dónde descargas videos con más frecuencia.</string>
+    <string name="onb_cat_all_videos">Todos los Videos</string>
+    <string name="onb_cat_instagram">Instagram</string>
+    <string name="onb_cat_facebook">Facebook</string>
+    <string name="onb_cat_tiktok">TikTok</string>
+    <string name="onb_cat_twitter">X / Twitter</string>
+    <string name="onb_cat_youtube">YouTube</string>
+
+    <string name="onb_search_title">Búsqueda Preferida</string>
+    <string name="onb_search_subtitle">Personaliza la navegación cuando buscas videos para guardar.</string>
+    <string name="onb_search_brave">Brave</string>
+    <string name="onb_search_duckduckgo">DuckDuckGo</string>
+    <string name="onb_search_yahoo">Yahoo</string>
+    <string name="onb_search_google">Google</string>
+    <string name="onb_search_tip_label">Consejo</string>
+    <string name="onb_search_tip_title">Tu compañero de búsqueda</string>
+    <string name="onb_search_tip_desc">Cuando buscas videos para guardar, tu buscador preferido puede abrirse más rápido desde los accesos directos.</string>
+
     <string name="onb3_title">¿Qué ves más?</string>
     <string name="onb3_subtitle">Elige uno — podrás explorar todo de cualquier manera.</string>
     <string name="onb3_movies_title">Películas</string>

@@ -27,6 +27,37 @@
     <string name="onb2_info_title">इस चरण के बारे में</string>
     <string name="onb2_info_desc">यह केवल आपकी ऑनबोर्डिंग प्रोफ़ाइल के लिए है। सभी फ़िल्में और टीवी शो पूरी तरह उपलब्ध रहेंगे।</string>
 
+    <string name="onb_birthdate_title">आपकी जन्म तिथि</string>
+    <string name="onb_birthdate_subtitle">इस ऐप का उपयोग करने के लिए आपकी आयु कम से कम 13 वर्ष होनी चाहिए।</string>
+    <string name="onb_birthdate_error">जारी रखने के लिए आपकी आयु कम से कम 13 वर्ष होनी चाहिए।</string>
+
+    <string name="onb_age_title">आयु सीमा चुनें</string>
+    <string name="onb_age_subtitle">एक सीमा चुनें ताकि हम आपके लिए सुझाव और सामग्री तैयार कर सकें।</string>
+    <string name="onb_age_18_24">18-24</string>
+    <string name="onb_age_25_31">25-31</string>
+    <string name="onb_age_32_39">32-39</string>
+    <string name="onb_age_40_plus">40+</string>
+    <string name="onb_age_info_headline">आयु सीमा, स्मार्ट सुझाव</string>
+
+    <string name="onb_cat_title">श्रेणी चुनें</string>
+    <string name="onb_cat_subtitle">चुनें कि आप सबसे ज़्यादा वीडियो कहाँ से डाउनलोड करते हैं।</string>
+    <string name="onb_cat_all_videos">सभी वीडियो</string>
+    <string name="onb_cat_instagram">Instagram</string>
+    <string name="onb_cat_facebook">Facebook</string>
+    <string name="onb_cat_tiktok">TikTok</string>
+    <string name="onb_cat_twitter">X / Twitter</string>
+    <string name="onb_cat_youtube">YouTube</string>
+
+    <string name="onb_search_title">पसंदीदा खोज</string>
+    <string name="onb_search_subtitle">वीडियो खोजते समय ब्राउज़िंग को अपनी पसंद के अनुसार बनाएं।</string>
+    <string name="onb_search_brave">Brave</string>
+    <string name="onb_search_duckduckgo">DuckDuckGo</string>
+    <string name="onb_search_yahoo">Yahoo</string>
+    <string name="onb_search_google">Google</string>
+    <string name="onb_search_tip_label">ऐप सुझाव</string>
+    <string name="onb_search_tip_title">आपका खोज साथी</string>
+    <string name="onb_search_tip_desc">वीडियो खोजते समय, आपका पसंदीदा सर्च इंजन ऐप शॉर्टकट से तेज़ी से खुल सकता है।</string>
+
     <string name="onb3_title">आप सबसे ज़्यादा क्या देखते हैं?</string>
     <string name="onb3_subtitle">एक चुनें — आप दोनों तरह से सब कुछ एक्सप्लोर कर सकते हैं।</string>
     <string name="onb3_movies_title">फ़िल्में</string>

@@ -22,6 +22,10 @@ public class UserPreferencesManager {
     private static final String KEY_APP_LANGUAGE = "app_language";
     private static final String KEY_GENDER = "user_gender";
     private static final String KEY_WATCH_PREFERENCE = "watch_preference";
+    private static final String KEY_BIRTH_DATE = "user_birth_date";
+    private static final String KEY_AGE_RANGE = "user_age_range";
+    private static final String KEY_CATEGORY = "selected_category";
+    private static final String KEY_SEARCH_ENGINE = "preferred_search_engine";
     private static final String KEY_APP_THEME = "app_theme";
     private static final String KEY_NOTIF_NEW_RELEASES = "notif_new_releases";
     private static final String KEY_NOTIF_TRENDING = "notif_trending_titles";
@@ -106,8 +110,25 @@ public class UserPreferencesManager {
         return prefs.getString(KEY_WATCH_PREFERENCE, "");
     }
 
-    public void saveOnboardingSelections(String appLanguage, String gender, String watchPreference,
-                                         Set<String> watchLanguages, Set<Integer> movieGenreIds) {
+    public String getBirthDate() {
+        return prefs.getString(KEY_BIRTH_DATE, "");
+    }
+
+    public String getAgeRange() {
+        return prefs.getString(KEY_AGE_RANGE, "");
+    }
+
+    public String getSelectedCategory() {
+        return prefs.getString(KEY_CATEGORY, "");
+    }
+
+    public String getPreferredSearchEngine() {
+        return prefs.getString(KEY_SEARCH_ENGINE, "");
+    }
+
+    public void saveOnboardingSelections(String appLanguage, String gender, String birthDate,
+                                         String ageRange, String watchPreference, String category,
+                                         String searchEngine, Set<Integer> movieGenreIds) {
         SharedPreferences.Editor editor = prefs.edit();
         if (appLanguage != null && !appLanguage.isEmpty()) {
             editor.putString(KEY_APP_LANGUAGE, appLanguage);
@@ -115,11 +136,20 @@ public class UserPreferencesManager {
         if (gender != null && !gender.isEmpty()) {
             editor.putString(KEY_GENDER, gender);
         }
+        if (birthDate != null && !birthDate.isEmpty()) {
+            editor.putString(KEY_BIRTH_DATE, birthDate);
+        }
+        if (ageRange != null && !ageRange.isEmpty()) {
+            editor.putString(KEY_AGE_RANGE, ageRange);
+        }
         if (watchPreference != null && !watchPreference.isEmpty()) {
             editor.putString(KEY_WATCH_PREFERENCE, watchPreference);
         }
-        if (watchLanguages != null && !watchLanguages.isEmpty()) {
-            editor.putStringSet(KEY_LANGUAGES, new HashSet<>(watchLanguages));
+        if (category != null && !category.isEmpty()) {
+            editor.putString(KEY_CATEGORY, category);
+        }
+        if (searchEngine != null && !searchEngine.isEmpty()) {
+            editor.putString(KEY_SEARCH_ENGINE, searchEngine);
         }
         if (movieGenreIds != null && !movieGenreIds.isEmpty()) {
             Set<String> genreStrings = new HashSet<>();

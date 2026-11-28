@@ -2,14 +2,12 @@ package com.example.netmirror.ui.onboarding;
 
 import android.app.ActivityOptions;
 import android.content.Intent;
-import android.content.res.ColorStateList;
 import android.os.Bundle;
 import android.os.SystemClock;
 import android.view.View;
 
 import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -23,12 +21,11 @@ import com.example.netmirror.R;
 import com.example.netmirror.data.UserPreferencesManager;
 import com.example.netmirror.databinding.ActivityOnboardingBinding;
 import com.example.netmirror.util.LocaleHelper;
-import com.example.netmirror.util.ThemeHelper;
 
 import java.util.Set;
 
 /**
- * Hosts the 10-screen first-launch onboarding experience with unified step header and footer.
+ * Hosts the 10-screen first-launch onboarding experience with unified Back and Action buttons.
  * Also preserves the 3-step preference editor when launched from Profile (EXTRA_EDIT_MODE).
  */
 public class OnboardingActivity extends AppCompatActivity {
@@ -46,7 +43,6 @@ public class OnboardingActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        ThemeHelper.applyActivityTheme(this);
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         binding = DataBindingUtil.setContentView(this, R.layout.activity_onboarding);
@@ -70,8 +66,6 @@ public class OnboardingActivity extends AppCompatActivity {
     }
 
     private void setupOnboardingMode(Bundle savedInstanceState) {
-        binding.layoutDots.setVisibility(View.VISIBLE);
-
         if (savedInstanceState == null) {
             viewModel.loadSavedOnboardingSelections(prefsManager);
         }
@@ -101,10 +95,16 @@ public class OnboardingActivity extends AppCompatActivity {
                 lang -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
         viewModel.getSelectedGender().observe(this,
                 gender -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
-        viewModel.getSelectedLanguages().observe(this,
-                langs -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
+        viewModel.isBirthDateValid().observe(this,
+                valid -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
+        viewModel.getSelectedAgeRange().observe(this,
+                age -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
+        viewModel.getSelectedCategory().observe(this,
+                cat -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
         viewModel.getSelectedGenres().observe(this,
                 genres -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
+        viewModel.getSelectedSearchEngine().observe(this,
+                engine -> updateOnboardingButtonState(binding.viewPagerOnboarding.getCurrentItem()));
 
         int restoredStep = viewModel.getCurrentOnboardingStep();
         if (restoredStep > 0 && restoredStep < TOTAL_ONBOARDING_STEPS) {
@@ -140,12 +140,6 @@ public class OnboardingActivity extends AppCompatActivity {
     }
 
     private void updateOnboardingStepUi(int step) {
-        OnboardingUiHelper.renderSegments(
-                binding.layoutSegments, step + 1, TOTAL_ONBOARDING_STEPS);
-        OnboardingUiHelper.renderDots(
-                binding.layoutDots, step, TOTAL_ONBOARDING_STEPS);
-        binding.tvStepLabel.setText(
-                getString(R.string.onb_step_format, step + 1, TOTAL_ONBOARDING_STEPS));
         binding.btnBack.setVisibility(step == 0 ? View.INVISIBLE : View.VISIBLE);
         updateOnboardingButtonState(step);
     }
@@ -153,29 +147,31 @@ public class OnboardingActivity extends AppCompatActivity {
     private void updateOnboardingButtonState(int step) {
         boolean valid = canAdvanceFrom(step);
         String label;
-        if (step == 0) {
-            label = getString(valid ? R.string.onboarding_continue : R.string.onb1_select_prompt);
-        } else if (step == 1) {
-            label = getString(valid ? R.string.onboarding_continue : R.string.onb2_select_prompt);
-        } else if (step == 2 || step == 4) {
-            label = getString(valid ? R.string.onboarding_continue : R.string.onboarding_select_at_least_2);
-        } else if (step == 8) {
-            label = getString(R.string.onb9_button);
-        } else if (step == 9) {
-            label = getString(R.string.onb10_button);
-        } else {
-            label = getString(R.string.onboarding_next);
+        switch (step) {
+            case 0:
+                label = getString(valid ? R.string.onboarding_continue : R.string.onb1_select_prompt);
+                break;
+            case 1:
+                label = getString(valid ? R.string.onboarding_continue : R.string.onb2_select_prompt);
+                break;
+            case 2:
+                label = getString(valid ? R.string.onboarding_continue : R.string.onb_birthdate_error);
+                break;
+            case 6:
+                label = getString(valid ? R.string.onboarding_continue : R.string.onboarding_select_at_least_2);
+                break;
+            case 8:
+                label = getString(R.string.onboarding_next);
+                break;
+            case 9:
+                label = getString(R.string.onb10_button);
+                break;
+            default:
+                label = getString(R.string.onboarding_continue);
+                break;
         }
 
         OnboardingUiHelper.styleActionButton(binding.btnContinue, valid, label);
-
-        if (step == 8) {
-            binding.btnContinue.setIconResource(R.drawable.ic_sparkle);
-            binding.btnContinue.setIconTint(ColorStateList.valueOf(
-                    ThemeHelper.resolveColor(this, com.google.android.material.R.attr.colorOnPrimary)));
-        } else {
-            binding.btnContinue.setIcon(null);
-        }
     }
 
     public void goNext() {
@@ -240,11 +236,19 @@ public class OnboardingActivity extends AppCompatActivity {
                 String gender = viewModel.getSelectedGender().getValue();
                 return gender != null && !gender.isEmpty();
             case 2:
-                Set<String> watchLangs = viewModel.getSelectedLanguages().getValue();
-                return watchLangs != null && watchLangs.size() >= 2;
-            case 4:
+                return Boolean.TRUE.equals(viewModel.isBirthDateValid().getValue());
+            case 3:
+                String age = viewModel.getSelectedAgeRange().getValue();
+                return age != null && !age.isEmpty();
+            case 5:
+                String cat = viewModel.getSelectedCategory().getValue();
+                return cat != null && !cat.isEmpty();
+            case 6:
                 Set<Integer> genres = viewModel.getSelectedGenres().getValue();
                 return genres != null && genres.size() >= 2;
+            case 7:
+                String engine = viewModel.getSelectedSearchEngine().getValue();
+                return engine != null && !engine.isEmpty();
             default:
                 return true;
         }
@@ -258,8 +262,6 @@ public class OnboardingActivity extends AppCompatActivity {
     // ---- Existing 3-step Profile Preference Edit Mode ----
 
     private void setupEditMode(Bundle savedInstanceState) {
-        binding.layoutDots.setVisibility(View.GONE);
-
         if (savedInstanceState == null) {
             viewModel.loadExistingPreferences(prefsManager);
         }
@@ -270,7 +272,8 @@ public class OnboardingActivity extends AppCompatActivity {
         binding.viewPagerOnboarding.registerOnPageChangeCallback(new ViewPager2.OnPageChangeCallback() {
             @Override
             public void onPageSelected(int position) {
-                updateEditStepUi(position);
+                binding.btnBack.setVisibility(View.VISIBLE);
+                updateEditButtonState(position);
             }
         });
 
@@ -303,7 +306,8 @@ public class OnboardingActivity extends AppCompatActivity {
         viewModel.getSelectedGenres().observe(this,
                 genres -> updateEditButtonState(binding.viewPagerOnboarding.getCurrentItem()));
 
-        updateEditStepUi(0);
+        binding.btnBack.setVisibility(View.VISIBLE);
+        updateEditButtonState(0);
     }
 
     private void handleEditBackNavigation() {
@@ -313,21 +317,6 @@ public class OnboardingActivity extends AppCompatActivity {
         } else {
             finish();
         }
-    }
-
-    private void updateEditStepUi(int step) {
-        OnboardingUiHelper.renderSegments(
-                binding.layoutSegments, step + 1, TOTAL_EDIT_STEPS);
-
-        if (step == 0) {
-            binding.tvStepLabel.setText(R.string.onboarding_step_1);
-        } else if (step == 1) {
-            binding.tvStepLabel.setText(R.string.onboarding_step_2);
-        } else {
-            binding.tvStepLabel.setText(R.string.onboarding_step_3);
-        }
-        binding.btnBack.setVisibility(View.VISIBLE);
-        updateEditButtonState(step);
     }
 
     private void updateEditButtonState(int step) {

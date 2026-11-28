@@ -30,6 +30,41 @@
     <string name="onb2_info_title">About this step</string>
     <string name="onb2_info_desc">Used only for your onboarding profile. All movies and TV shows remain fully available.</string>
 
+    <!-- Screen 3: Your Birth Date -->
+    <string name="onb_birthdate_title">Your Birth Date</string>
+    <string name="onb_birthdate_subtitle">You must be at least 13 years old to use this app.</string>
+    <string name="onb_birthdate_error">You must be at least 13 years old to continue.</string>
+
+    <!-- Screen 4: Select Age Range -->
+    <string name="onb_age_title">Select Age Range</string>
+    <string name="onb_age_subtitle">Pick a range so we can tailor tips and content for you.</string>
+    <string name="onb_age_18_24">18-24</string>
+    <string name="onb_age_25_31">25-31</string>
+    <string name="onb_age_32_39">32-39</string>
+    <string name="onb_age_40_plus">40+</string>
+    <string name="onb_age_info_headline">Age range, smarter tips</string>
+
+    <!-- Screen 6: Select Category -->
+    <string name="onb_cat_title">Select Category</string>
+    <string name="onb_cat_subtitle">Choose where you download videos most often.</string>
+    <string name="onb_cat_all_videos">All Videos</string>
+    <string name="onb_cat_instagram">Instagram</string>
+    <string name="onb_cat_facebook">Facebook</string>
+    <string name="onb_cat_tiktok">TikTok</string>
+    <string name="onb_cat_twitter">X / Twitter</string>
+    <string name="onb_cat_youtube">YouTube</string>
+
+    <!-- Screen 8: Preferred Search -->
+    <string name="onb_search_title">Preferred Search</string>
+    <string name="onb_search_subtitle">Personalize browsing when you hunt for videos to save.</string>
+    <string name="onb_search_brave">Brave</string>
+    <string name="onb_search_duckduckgo">DuckDuckGo</string>
+    <string name="onb_search_yahoo">Yahoo</string>
+    <string name="onb_search_google">Google</string>
+    <string name="onb_search_tip_label">App Tip</string>
+    <string name="onb_search_tip_title">Your search companion</string>
+    <string name="onb_search_tip_desc">When you hunt for videos to save, your preferred search engine can open faster from browse shortcuts in the app.</string>
+
     <!-- Screen 3: Reference Image 3 -->
     <string name="onb3_title">What do you watch most?</string>
     <string name="onb3_subtitle">Pick one — you can explore everything either way.</string>
@@ -164,31 +199,10 @@
     <string name="cd_toggle_theme">Toggle theme</string>
 
     <!-- Profile Screen -->
-    <string name="profile_taste_title">Your taste profile</string>
-    <string name="profile_taste_subtitle_empty">Add a few favourites to personalize Home</string>
-    <string name="profile_taste_subtitle_active">Personalizing your Home feed</string>
-    <string name="profile_stat_saved">Saved</string>
-    <string name="profile_stat_genres">Genres</string>
-    <string name="profile_stat_languages">Languages</string>
-    <string name="profile_edit">Edit</string>
-
-    <string name="profile_section_taste">Taste profile</string>
     <string name="profile_section_appearance">Appearance &amp; language</string>
-    <string name="profile_section_notifications">Notifications</string>
-    <string name="profile_section_storage">Storage</string>
+    <string name="profile_section_support">Support &amp; legal</string>
     <string name="profile_section_about">About</string>
-
-    <string name="profile_fav_genres">Favourite genres</string>
-    <string name="profile_languages_regions">Languages &amp; regions</string>
-    <string name="profile_not_set">Not set</string>
-    <string name="profile_edit_genres_hint">Pick at least 2 genres to tailor recommendations.</string>
-    <string name="profile_region_label">Viewing country</string>
-    <string name="profile_watch_languages_label">Watch languages (pick at least 2)</string>
-    <string name="profile_save">Save</string>
     <string name="profile_cancel">Cancel</string>
-    <string name="profile_select_at_least_2_genres">Please select at least 2 genres</string>
-    <string name="profile_select_at_least_2_languages">Please select at least 2 languages</string>
-    <string name="profile_preferences_saved">Preferences updated</string>
 
     <string name="profile_app_theme">App theme</string>
     <string name="profile_app_language">App language</string>
@@ -200,24 +214,18 @@
     <string name="theme_neon_green">Neon Green</string>
     <string name="theme_neon_blue">Neon Blue</string>
 
-    <string name="profile_notif_new_releases">New releases</string>
-    <string name="profile_notif_trending">Trending titles</string>
+    <string name="profile_share_app">Share app</string>
+    <string name="profile_share_app_desc">Invite friends to discover NetMirror</string>
+    <string name="profile_share_chooser_title">Share NetMirror</string>
+    <string name="profile_share_message">Check out NetMirror to discover trending movies &amp; TV shows: https://play.google.com/store/apps/details?id=%1$s</string>
 
-    <string name="profile_clear_cache">Clear cache</string>
-    <string name="profile_cache_size_format">%1$s of artwork and responses</string>
-    <string name="profile_cache_cleared">Cache cleared</string>
-    <string name="profile_reset_recommendations">Reset recommendations</string>
-    <string name="profile_reset_recommendations_desc">Clear your taste profile, keep your watchlist</string>
-    <string name="profile_reset_recommendations_confirm_title">Reset recommendations?</string>
-    <string name="profile_reset_recommendations_confirm_msg">This clears your selected genres, languages, and country. Your watchlist stays untouched.</string>
-    <string name="profile_reset_recommendations_done">Taste profile cleared</string>
-    <string name="profile_reset_setup">Reset setup</string>
-    <string name="profile_reset_setup_desc">Go through onboarding again</string>
-    <string name="profile_reset_setup_confirm_title">Reset setup?</string>
-    <string name="profile_reset_setup_confirm_msg">You will go through the onboarding setup again from the beginning.</string>
-    <string name="profile_reset_action">Reset</string>
-    <string name="profile_restart_app">Restart app</string>
-    <string name="profile_restart_app_desc">Close and reopen NetMirror</string>
+    <string name="profile_rate_us">Rate us</string>
+    <string name="profile_rate_us_desc">Enjoying NetMirror? Leave us a rating</string>
+    <string name="profile_rate_fallback">Store page is unavailable on this device</string>
+
+    <string name="profile_privacy_policy">Privacy policy</string>
+    <string name="profile_privacy_policy_desc">How your preferences and data are handled</string>
+    <string name="profile_privacy_policy_message">NetMirror respects your privacy.\n\n• Local storage: Your theme, language, and watchlist are stored locally on your device.\n• No account required: We do not collect or sell personal user profiles.\n• Content metadata: Movie and TV information is fetched via our TMDB proxy without sending personal identifiers.</string>
 
     <string name="profile_about_title">About NetMirror</string>
     <string name="profile_version_format">Version %1$s</string>

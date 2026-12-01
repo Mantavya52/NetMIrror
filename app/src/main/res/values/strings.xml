@@ -231,7 +231,7 @@
 
     <string name="profile_about_title">About NetMirror</string>
     <string name="profile_version_format">Version %1$s</string>
-    <string name="profile_about_message">NetMirror helps you discover trending movies and TV shows, personalize your home feed, and keep your watchlist organized.\n\nVersion %1$s\n\nThis product uses the TMDB API but is not endorsed or certified by TMDB.</string>
+    <string name="profile_about_message">NetMirror helps you discover trending movies and TV shows, personalize your home feed, and keep your watchlist organized.\n\nVersion %1$s</string>
     <string name="profile_ok">OK</string>
     <string name="profile_tmdb_attribution">This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
 </resources>

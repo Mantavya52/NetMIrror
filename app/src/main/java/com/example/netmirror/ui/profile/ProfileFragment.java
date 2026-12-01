@@ -1,9 +1,14 @@
 package com.example.netmirror.ui.profile;
 
 import android.content.ActivityNotFoundException;
+import android.content.ClipData;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.Color;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -12,6 +17,8 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.browser.customtabs.CustomTabsIntent;
+import androidx.core.content.FileProvider;
 import androidx.fragment.app.Fragment;
 
 import com.example.netmirror.BuildConfig;
@@ -24,6 +31,8 @@ import com.example.netmirror.util.PreferenceOptionsProvider;
 import com.example.netmirror.util.ThemeHelper;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
+import java.io.File;
+import java.io.FileOutputStream;
 import java.util.List;
 
 /**
@@ -74,9 +83,9 @@ public class ProfileFragment extends Fragment {
     private void setupClickListeners() {
         binding.rowAppTheme.setOnClickListener(v -> showThemePickerDialog());
         binding.rowAppLanguage.setOnClickListener(v -> showAppLanguagePickerDialog());
-        binding.rowShareApp.setOnClickListener(v -> shareApp());
+//        binding.rowShareApp.setOnClickListener(v -> shareApp());
         binding.rowRateUs.setOnClickListener(v -> rateApp());
-        binding.rowPrivacyPolicy.setOnClickListener(v -> showPrivacyPolicyDialog());
+//        binding.rowPrivacyPolicy.setOnClickListener(v -> showPrivacyPolicyDialog());
         binding.rowAbout.setOnClickListener(v -> showAboutDialog());
     }
 
@@ -144,17 +153,92 @@ public class ProfileFragment extends Fragment {
                 .show();
     }
 
-    private void shareApp() {
-        String packageName = requireContext().getPackageName();
-        Intent shareIntent = new Intent(Intent.ACTION_SEND);
-        shareIntent.setType("text/plain");
-        shareIntent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name));
-        shareIntent.putExtra(Intent.EXTRA_TEXT, getString(R.string.profile_share_message, packageName));
-        startActivity(Intent.createChooser(shareIntent, getString(R.string.profile_share_chooser_title)));
-    }
+//    private void shareApp() {
+//        Context context = requireContext();
+//        Bitmap bm = BitmapFactory.decodeResource(
+//                getResources(),
+//                R.mipmap.banner
+//        );
+//        if (bm == null) {
+//            Toast.makeText(context, "Unable to load share image", Toast.LENGTH_SHORT).show();
+//            return;
+//        }
+//        File cacheDir = context.getExternalCacheDir();
+//        if (cacheDir == null) {
+//            cacheDir = context.getCacheDir();
+//        }
+//        File file = new File(cacheDir, "image.png");
+//        try (FileOutputStream outStream = new FileOutputStream(file)) {
+//            bm.compress(Bitmap.CompressFormat.PNG, 100, outStream);
+//            outStream.flush();
+//        } catch (Exception e) {
+//            e.printStackTrace();
+//            Toast.makeText(context, "Unable to share app", Toast.LENGTH_SHORT).show();
+//            return;
+//        }
+//        Uri imageUri;
+//        try {
+//            imageUri = FileProvider.getUriForFile(
+//                    context,
+//                    context.getPackageName() + ".provider",
+//                    file
+//            );
+//        } catch (Exception e) {
+//            e.printStackTrace();
+//            Toast.makeText(context, "Unable to share image", Toast.LENGTH_SHORT).show();
+//            return;
+//        }
+//        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+//        shareIntent.setType("image/png");
+//        shareIntent.putExtra(
+//                Intent.EXTRA_TEXT,
+//                "https://play.google.com/store/apps/details?id="
+//                        + context.getPackageName()
+//        );
+//        shareIntent.putExtra(Intent.EXTRA_STREAM, imageUri);
+//        shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+//        shareIntent.setClipData(
+//                ClipData.newUri(
+//                        context.getContentResolver(),
+//                        "Shared Image",
+//                        imageUri
+//                )
+//        );
+//        startActivity(Intent.createChooser(shareIntent, "Share App Using"));
+//
+//     /*   String packageName = requireContext().getPackageName();
+//        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+//        shareIntent.setType("text/plain");
+//        shareIntent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name));
+//        shareIntent.putExtra(Intent.EXTRA_TEXT, getString(R.string.profile_share_message, packageName));
+//        startActivity(Intent.createChooser(shareIntent, getString(R.string.profile_share_chooser_title)));*/
+//    }
 
     private void rateApp() {
-        String packageName = requireContext().getPackageName();
+        Context context = requireContext();
+        Uri uri = Uri.parse(
+                "market://details?id=" + context.getPackageName()
+        );
+        Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+        try {
+            startActivity(intent);
+        } catch (ActivityNotFoundException e) {
+            Uri webUri = Uri.parse(
+                    "https://play.google.com/store/apps/details?id="
+                            + context.getPackageName()
+            );
+            Intent webIntent = new Intent(Intent.ACTION_VIEW, webUri);
+            try {
+                startActivity(webIntent);
+            } catch (ActivityNotFoundException ex) {
+                Toast.makeText(
+                        context,
+                        "Unable to open Play Store",
+                        Toast.LENGTH_LONG
+                ).show();
+            }
+        }
+       /* String packageName = requireContext().getPackageName();
         Intent marketIntent = new Intent(Intent.ACTION_VIEW,
                 Uri.parse("market://details?id=" + packageName));
         try {
@@ -167,15 +251,70 @@ public class ProfileFragment extends Fragment {
             } catch (ActivityNotFoundException ex) {
                 Toast.makeText(requireContext(), R.string.profile_rate_fallback, Toast.LENGTH_SHORT).show();
             }
+        }*/
+    }
+
+//    private void showPrivacyPolicyDialog() {
+//        Context context = requireContext();
+//        String privacyPolicyUrl = Ad_Manager.Privacy_policy;
+//        if (privacyPolicyUrl != null && !privacyPolicyUrl.trim().isEmpty()) {
+//            if (privacyPolicyUrl.startsWith("http://")
+//                    || privacyPolicyUrl.startsWith("https://")) {
+//                openChromeCustomTabUrl(context, privacyPolicyUrl);
+//            } else {
+//                Toast.makeText(
+//                        context,
+//                        "Invalid privacy policy URL",
+//                        Toast.LENGTH_SHORT
+//                ).show();
+//            }
+//        } else {
+//            Toast.makeText(
+//                    context,
+//                    R.string.profile_privacy_policy_message,
+//                    Toast.LENGTH_SHORT
+//            ).show();
+//        }
+//       /* new MaterialAlertDialogBuilder(requireContext())
+//                .setTitle(R.string.profile_privacy_policy)
+//                .setMessage(R.string.profile_privacy_policy_message)
+//                .setPositiveButton(R.string.profile_ok, null)
+//                .show();*/
+//    }
+
+    private void openChromeCustomTabUrl(Context context, String webUrl) {
+        try {
+            CustomTabsIntent.Builder builder = new CustomTabsIntent.Builder();
+            builder.setToolbarColor(Color.BLACK);
+            CustomTabsIntent customTabsIntent = builder.build();
+            customTabsIntent.launchUrl(context, Uri.parse(webUrl));
+        } catch (Exception e) {
+            openWebUrlInBrowser(context, webUrl);
         }
     }
 
-    private void showPrivacyPolicyDialog() {
-        new MaterialAlertDialogBuilder(requireContext())
-                .setTitle(R.string.profile_privacy_policy)
-                .setMessage(R.string.profile_privacy_policy_message)
-                .setPositiveButton(R.string.profile_ok, null)
-                .show();
+    private void openWebUrlInBrowser(Context context, String webUrl) {
+        try {
+            Uri uri = Uri.parse(webUrl);
+            Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+            if (intent.resolveActivity(context.getPackageManager()) != null) {
+                startActivity(intent);
+            } else {
+                Toast.makeText(
+                        context,
+                        "No browser found",
+                        Toast.LENGTH_SHORT
+                ).show();
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+
+            Toast.makeText(
+                    context,
+                    "Unable to open privacy policy",
+                    Toast.LENGTH_SHORT
+            ).show();
+        }
     }
 
     private void showAboutDialog() {

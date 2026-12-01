@@ -14,7 +14,7 @@
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:orientation="vertical"
             android:paddingBottom="16dp">
 
@@ -93,7 +93,7 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_trending"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
                 android:layout_marginHorizontal="10dp" />
 
@@ -113,9 +113,10 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_rec_movies"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
-                android:layout_marginHorizontal="10dp" />
+                android:layout_marginHorizontal="10dp"
+                android:visibility="gone" />
 
             <!-- Section 3: Recommended TV Shows For You -->
             <TextView
@@ -133,7 +134,7 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_rec_tv"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
                 android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
@@ -154,7 +155,7 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_fav_genres"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
                 android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
@@ -175,7 +176,7 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_popular_region"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
                 android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
@@ -196,7 +197,7 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_trending_languages"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
                 android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
@@ -216,9 +217,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_popular"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginVertical="10dp"
-                android:layout_marginHorizontal="10dp"/>
+                android:layout_marginHorizontal="10dp" />
 
         </LinearLayout>
         </androidx.core.widget.NestedScrollView>

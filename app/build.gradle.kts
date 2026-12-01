@@ -63,6 +63,7 @@ android {
 dependencies {
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
+    implementation(libs.browser)
     implementation(libs.constraintlayout)
     implementation(libs.material)
     // <-- NEW: Networking (Retrofit + Gson)

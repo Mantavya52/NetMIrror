@@ -5,21 +5,18 @@
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="?android:colorBackground"
-        android:clipToPadding="false"
-        android:fillViewport="true"
-        android:paddingHorizontal="@dimen/onboarding_horizontal_margin"
-        android:paddingBottom="16dp">
+        android:scrollbars="none">
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="match_parent"
             android:orientation="vertical">
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
+                android:layout_marginHorizontal="10dp"
                 android:text="@string/onb_birthdate_title"
                 android:textColor="?attr/colorOnSurface"
                 android:textSize="@dimen/onboarding_title_size"
@@ -29,6 +26,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
+                android:layout_marginHorizontal="10dp"
                 android:lineSpacingMultiplier="1.25"
                 android:text="@string/onb_birthdate_subtitle"
                 android:textColor="?attr/colorOnSurfaceVariant"
@@ -39,6 +37,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="28dp"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp"
                 app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="@dimen/onboarding_card_radius"
                 app:cardElevation="0dp"

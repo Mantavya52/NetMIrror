@@ -5,20 +5,17 @@
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="?android:colorBackground"
-        android:clipToPadding="false"
-        android:fillViewport="true"
-        android:paddingHorizontal="20dp"
-        android:paddingBottom="16dp">
+       android:scrollbars="none">
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="match_parent"
             android:orientation="vertical">
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
                 android:text="@string/onboarding_lang_question"
                 android:textColor="?attr/colorOnSurface"
                 android:textSize="24sp"
@@ -28,6 +25,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
+                android:layout_marginHorizontal="10dp"
                 android:text="@string/onboarding_lang_subtitle"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:textSize="14sp" />

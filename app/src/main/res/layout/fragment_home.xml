@@ -10,11 +10,11 @@
         <androidx.core.widget.NestedScrollView
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:fillViewport="true">
+            android:scrollbars="none">
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="match_parent"
             android:orientation="vertical"
             android:paddingBottom="16dp">
 
@@ -93,10 +93,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_trending"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp" />
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp" />
 
             <!-- Section 2: Recommended Movies For You -->
             <TextView
@@ -114,11 +113,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_rec_movies"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp"
-                android:visibility="gone" />
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp" />
 
             <!-- Section 3: Recommended TV Shows For You -->
             <TextView
@@ -136,10 +133,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_rec_tv"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp"
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
 
             <!-- Section 4: Based on Your Favourite Genres -->
@@ -158,10 +154,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_fav_genres"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp"
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
 
             <!-- Section 5: Popular in Your Region -->
@@ -180,10 +175,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_popular_region"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp"
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
 
             <!-- Section 6: Trending in Your Preferred Languages -->
@@ -202,10 +196,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_trending_languages"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp"
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp"
                 android:visibility="gone" />
 
             <!-- Section 7: Popular Movies -->
@@ -223,10 +216,9 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rv_popular"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="16dp" />
+                android:layout_height="match_parent"
+                android:layout_marginVertical="10dp"
+                android:layout_marginHorizontal="10dp"/>
 
         </LinearLayout>
         </androidx.core.widget.NestedScrollView>
